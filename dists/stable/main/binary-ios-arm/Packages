@@ -1,0 +1,58 @@
+Package: com.dns.floatingmusicball
+Version: 5.43.213
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: debs/com.dns.floatingmusicball_5.43.213_iphoneos-arm64.deb
+Size: 9019398
+MD5sum: 9cd9db13900d414c53245724c08d222c
+SHA1: f6516d1d601a1717492fd0ecd0566c6020562e88
+SHA256: 4a6f46e4baecdbb5d6f053958bd78f7627e5665b2e570d29c80ffa32604fda80
+Section: Tweaks
+Description: 桌面播放器（安装版 · 仅注入 SpringBoard）
+Author: 怂皮花蛋
+Name: 悬浮播放器
+
+Package: com.dns.floatingmusicball.wx
+Version: 5.43.222
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: debs/com.dns.floatingmusicball.wx_5.43.222_iphoneos-arm64.deb
+Size: 5081460
+MD5sum: c357c5cd2e53ba39f448db97627ecc81
+SHA1: 2bce2d328edf351ae4d28631b2ee69904d14b1c6
+SHA256: 553ec65469861d7c625ed821ff903cecb57e8f8d457faa7823808a3924263e84
+Section: Tweaks
+Description: 只对微信生效的悬浮音乐播放器（注入 com.tencent.xin，桌面与其他 App 无感）。v5.33.0：移除歌词卡频谱动画，新增自定义视频背景（相册选视频、静音循环铺歌词卡底层）；点歌面板横屏化；v5.28.1 已修复长按闪退
+Author: 怂皮花蛋
+Name: 悬浮音乐播放器-微信注入版
+
+Package: com.dns.kbvideobg
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: debs/com.dns.kbvideobg_1.0.2_iphoneos-arm64.deb
+Size: 18294
+MD5sum: 92701459592d904d41982abe92ecefa3
+SHA1: 2fa00770b70b3d4bae4498a3a99ec5461405c751
+SHA256: 9c9712732b27417abd0551195ce6fcb5119f7367a26d71755eb2cef413469e55
+Section: Tweaks
+Description: 全局键盘视频背景：hook UIKBKeyplaneView（setState:forKey: / layoutSubviews），在系统键盘面板底层挂 AVPlayerLayer 循环播放视频。视频放 /var/mobile/Documents/KeyboardVideoBG/，配置用同目录 config.json（enabled/opacity/muted/video）。对所有 App 键盘生效。
+Name: 全局键盘视频背景
+
+Package: com.dns.yierbubufresh
+Version: 1.3.6
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: debs/com.dns.yierbubufresh_1.3.6_iphoneos-arm64.deb
+Size: 2651944
+MD5sum: cc176b6fff5e4e8c357e7544914f8b5b
+SHA1: a350b79fec1d538a04a3a65ef9cdc8571506e970
+SHA256: 943195082ac97ded4750dcb900d5713590ee7aff11b4331840af90470f9e79f4
+Section: Tweaks
+Description: 源版一二布布：从 RedIce007/YIERBUBU 源仓库全新构建的微信桌宠插件。透明悬浮窗、原版 Canvas 绘制、敲键跟敲、鼠标跟随、拖动换位置、长按换班/投影/显隐。独立于 BongoCatPet，不共用包名、文件名、scheme 或偏好设置键。
+Name: 源版一二布布
+
