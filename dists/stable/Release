@@ -3,7 +3,7 @@ Label: 怂皮花蛋的插件源
 Suite: stable
 Codename: stable
 Version: 1.0
-Architectures: ios-arm ios-arm64
+Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: 怂皮花蛋个人制作的 iOS 越狱插件源（rootless）
 Date: Mon, 07 Dec 2026 08:16:43 +0000
