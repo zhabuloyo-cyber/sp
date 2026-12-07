@@ -13,15 +13,24 @@ MD5Sum:
  67c4b48407d6306c42243b5d5d2aa141     2685 dists/stable/main/binary-iphoneos-arm64/Packages
  bba56e5eb38de48dd12bf5beb7b0feaa     1490 dists/stable/main/binary-iphoneos-arm64/Packages.gz
  5ef995d8e8ec504cdb94e33d90b05c73     1573 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
+67c4b48407d6306c42243b5d5d2aa141     2685 Packages
+bba56e5eb38de48dd12bf5beb7b0feaa     1490 Packages.gz
+5ef995d8e8ec504cdb94e33d90b05c73     1573 Packages.bz2
 SHA1:
  b7397f8ca24bfa69a09d2994a4dd8c1edf5b07e2     2685 dists/stable/main/binary-iphoneos-arm/Packages
  5d0c755d3d8456b4717db06c1eae5f7fc30231f2     1490 dists/stable/main/binary-iphoneos-arm/Packages.gz
  b7397f8ca24bfa69a09d2994a4dd8c1edf5b07e2     2685 dists/stable/main/binary-iphoneos-arm64/Packages
  5d0c755d3d8456b4717db06c1eae5f7fc30231f2     1490 dists/stable/main/binary-iphoneos-arm64/Packages.gz
  1e518d6abe7d335ad0ef58b77dbf291a9a248e3f     1573 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
+b7397f8ca24bfa69a09d2994a4dd8c1edf5b07e2     2685 Packages
+5d0c755d3d8456b4717db06c1eae5f7fc30231f2     1490 Packages.gz
+1e518d6abe7d335ad0ef58b77dbf291a9a248e3f     1573 Packages.bz2
 SHA256:
  cd66b83a4bf85b2a5bc72f60555078b1fd8ca779a382c343938580f971717038     2685 dists/stable/main/binary-iphoneos-arm/Packages
  5654c91b302b84d9dc7cb3c5a44d9a21c1ee81936802c89909c1ac16235c107b     1490 dists/stable/main/binary-iphoneos-arm/Packages.gz
  cd66b83a4bf85b2a5bc72f60555078b1fd8ca779a382c343938580f971717038     2685 dists/stable/main/binary-iphoneos-arm64/Packages
  5654c91b302b84d9dc7cb3c5a44d9a21c1ee81936802c89909c1ac16235c107b     1490 dists/stable/main/binary-iphoneos-arm64/Packages.gz
  929ddd813e6b149a99a184b7866dc033bafa7514e383737773eb9a263cf3acb5     1573 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
+cd66b83a4bf85b2a5bc72f60555078b1fd8ca779a382c343938580f971717038     2685 Packages
+5654c91b302b84d9dc7cb3c5a44d9a21c1ee81936802c89909c1ac16235c107b     1490 Packages.gz
+929ddd813e6b149a99a184b7866dc033bafa7514e383737773eb9a263cf3acb5     1573 Packages.bz2
