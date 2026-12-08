@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 # 1. 扫描 deb 生成 Packages
 dpkg-scanpackages -m debs /dev/null > dists/stable/main/binary-iphoneos-arm64/Packages 2>/dev/null
 
-# 2. 后处理：删除简介（Description）；规范 Section；挂图标 Icon 与 SileoDepiction/Depiction
+# 2. 后处理：保留简介（Description）；规范 Section；挂图标 Icon 与 SileoDepiction/Depiction
 python3 - << 'PYPOST'
 import os, re
 BASE = 'https://zhabuloyo-cyber.github.io/supidan-repo'
@@ -17,8 +17,8 @@ for b in blocks:
     if not b.strip():
         continue
     m = re.search(r'^Package: (.+)$', b, re.M)
-    # 去掉 Description 与 deb 自带的旧 Icon 外链（统一改挂本地图标）
-    lines = [l for l in b.split('\n') if not l.startswith('Description:') and not l.startswith('Icon:')]
+    # 保留 Description（包简介，Sileo 包名下方显示）；仅去掉 deb 自带的旧 Icon 外链（统一改挂本地图标）
+    lines = [l for l in b.split('\n') if not l.startswith('Icon:')]
     # 规范 Section：控制中心/中文"插件"统一为 Tweaks，保留"微信"/"Utilities"；缺失则补 Tweaks
     lines = [
         ('Section: Tweaks' if l.startswith('Section:') and l.split(': ',1)[1] not in ('微信','Tweaks','Utilities')

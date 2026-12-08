@@ -1,3 +1,21 @@
+Package: com.be-huge.floating-view
+Version: 1.6.0-6
+Architecture: iphoneos-arm64e
+Maintainer: be-huge
+Installed-Size: 3360
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Size: 1771730
+MD5sum: cba48e5bea1e58f68bdb28b3b73e4c23
+SHA1: 0036b0f68922138498230c48df959572383a651a
+SHA256: 7ebdbc67e7d398d824996928358c051d29eb5085e61865b96d23b52dde23fab4
+Section: Tweaks
+Description: 分屏，不必太复杂，一切从简即可。
+Author: be-huge
+Name: floatingView
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.be-huge.floating-view.png
+
 Package: com.binglan.ccmotion
 Version: 1.0.1
 Architecture: iphoneos-arm64
@@ -11,6 +29,7 @@ Size: 1470740
 MD5sum: 22d2c8c20ddbd78fa3db30413cd937c1
 SHA1: c0adc656dd5903eaa15ac731267b5bc2f1c8c0b2
 SHA256: 5d4c0e3886d2ac08662f0703fe2ca0e0bdffc5cd05f6e6c0803ac3583275691c
+Description: 该插件为怂皮花蛋定制版
 Author: Binglan
 Name: CCMotion
 Section: Tweaks
@@ -30,6 +49,7 @@ MD5sum: 6b30fab6986ee1696971446a8244bf5c
 SHA1: d82d92d1badce0e6425b6f6db78227e76074df03
 SHA256: a6ef5cb8ae1cca38ca673f466079a175a0df9234263774cd06cea7c861687a82
 Section: Tweaks
+Description: 此版本为怂皮花蛋定制版
 Author: 冰蓝
 Name: CCPrimeX1 + CCPrimeX2
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccprimexmodules.png
@@ -46,6 +66,7 @@ MD5sum: 639a72aacf27ef05546bcd17ebc002a4
 SHA1: 3cc15b0689399bfd8a36c2e05e5ec36496448f08
 SHA256: 266501817137ed283c4f42ba5ac3aed6bdc7bdfe89b307ce258f273890f9ac99
 Section: Tweaks
+Description: 为系统设置增加视频背景
 Author: binglan
 Name: CCVideoBG
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccvideobg.png
@@ -62,6 +83,7 @@ MD5sum: 05ad3d9bd39b8575076dce77c3efc260
 SHA1: 89faa2bda8d70607b2033b3f580c746ddd7225d0
 SHA256: f4d86037c3c0bf5a7295280b0d33a15ca3b964c421c089e98ee7de1d6ad936fc
 Section: Tweaks
+Description: 为控制中心增加视频背景
 Author: binglan
 Name: 控制中心视频
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.kongzhibg.png
@@ -78,6 +100,7 @@ MD5sum: e1f452d3ec8ec51963a44a89a178d94a
 SHA1: ef80cc4c979426bc059bca6e4f3a672307a0052e
 SHA256: dd203fad4eb49c50a8098a17d70fdcc7dbbcdfc14b4f1a42fff65a034cc76ad9
 Section: Tweaks
+Description: 此版本为怂皮花蛋定制版
 Author: binglan
 Name: CCPrimeX
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.kongzhidiy.png
@@ -94,6 +117,7 @@ MD5sum: 50ea2347c91e1d5e76e52678e5c8277f
 SHA1: 2537efdc88fb5d440ec6d02e422b64ea2fe44f3a
 SHA256: 12ba8022728d7c71b53c89b1af08977d48bfbfcbf6a13cbd8adde33dc9909f41
 Section: Tweaks
+Description: 微信输入法优化
 Author: Binglan
 Name: WxKbHookDiy
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.wxkbhookdiy.png
@@ -109,8 +133,10 @@ MD5sum: 516dc72b3bc8221386b936add6ad82bf
 SHA1: e657d8340259f186259208002bec536350060757
 SHA256: 54b22bcfbdf7df1fc5defde7986f7b275cdbbb554ff083a2c515c67fbc40f244
 Section: 微信
+Description: DYins 微信增强插件
 Author: 怂皮花蛋
 Name: DYins
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.dyins.png
 
 Package: com.dns.floatingmusicball
 Version: 5.43.213
@@ -123,8 +149,10 @@ MD5sum: 9cd9db13900d414c53245724c08d222c
 SHA1: f6516d1d601a1717492fd0ecd0566c6020562e88
 SHA256: 4a6f46e4baecdbb5d6f053958bd78f7627e5665b2e570d29c80ffa32604fda80
 Section: Tweaks
+Description: 桌面播放器（安装版 · 仅注入 SpringBoard）
 Author: 怂皮花蛋
 Name: 悬浮播放器
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.floatingmusicball.png
 SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.json
 Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.json
 
@@ -139,8 +167,10 @@ MD5sum: bccc00a88b2b56daa56f9fa8ae14e1ff
 SHA1: 830c3c844c0602e40808fb60c78d65eaad3733fd
 SHA256: 717a0e4229268e0cacb2ee484d5dcbb13749310a02dfaefc79c47c48c8a7fecc
 Section: 微信
+Description: 只对微信生效的悬浮音乐播放器（zip 新编译版）
 Author: 怂皮花蛋
 Name: 悬浮音乐播放器-微信注入版
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.floatingmusicball.wx.png
 SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
 Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
 
@@ -155,8 +185,10 @@ MD5sum: 091f7e024ed4f7f6986c06c4d5b0bb4d
 SHA1: 3e52bfed5a501b34d6c5e73b7f857b49b5e63125
 SHA256: 17771db3fdd65d3d80bda8a8ee4a21eb18934a339a9d5d4a31fcc5e3082b1670
 Section: 微信
+Description: 微信库洛桌宠插件
 Author: 怂皮花蛋
 Name: KuroCat桌宠
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.kuropet.png
 
 Package: com.dns.videoshow
 Version: 1.0
@@ -169,8 +201,10 @@ MD5sum: 2547a764b21e4f5151b5ef4725efad96
 SHA1: 77249cf6c251cbe2ae73af945582168b805f50c1
 SHA256: 20967beb8890c542f40e24433941eacb1844b99cccc60ddc0c2e76be5d081d28
 Section: 微信
+Description: 微信悬浮视频展示插件
 Author: 怂皮花蛋
 Name: 悬浮视频展示
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.videoshow.png
 
 Package: com.dns.yierbubufresh
 Version: 1.0
@@ -183,8 +217,10 @@ MD5sum: 6bd4e01af3262d4408f35433dbf809c7
 SHA1: e0337e49568363d34960d89c5a68ea325b2270e9
 SHA256: 84ce546e0e6358e5583669362a4386bd874df7febb1dcbea865104e234f7891d
 Section: 微信
+Description: 微信一二布布桌宠插件
 Author: 怂皮花蛋
 Name: 源版一二布布
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.yierbubufresh.png
 
 Package: com.liuf.lddbg
 Version: 0.0.3
@@ -198,6 +234,7 @@ MD5sum: 43a7335af23df0994937ab03830f0752
 SHA1: b1c5547ce1be47476caa877cc4e4cb050ad718aa
 SHA256: a9ffbd7d09acb8b28650091362b08891cd8bfb07455f97fb8597ff2b908c168d
 Section: Tweaks
+Description: 给灵动岛添加炫彩背景效果 i!
 Author: liuf <1602389262>
 Name: 灵动岛背景
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.liuf.lddbg.png
@@ -214,6 +251,7 @@ MD5sum: ff6dced3be81919299acced9ef5826b9
 SHA1: b8a6510b33b4a73175ac115cf371b9bd0efc80c0
 SHA256: a529969d3f32666168c2df5a58252422a801513dd09acf1b18afc8e77519bc8e
 Section: Tweaks
+Description: 灵动岛视频背景 i!
 Author: liuf <1602389262>
 Name: 灵动岛视频背景
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.liuf.lddspbg.png
@@ -229,8 +267,10 @@ MD5sum: 6c66fa2884bd4710c2ddc38f10ca7077
 SHA1: 61bb700241c94370fb7d89373d272fa8d5b77f16
 SHA256: 4bd1e73f8537d8f3bfdadccb022cf131be112fbb8e4230404b4861c4bf9bc840
 Section: 微信
+Description: 微信发现页焦点增强插件
 Author: 怂皮花蛋
 Name: 发现焦点
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.local.discoverfocus.png
 
 Package: com.local.monkeymagnifier
 Version: 1.0
@@ -243,6 +283,7 @@ MD5sum: 2dfaa8c579b18105e7d7704593f3b3e7
 SHA1: 01060d7d9fbb5c8b1dc1c3b1a1c5efd10a389e48
 SHA256: 7374a62beb4629322af3978fc21e36d014e698e312a94c8b76095df75a64e1f3
 Section: 微信
+Description: 微信猴子放大镜插件（注入微信）
 Author: 怂皮花蛋
 Name: 猴子放大镜
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.local.monkeymagnifier.png
@@ -257,8 +298,10 @@ MD5sum: ad14824d4a1531da1313ffaf698c0c38
 SHA1: e4bcb702bd8280d8f461b9a60cf43566cc2fc664
 SHA256: 44ff6f69f54199fb3e9dcf52f15d4f555852eaf4407d2a2e26498b5bf7fda120
 Section: Tweaks
+Description: 在 iOS 便捷访问（单手模式）下拉后的空白区域循环播放视频背景。支持背景声音、窗口高度调节、素材选择与自动轮播。（rootless）
 Author: 怂皮花蛋
 Name: 怂皮花蛋的便携访问
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.local.reachvideo.png
 
 Package: com.sudanhuadan.ccvideo
 Version: 3.2.40
@@ -271,8 +314,10 @@ MD5sum: f5ac64ee0589892cbbf150f07bba9786
 SHA1: 7269359933ba0456b1add2358e0ff3dfad4f838c
 SHA256: 7d8210d8ea6af9a5d22e910ede52d9a71100a985d01280834e2d003633d35dc2
 Section: Tweaks
+Description: 控制中心视频模块（rootless）
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频模块
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.sudanhuadan.ccvideo.png
 
 Package: com.sudanhuadan.ccweather2
 Version: 2.5.2
@@ -286,6 +331,7 @@ MD5sum: fe2fab0364faee81a2bf7a9f66f39f89
 SHA1: d2a2008b16e2ffb9dddf6ed63ee49ab2eb2260f5
 SHA256: 601255e8f0b3f8fa74152057949143dc8c8cd8ac040b43741ef50eb7cff14719
 Section: Tweaks
+Description: 控制中心天气模块（fat 双切片 + CCSupport）。显示地址/天气/温度，支持图片/视频背景，含设置面板（尺寸 4x2/4x1、背景、开关）
 Author: 怂皮花蛋
 Name: 怂皮花蛋的天气模块
 Respring: false
@@ -302,8 +348,10 @@ MD5sum: 42a6f3060c1d4fae183b1f06c1e8638c
 SHA1: a4719a57448597c0043a1acd7db2bfe9a8a009b8
 SHA256: 48f0ca0ababa9bd375ef5365535147cefbf444925ee852bb15dc975d3dda622b
 Section: Tweaks
+Description: 在设置里查看手机的崩溃日志
 Author: 怂皮花蛋
 Name: 怂皮花蛋的崩溃日志
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.sudanhuadan.crashlogviewer.png
 
 Package: com.supidan.eneko
 Version: 2.3.9
@@ -317,8 +365,10 @@ MD5sum: 681cf4776ccbab5bf2f33049ebe50d22
 SHA1: 78eca29e73ae6a839852e74b93e3cce4e7019957
 SHA256: ebfa08e5a30cef978483e4628dd790e0b8ff77ced679ec90e732c426191001d2
 Section: Tweaks
+Description: 视频壁纸
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频壁纸
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.supidan.eneko.png
 
 Package: com.susu.ccuiplayer
 Version: 9.9.9-ends
@@ -332,6 +382,7 @@ MD5sum: 08100a3ed5afef9923033e22e2f99361
 SHA1: f4f110af75365824738bb27aebf36f0605646da0
 SHA256: c27c9a88820e05acba6275dfdc2967e37a73e2570ad3a969145a56ef06826b0c
 Section: Tweaks
+Description: 控制中心音频窗口背景插件
 Author: SuSu
 Name: CCUIPlayer
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.ccuiplayer.png
@@ -347,6 +398,7 @@ MD5sum: a86efbdfc8ed89efc113abca77736aaa
 SHA1: 43c987bede9979abc963c62c10a287b1d5bbfe8f
 SHA256: 72e9df6ff24bf62347f21b2bb9f14d8459022fca24a789b13ce6218b072c4a6c
 Section: Tweaks
+Description: ReachPlayer便捷访问音乐专辑
 Author: 苏苏
 Name: ReachPlayer音乐专辑
 Sileodepiction: https://www.susubaby.top/json/ReachPlayer/js.json
@@ -364,6 +416,7 @@ MD5sum: df020dd1a736cecc986b122e39a4871a
 SHA1: 33f30e7ed42877e226bb43054f672f786137caff
 SHA256: 897f2c792fcbab79d679b349f0290359d5ccba02220262def39f148f2df573ab
 Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
 Author: SuSu
 Name: SuspendedPets
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.suspendedpets.png
@@ -379,6 +432,7 @@ MD5sum: cd8d7a3c952b5e7cd2869c5595bc6bc4
 SHA1: 53e6f7460b2dedafb0a47be4d7326f7565675292
 SHA256: f55c007642be1d33406fc1f51ce913770e76d5eb204e9963adc0a7ed1358a105
 Section: Tweaks
+Description: 视频/图片播放器控制中心模块
 Author: 苏苏
 Name: SuVideo控制中心
 Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.suvideoplayercc.png
