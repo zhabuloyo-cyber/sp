@@ -1,3 +1,17 @@
+Package: com.dns.dyins
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dns.dyins_1.0_iphoneos-arm64.deb
+Size: 1655656
+MD5sum: 516dc72b3bc8221386b936add6ad82bf
+SHA1: e657d8340259f186259208002bec536350060757
+SHA256: 54b22bcfbdf7df1fc5defde7986f7b275cdbbb554ff083a2c515c67fbc40f244
+Section: 微信
+Author: 怂皮花蛋
+Name: DYins
+
 Package: com.dns.floatingmusicball
 Version: 5.43.213
 Architecture: iphoneos-arm64
@@ -15,20 +29,76 @@ SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dn
 Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.json
 
 Package: com.dns.floatingmusicball.wx
-Version: 5.43.222
+Version: 5.43.223
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
-Depends: mobilesubstrate
-Filename: debs/com.dns.floatingmusicball.wx_5.43.222_iphoneos-arm64.deb
-Size: 5081460
-MD5sum: c357c5cd2e53ba39f448db97627ecc81
-SHA1: 2bce2d328edf351ae4d28631b2ee69904d14b1c6
-SHA256: 553ec65469861d7c625ed821ff903cecb57e8f8d457faa7823808a3924263e84
-Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dns.floatingmusicball.wx_5.43.223_iphoneos-arm64.deb
+Size: 2434984
+MD5sum: bccc00a88b2b56daa56f9fa8ae14e1ff
+SHA1: 830c3c844c0602e40808fb60c78d65eaad3733fd
+SHA256: 717a0e4229268e0cacb2ee484d5dcbb13749310a02dfaefc79c47c48c8a7fecc
+Section: 微信
 Author: 怂皮花蛋
 Name: 悬浮音乐播放器-微信注入版
 SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
 Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
+
+Package: com.dns.kuropet
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dns.kuropet_1.0_iphoneos-arm64.deb
+Size: 939012
+MD5sum: 091f7e024ed4f7f6986c06c4d5b0bb4d
+SHA1: 3e52bfed5a501b34d6c5e73b7f857b49b5e63125
+SHA256: 17771db3fdd65d3d80bda8a8ee4a21eb18934a339a9d5d4a31fcc5e3082b1670
+Section: 微信
+Author: 怂皮花蛋
+Name: KuroCat桌宠
+
+Package: com.dns.videoshow
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dns.videoshow_1.0_iphoneos-arm64.deb
+Size: 104020
+MD5sum: 2547a764b21e4f5151b5ef4725efad96
+SHA1: 77249cf6c251cbe2ae73af945582168b805f50c1
+SHA256: 20967beb8890c542f40e24433941eacb1844b99cccc60ddc0c2e76be5d081d28
+Section: 微信
+Author: 怂皮花蛋
+Name: 悬浮视频展示
+
+Package: com.dns.yierbubufresh
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dns.yierbubufresh_1.0_iphoneos-arm64.deb
+Size: 1342968
+MD5sum: 6bd4e01af3262d4408f35433dbf809c7
+SHA1: e0337e49568363d34960d89c5a68ea325b2270e9
+SHA256: 84ce546e0e6358e5583669362a4386bd874df7febb1dcbea865104e234f7891d
+Section: 微信
+Author: 怂皮花蛋
+Name: 源版一二布布
+
+Package: com.local.discoverfocus
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.local.discoverfocus_1.0_iphoneos-arm64.deb
+Size: 57324
+MD5sum: 6c66fa2884bd4710c2ddc38f10ca7077
+SHA1: 61bb700241c94370fb7d89373d272fa8d5b77f16
+SHA256: 4bd1e73f8537d8f3bfdadccb022cf131be112fbb8e4230404b4861c4bf9bc840
+Section: 微信
+Author: 怂皮花蛋
+Name: 发现焦点
 
 Package: com.local.reachvideo
 Version: 4.14
