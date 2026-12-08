@@ -30,6 +30,19 @@ Name: 悬浮音乐播放器-微信注入版
 SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
 Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
 
+Package: com.local.reachvideo
+Version: 4.14
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Filename: debs/com.local.reachvideo_4.14_iphoneos-arm64.deb
+Size: 100432
+MD5sum: ad14824d4a1531da1313ffaf698c0c38
+SHA1: e4bcb702bd8280d8f461b9a60cf43566cc2fc664
+SHA256: 44ff6f69f54199fb3e9dcf52f15d4f555852eaf4407d2a2e26498b5bf7fda120
+Section: Tweaks
+Author: 怂皮花蛋
+Name: 怂皮花蛋的便携访问
+
 Package: com.sudanhuadan.ccvideo
 Version: 3.2.40
 Architecture: iphoneos-arm64
@@ -43,3 +56,32 @@ SHA256: 7d8210d8ea6af9a5d22e910ede52d9a71100a985d01280834e2d003633d35dc2
 Section: Tweaks
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频模块
+
+Package: com.sudanhuadan.crashlogviewer
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: firmware (>= 15.0)
+Filename: debs/com.sudanhuadan.crashlogviewer_1.1.0_iphoneos-arm64.deb
+Size: 21772
+MD5sum: 42a6f3060c1d4fae183b1f06c1e8638c
+SHA1: a4719a57448597c0043a1acd7db2bfe9a8a009b8
+SHA256: 48f0ca0ababa9bd375ef5365535147cefbf444925ee852bb15dc975d3dda622b
+Section: Tweaks
+Author: 怂皮花蛋
+Name: 怂皮花蛋的崩溃日志
+
+Package: com.supidan.eneko
+Version: 2.3.9
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: debs/com.supidan.eneko_2.3.9_iphoneos-arm64.deb
+Size: 178596
+MD5sum: 681cf4776ccbab5bf2f33049ebe50d22
+SHA1: 78eca29e73ae6a839852e74b93e3cce4e7019957
+SHA256: ebfa08e5a30cef978483e4628dd790e0b8ff77ced679ec90e732c426191001d2
+Section: Tweaks
+Author: 怂皮花蛋
+Name: 怂皮花蛋的视频壁纸
