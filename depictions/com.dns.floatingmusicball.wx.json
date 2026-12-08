@@ -11,19 +11,19 @@
           "class": "DepictionScreenshotsView",
           "screenshots": [
             {
-              "url": "https://zhabuloyo-cyber.github.io/supidan-repo/screenshots/fmb-1.jpg",
+              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/fmb-1.jpg",
               "accessibilityText": "悬浮音乐播放器预览图1",
               "width": 1249,
               "height": 1438
             },
             {
-              "url": "https://zhabuloyo-cyber.github.io/supidan-repo/screenshots/fmb-2.jpg",
+              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/fmb-2.jpg",
               "accessibilityText": "悬浮音乐播放器预览图2",
               "width": 1246,
               "height": 1462
             },
             {
-              "url": "https://zhabuloyo-cyber.github.io/supidan-repo/screenshots/fmb-3.jpg",
+              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/fmb-3.jpg",
               "accessibilityText": "悬浮音乐播放器预览图3",
               "width": 1230,
               "height": 1433

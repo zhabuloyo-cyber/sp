@@ -9,7 +9,7 @@ dpkg-scanpackages -m debs /dev/null > dists/stable/main/binary-iphoneos-arm64/Pa
 # 2. 后处理：保留简介（Description）；规范 Section；挂图标 Icon 与 SileoDepiction/Depiction
 python3 - << 'PYPOST'
 import os, re
-BASE = 'https://zhabuloyo-cyber.github.io/supidan-repo'
+BASE = 'https://zhabuloyo-cyber.github.io/sp'
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
 out = []

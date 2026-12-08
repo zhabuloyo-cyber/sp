@@ -14,7 +14,7 @@ Section: Tweaks
 Description: 分屏，不必太复杂，一切从简即可。
 Author: be-huge
 Name: floatingView
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.be-huge.floating-view.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.be-huge.floating-view.png
 
 Package: com.binglan.ccmotion
 Version: 1.0.1
@@ -33,7 +33,7 @@ Description: 该插件为怂皮花蛋定制版
 Author: Binglan
 Name: CCMotion
 Section: Tweaks
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccmotion.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccmotion.png
 
 Package: com.binglan.ccprimexmodules
 Version: 1.1.1
@@ -52,7 +52,7 @@ Section: Tweaks
 Description: 此版本为怂皮花蛋定制版
 Author: 冰蓝
 Name: CCPrimeX1 + CCPrimeX2
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccprimexmodules.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccprimexmodules.png
 
 Package: com.binglan.ccvideobg
 Version: 1.0.0
@@ -69,7 +69,7 @@ Section: Tweaks
 Description: 为系统设置增加视频背景
 Author: binglan
 Name: CCVideoBG
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccvideobg.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccvideobg.png
 
 Package: com.binglan.kongzhibg
 Version: 1.0.2
@@ -86,7 +86,7 @@ Section: Tweaks
 Description: 为控制中心增加视频背景
 Author: binglan
 Name: 控制中心视频
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.kongzhibg.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.kongzhibg.png
 
 Package: com.binglan.kongzhidiy
 Version: 9.9.9
@@ -103,7 +103,7 @@ Section: Tweaks
 Description: 此版本为怂皮花蛋定制版
 Author: binglan
 Name: CCPrimeX
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.kongzhidiy.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.kongzhidiy.png
 
 Package: com.binglan.wxkbhookdiy
 Version: 1.0.0
@@ -120,7 +120,7 @@ Section: Tweaks
 Description: 微信输入法优化
 Author: Binglan
 Name: WxKbHookDiy
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.wxkbhookdiy.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.wxkbhookdiy.png
 
 Package: com.dns.dyins
 Version: 1.0
@@ -136,7 +136,7 @@ Section: 微信
 Description: DYins 微信增强插件
 Author: 怂皮花蛋
 Name: DYins
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.dyins.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.dyins.png
 
 Package: com.dns.floatingmusicball
 Version: 5.43.213
@@ -152,9 +152,9 @@ Section: Tweaks
 Description: 桌面播放器（安装版 · 仅注入 SpringBoard）
 Author: 怂皮花蛋
 Name: 悬浮播放器
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.floatingmusicball.png
-SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.json
-Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.json
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.floatingmusicball.png
+SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.json
+Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.json
 
 Package: com.dns.floatingmusicball.wx
 Version: 5.43.223
@@ -170,9 +170,9 @@ Section: 微信
 Description: 只对微信生效的悬浮音乐播放器（zip 新编译版）
 Author: 怂皮花蛋
 Name: 悬浮音乐播放器-微信注入版
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.floatingmusicball.wx.png
-SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
-Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.floatingmusicball.wx.png
+SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.wx.json
+Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.wx.json
 
 Package: com.dns.kuropet
 Version: 1.0
@@ -188,7 +188,7 @@ Section: 微信
 Description: 微信库洛桌宠插件
 Author: 怂皮花蛋
 Name: KuroCat桌宠
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.kuropet.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.kuropet.png
 
 Package: com.dns.videoshow
 Version: 1.0
@@ -204,7 +204,7 @@ Section: 微信
 Description: 微信悬浮视频展示插件
 Author: 怂皮花蛋
 Name: 悬浮视频展示
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.videoshow.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.videoshow.png
 
 Package: com.dns.yierbubufresh
 Version: 1.0
@@ -220,7 +220,7 @@ Section: 微信
 Description: 微信一二布布桌宠插件
 Author: 怂皮花蛋
 Name: 源版一二布布
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.dns.yierbubufresh.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubufresh.png
 
 Package: com.liuf.lddbg
 Version: 0.0.3
@@ -237,7 +237,7 @@ Section: Tweaks
 Description: 给灵动岛添加炫彩背景效果 i!
 Author: liuf <1602389262>
 Name: 灵动岛背景
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.liuf.lddbg.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.liuf.lddbg.png
 
 Package: com.liuf.lddspbg
 Version: 1.0.0
@@ -254,7 +254,7 @@ Section: Tweaks
 Description: 灵动岛视频背景 i!
 Author: liuf <1602389262>
 Name: 灵动岛视频背景
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.liuf.lddspbg.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.liuf.lddspbg.png
 
 Package: com.local.discoverfocus
 Version: 1.0
@@ -270,7 +270,7 @@ Section: 微信
 Description: 微信发现页焦点增强插件
 Author: 怂皮花蛋
 Name: 发现焦点
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.local.discoverfocus.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.discoverfocus.png
 
 Package: com.local.monkeymagnifier
 Version: 1.0
@@ -286,7 +286,7 @@ Section: 微信
 Description: 微信猴子放大镜插件（注入微信）
 Author: 怂皮花蛋
 Name: 猴子放大镜
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.local.monkeymagnifier.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.monkeymagnifier.png
 
 Package: com.local.reachvideo
 Version: 4.14
@@ -301,7 +301,7 @@ Section: Tweaks
 Description: 在 iOS 便捷访问（单手模式）下拉后的空白区域循环播放视频背景。支持背景声音、窗口高度调节、素材选择与自动轮播。（rootless）
 Author: 怂皮花蛋
 Name: 怂皮花蛋的便携访问
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.local.reachvideo.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.reachvideo.png
 
 Package: com.sudanhuadan.ccvideo
 Version: 3.2.40
@@ -317,7 +317,7 @@ Section: Tweaks
 Description: 控制中心视频模块（rootless）
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频模块
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.sudanhuadan.ccvideo.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.ccvideo.png
 
 Package: com.sudanhuadan.ccweather2
 Version: 2.5.2
@@ -335,7 +335,7 @@ Description: 控制中心天气模块（fat 双切片 + CCSupport）。显示地
 Author: 怂皮花蛋
 Name: 怂皮花蛋的天气模块
 Respring: false
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.sudanhuadan.ccweather2.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.ccweather2.png
 
 Package: com.sudanhuadan.crashlogviewer
 Version: 1.1.0
@@ -351,7 +351,7 @@ Section: Tweaks
 Description: 在设置里查看手机的崩溃日志
 Author: 怂皮花蛋
 Name: 怂皮花蛋的崩溃日志
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.sudanhuadan.crashlogviewer.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.crashlogviewer.png
 
 Package: com.supidan.eneko
 Version: 2.3.9
@@ -368,7 +368,7 @@ Section: Tweaks
 Description: 视频壁纸
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频壁纸
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.supidan.eneko.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.eneko.png
 
 Package: com.susu.ccuiplayer
 Version: 9.9.9-ends
@@ -385,7 +385,7 @@ Section: Tweaks
 Description: 控制中心音频窗口背景插件
 Author: SuSu
 Name: CCUIPlayer
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.ccuiplayer.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.ccuiplayer.png
 
 Package: com.susu.reachplayer
 Version: 5.0.0
@@ -402,7 +402,7 @@ Description: ReachPlayer便捷访问音乐专辑
 Author: 苏苏
 Name: ReachPlayer音乐专辑
 Sileodepiction: https://www.susubaby.top/json/ReachPlayer/js.json
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.reachplayer.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.reachplayer.png
 
 Package: com.susu.suspendedpets
 Version: 1.1
@@ -419,7 +419,7 @@ Section: Tweaks
 Description: An awesome MobileSubstrate tweak!
 Author: SuSu
 Name: SuspendedPets
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.suspendedpets.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suspendedpets.png
 
 Package: com.susu.suvideoplayercc
 Version: 1.2.2
@@ -435,4 +435,4 @@ Section: Tweaks
 Description: 视频/图片播放器控制中心模块
 Author: 苏苏
 Name: SuVideo控制中心
-Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.suvideoplayercc.png
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suvideoplayercc.png
