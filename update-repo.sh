@@ -15,7 +15,7 @@ NAME_MAP = {
     'com.binglan.ccperspective': '控制中心放大镜',
     'com.binglan.filmphotos': '照片滤镜增强',
     'com.binglan.flexmusic': 'FlexMusic',
-    'com.binglanqjsy.deb': '冰蓝截图增强',
+    'com.binglanqjsy.deb': '全局水印',
     'com.local.appstorebg': 'App Store 透明',
     'com.mrgcgamer.libgcuniversal': 'LibGcUniversal 通用库',
 }
