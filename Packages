@@ -359,6 +359,22 @@ Author: 怂皮花蛋
 Name: 发现焦点
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.discoverfocus.png
 
+Package: com.local.monsterdeleterwx
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.local.monsterdeleterwx_1.0_iphoneos-arm64.deb
+Size: 21105780
+MD5sum: 805ab438897c7faa0b66a8f0298b12a1
+SHA1: d712e9dde730562cd8779ec0a6d309be8657816c
+SHA256: a47a4169c9065b5f95746c0fe3ad278fc678bcc176f89adf8d4f4076df288164
+Section: 微信
+Description: 微信打怪兽小游戏插件（注入微信）
+Author: 怂皮花蛋
+Name: 怪兽删除器 (微信)
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.monsterdeleterwx.png
+
 Package: com.local.reachvideo
 Version: 4.14
 Architecture: iphoneos-arm64
