@@ -35,6 +35,22 @@ Name: CCMotion
 Section: Tweaks
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccmotion.png
 
+Package: com.binglan.ccperspective
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Binglan
+Installed-Size: 348
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: debs/com.binglan.ccperspective_1.0.1_iphoneos-arm64e.deb
+Size: 146180
+MD5sum: 1038e7648461999601f7af97b59aa5cc
+SHA1: 98f24d2ef0b82839554f25afcd5b4ab18e26e0fc
+SHA256: 3f5a6e0b0900488379d0a244d5c3ac0bb2a8ec821032b512c21784635834ec18
+Section: Tweaks
+Description: 控制中心放大镜模块，禁止用来看批。
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccperspective.png
+
 Package: com.binglan.ccprimexmodules
 Version: 1.1.1
 Architecture: iphoneos-arm64
@@ -70,6 +86,40 @@ Description: 为系统设置增加视频背景
 Author: binglan
 Name: CCVideoBG
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccvideobg.png
+
+Package: com.binglan.filmphotos
+Version: 1.0.7-1
+Architecture: iphoneos-arm64e
+Maintainer: 冰蓝
+Installed-Size: 2776
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit
+Filename: debs/com.binglan.filmphotos_1.0.7-1_iphoneos-arm64e.deb
+Size: 2717804
+MD5sum: 87858d13c9a3f634f75c02c753fd6f3b
+SHA1: 455a666978a875278ec92b5641c75aad9dfce051
+SHA256: e50c01c56b7b4704cb7127128afdc13997a292dc31bd14fc0fbc440aadb3565e
+Section: Tweaks
+Description: 为系统照片编辑增加富士、拍立得等 lut 预设，以及一些个性化小功能。（无根 rootless 版，安装到 /var/jb）
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.filmphotos.png
+
+Package: com.binglan.flexmusic
+Version: 1.1.6
+Architecture: iphoneos-arm64e
+Maintainer: Binglan
+Installed-Size: 5484
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.binglan.music
+Replaces: com.binglan.music
+Filename: debs/com.binglan.flexmusic_1.1.6_iphoneos-arm64e.deb
+Size: 4595046
+MD5sum: 7d428d2c23ec771590bd9e471c55af36
+SHA1: 32d00b867ca23e4f6adc57b5b148f59cd54f59d8
+SHA256: 9443f7cc6f488a795b6e2652ffdc0c171b918899c4526755631de591f41eab3c
+Description: 打破沉闷，唤醒界面的灵动 — by Binglan
+Section: Tweaks
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.flexmusic.png
 
 Package: com.binglan.kongzhibg
 Version: 1.0.2
@@ -121,6 +171,22 @@ Description: 微信输入法优化
 Author: Binglan
 Name: WxKbHookDiy
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.wxkbhookdiy.png
+
+Package: com.binglanqjsy.deb
+Version: 4.1.7-end
+Architecture: iphoneos-arm64e
+Maintainer: 冰蓝
+Installed-Size: 2576
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.binglanqjsy.deb_4.1.7-end_iphoneos-arm64e.deb
+Size: 1072140
+MD5sum: 1b75ecd0961a31687a3a4af6f66f26b7
+SHA1: 84896f65d56d3c240af661b1ee1254a320329034
+SHA256: e9e4ba054ea9236503bd46ba98f120e42e381206668ed2ac0af0e6dad9db98ef
+Section: Tweaks
+Description: 让简单截图，拥有更多可能。
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglanqjsy.deb.png
 
 Package: com.dns.dyins
 Version: 1.0
@@ -222,6 +288,23 @@ Author: 怂皮花蛋
 Name: 源版一二布布
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubufresh.png
 
+Package: com.fusheng.dynamicisland
+Version: 6.6.6
+Architecture: iphoneos-arm64e
+Maintainer: 浮生
+Installed-Size: 3208
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
+Conflicts: com.fusheng.aperturex
+Filename: debs/com.fusheng.dynamicisland_6.6.6_iphoneos-arm64e.deb
+Size: 1608788
+MD5sum: e42f27b15bdcfa6627a41263e6b8a438
+SHA1: d134e7fe4c615b19b574d7aa09ed1ce10c293084
+SHA256: ae4219016be9aa82976d7e664709080eb7467f317f5bea7bc665b172aea717b4
+Section: Tweaks
+Description: 每个位置都有自己的节奏与画面
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.fusheng.dynamicisland.png
+
 Package: com.liuf.lddbg
 Version: 0.0.3
 Architecture: iphoneos-arm64
@@ -255,6 +338,22 @@ Description: 灵动岛视频背景 i!
 Author: liuf <1602389262>
 Name: 灵动岛视频背景
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.liuf.lddspbg.png
+
+Package: com.local.appstorebg
+Version: 2.4.1
+Architecture: iphoneos-arm64e
+Maintainer: 怂皮花蛋
+Installed-Size: 220
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/com.local.appstorebg_2.4.1_iphoneos-arm64e.deb
+Size: 178682
+MD5sum: 7566520316f337383d6a327048abfaf6
+SHA1: 793d8986461a23caf7d0e5f7c2a567471fc68f0d
+SHA256: b3e2d7fd81084a7130dc52010bdb1c96590febbeafe048d0fca8b1c1b5c09b5e
+Section: Tweaks
+Description: App Store 顶栏底栏透明
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.appstorebg.png
 
 Package: com.local.discoverfocus
 Version: 1.0
@@ -318,6 +417,22 @@ Description: 汽水音乐增强插件，注入汽水音乐 App（Luna）
 Author: 怂皮花蛋
 Name: 汽水音乐增强 (Luna)
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.luna.enhance.png
+
+Package: com.mrgcgamer.libgcuniversal
+Version: 1.7.0
+Architecture: iphoneos-arm64e
+Maintainer: MrGcGamer
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Size: 166990
+MD5sum: 0b2767552471e82e647968cbf253eac4
+SHA1: 0af7622001a3f924ac2d47798570f8701e115667
+SHA256: 7c0a86440cec7567617e427d2cdf01dbb70cfefa10cd3461a7aaf016ede499b0
+Section: Tweaks
+Description: 开发通用库，部分插件需要此依赖，转换支持roothide。
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.mrgcgamer.libgcuniversal.png
 
 Package: com.sudanhuadan.ccvideo
 Version: 3.2.40
@@ -452,3 +567,36 @@ Description: 视频/图片播放器控制中心模块
 Author: 苏苏
 Name: SuVideo控制中心
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suvideoplayercc.png
+
+Package: fusheng.daynightswitch
+Version: 6.6.6
+Architecture: iphoneos-arm64e
+Maintainer: 浮生
+Installed-Size: 2071
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/fusheng.daynightswitch_6.6.6_iphoneos-arm64e.deb
+Size: 1151056
+MD5sum: 5be91b58e15c2d0706a0b63566645e8f
+SHA1: bd50bb348f0ddb32775962e16c4e44210a4a9ba7
+SHA256: ac61ca523d6a2934f43cf2fe342252203ee1b5f0907f17ffddcfe4d98e925522
+Section: Tweaks
+Description: 把日夜风景装进一枚小开关,让每一次轻触都有自己的模样。
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/fusheng.daynightswitch.png
+
+Package: iya.iapple.liquidass
+Version: 0.1.1b+banana54
+Architecture: iphoneos-arm64e
+Maintainer: Banana
+Installed-Size: 9320
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.liquidass.zh-hans
+Replaces: dylv.liquidass, dylv.liquidass.zh-hans
+Provides: dylv.liquidass
+Filename: debs/iya.iapple.liquidass_0.1.1b+banana54_iphoneos-arm64e.deb
+Size: 5371400
+MD5sum: 9f143319b1b2d17556832d101c6563d3
+SHA1: 409f7b0726dc95200e4b101deeb2d025d8917e4b
+SHA256: 0810ba81bc5503a9a29d619f0ba99aceddca6ab587f6624e7b3ede200351b180
+Section: Tweaks
+Description: next level diarrhea
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/iya.iapple.liquidass.png
