@@ -288,23 +288,6 @@ Author: 怂皮花蛋
 Name: 源版一二布布
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubufresh.png
 
-Package: com.fusheng.dynamicisland
-Version: 6.6.6
-Architecture: iphoneos-arm64e
-Maintainer: 浮生
-Installed-Size: 3208
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
-Conflicts: com.fusheng.aperturex
-Filename: debs/com.fusheng.dynamicisland_6.6.6_iphoneos-arm64e.deb
-Size: 1608788
-MD5sum: e42f27b15bdcfa6627a41263e6b8a438
-SHA1: d134e7fe4c615b19b574d7aa09ed1ce10c293084
-SHA256: ae4219016be9aa82976d7e664709080eb7467f317f5bea7bc665b172aea717b4
-Section: Tweaks
-Description: 每个位置都有自己的节奏与画面
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.fusheng.dynamicisland.png
-
 Package: com.liuf.lddbg
 Version: 0.0.3
 Architecture: iphoneos-arm64
@@ -567,36 +550,3 @@ Description: 视频/图片播放器控制中心模块
 Author: 苏苏
 Name: SuVideo控制中心
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suvideoplayercc.png
-
-Package: fusheng.daynightswitch
-Version: 6.6.6
-Architecture: iphoneos-arm64e
-Maintainer: 浮生
-Installed-Size: 2071
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/fusheng.daynightswitch_6.6.6_iphoneos-arm64e.deb
-Size: 1151056
-MD5sum: 5be91b58e15c2d0706a0b63566645e8f
-SHA1: bd50bb348f0ddb32775962e16c4e44210a4a9ba7
-SHA256: ac61ca523d6a2934f43cf2fe342252203ee1b5f0907f17ffddcfe4d98e925522
-Section: Tweaks
-Description: 把日夜风景装进一枚小开关,让每一次轻触都有自己的模样。
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/fusheng.daynightswitch.png
-
-Package: iya.iapple.liquidass
-Version: 0.1.1b+banana54
-Architecture: iphoneos-arm64e
-Maintainer: Banana
-Installed-Size: 9320
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
-Conflicts: dylv.liquidass, dylv.liquidass.zh-hans
-Replaces: dylv.liquidass, dylv.liquidass.zh-hans
-Provides: dylv.liquidass
-Filename: debs/iya.iapple.liquidass_0.1.1b+banana54_iphoneos-arm64e.deb
-Size: 5371400
-MD5sum: 9f143319b1b2d17556832d101c6563d3
-SHA1: 409f7b0726dc95200e4b101deeb2d025d8917e4b
-SHA256: 0810ba81bc5503a9a29d619f0ba99aceddca6ab587f6624e7b3ede200351b180
-Section: Tweaks
-Description: next level diarrhea
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/iya.iapple.liquidass.png
