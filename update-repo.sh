@@ -38,6 +38,10 @@ for b in blocks:
         lines.append('Section: Tweaks')
     if m:
         pkg = m.group(1)
+        # 微信注入类插件归入「微信」分类（与 com.dns.yierbubufresh 等同属微信桌宠）
+        WEIXIN_PKGS = {'com.dns.yierbubu'}
+        if pkg in WEIXIN_PKGS:
+            lines = [('Section: 微信' if l.startswith('Section:') else l) for l in lines]
         # 补 Name：control 无 Name 时按映射表补友好显示名
         if not any(l.startswith('Name:') for l in lines) and pkg in NAME_MAP:
             lines.append(f'Name: {NAME_MAP[pkg]}')
