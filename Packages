@@ -303,6 +303,22 @@ Author: 怂皮花蛋
 Name: 怂皮花蛋的便携访问
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.reachvideo.png
 
+Package: com.luna.enhance
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.luna.enhance_1.0_iphoneos-arm64e.deb
+Size: 571316
+MD5sum: 23b89e92edf5aa9d340f6bbb000593fe
+SHA1: 6b11e78789e9e96d98785145828ad34616077131
+SHA256: 2eaf17122597b260f33afbaed516e396fa929bcfbfa0edf8c69176d382716cfd
+Section: 汽水音乐
+Description: 汽水音乐增强插件，注入汽水音乐 App（Luna）
+Author: 怂皮花蛋
+Name: 汽水音乐增强 (Luna)
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.luna.enhance.png
+
 Package: com.sudanhuadan.ccvideo
 Version: 3.2.40
 Architecture: iphoneos-arm64

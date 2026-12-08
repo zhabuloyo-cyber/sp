@@ -19,9 +19,9 @@ for b in blocks:
     m = re.search(r'^Package: (.+)$', b, re.M)
     # 保留 Description（包简介，Sileo 包名下方显示）；仅去掉 deb 自带的旧 Icon 外链（统一改挂本地图标）
     lines = [l for l in b.split('\n') if not l.startswith('Icon:')]
-    # 规范 Section：控制中心/中文"插件"统一为 Tweaks，保留"微信"/"Utilities"；缺失则补 Tweaks
+    # 规范 Section：控制中心/中文"插件"统一为 Tweaks，保留"微信"/"汽水音乐"/"Utilities"；缺失则补 Tweaks
     lines = [
-        ('Section: Tweaks' if l.startswith('Section:') and l.split(': ',1)[1] not in ('微信','Tweaks','Utilities')
+        ('Section: Tweaks' if l.startswith('Section:') and l.split(': ',1)[1] not in ('微信','汽水音乐','Tweaks','Utilities')
          else l)
         for l in lines
     ]
