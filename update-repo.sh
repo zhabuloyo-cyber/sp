@@ -10,6 +10,15 @@ dpkg-scanpackages -m debs /dev/null > dists/stable/main/binary-iphoneos-arm64/Pa
 python3 - << 'PYPOST'
 import os, re
 BASE = 'https://zhabuloyo-cyber.github.io/sp'
+# 缺 Name 字段的包（repack deb control 未带 Name），按包名补友好显示名
+NAME_MAP = {
+    'com.binglan.ccperspective': '控制中心放大镜',
+    'com.binglan.filmphotos': '照片滤镜增强',
+    'com.binglan.flexmusic': 'FlexMusic',
+    'com.binglanqjsy.deb': '冰蓝截图增强',
+    'com.local.appstorebg': 'App Store 透明',
+    'com.mrgcgamer.libgcuniversal': 'LibGcUniversal 通用库',
+}
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
 out = []
@@ -29,6 +38,9 @@ for b in blocks:
         lines.append('Section: Tweaks')
     if m:
         pkg = m.group(1)
+        # 补 Name：control 无 Name 时按映射表补友好显示名
+        if not any(l.startswith('Name:') for l in lines) and pkg in NAME_MAP:
+            lines.append(f'Name: {NAME_MAP[pkg]}')
         # 图标：icons/<包名>.png 存在即挂
         if os.path.exists(f'icons/{pkg}.png'):
             lines.append(f'Icon: {BASE}/icons/{pkg}.png')

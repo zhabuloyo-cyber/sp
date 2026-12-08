@@ -49,6 +49,7 @@ SHA1: 98f24d2ef0b82839554f25afcd5b4ab18e26e0fc
 SHA256: 3f5a6e0b0900488379d0a244d5c3ac0bb2a8ec821032b512c21784635834ec18
 Section: Tweaks
 Description: 控制中心放大镜模块，禁止用来看批。
+Name: 控制中心放大镜
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccperspective.png
 
 Package: com.binglan.ccprimexmodules
@@ -101,6 +102,7 @@ SHA1: 455a666978a875278ec92b5641c75aad9dfce051
 SHA256: e50c01c56b7b4704cb7127128afdc13997a292dc31bd14fc0fbc440aadb3565e
 Section: Tweaks
 Description: 为系统照片编辑增加富士、拍立得等 lut 预设，以及一些个性化小功能。（无根 rootless 版，安装到 /var/jb）
+Name: 照片滤镜增强
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.filmphotos.png
 
 Package: com.binglan.flexmusic
@@ -119,6 +121,7 @@ SHA1: 32d00b867ca23e4f6adc57b5b148f59cd54f59d8
 SHA256: 9443f7cc6f488a795b6e2652ffdc0c171b918899c4526755631de591f41eab3c
 Description: 打破沉闷，唤醒界面的灵动 — by Binglan
 Section: Tweaks
+Name: FlexMusic
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.flexmusic.png
 
 Package: com.binglan.kongzhibg
@@ -186,6 +189,7 @@ SHA1: 84896f65d56d3c240af661b1ee1254a320329034
 SHA256: e9e4ba054ea9236503bd46ba98f120e42e381206668ed2ac0af0e6dad9db98ef
 Section: Tweaks
 Description: 让简单截图，拥有更多可能。
+Name: 冰蓝截图增强
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglanqjsy.deb.png
 
 Package: com.dns.dyins
@@ -336,6 +340,7 @@ SHA1: 793d8986461a23caf7d0e5f7c2a567471fc68f0d
 SHA256: b3e2d7fd81084a7130dc52010bdb1c96590febbeafe048d0fca8b1c1b5c09b5e
 Section: Tweaks
 Description: App Store 顶栏底栏透明
+Name: App Store 透明
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.appstorebg.png
 
 Package: com.local.discoverfocus
@@ -415,6 +420,7 @@ SHA1: 0af7622001a3f924ac2d47798570f8701e115667
 SHA256: 7c0a86440cec7567617e427d2cdf01dbb70cfefa10cd3461a7aaf016ede499b0
 Section: Tweaks
 Description: 开发通用库，部分插件需要此依赖，转换支持roothide。
+Name: LibGcUniversal 通用库
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.mrgcgamer.libgcuniversal.png
 
 Package: com.sudanhuadan.ccvideo
