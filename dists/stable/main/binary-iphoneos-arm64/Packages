@@ -31,15 +31,15 @@ SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dn
 Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
 
 Package: com.sudanhuadan.ccvideo
-Version: 3.2.39
+Version: 3.2.40
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 512
-Filename: debs/com.sudanhuadan.ccvideo_3.2.39_iphoneos-arm64.deb
-Size: 155980
-MD5sum: 3b9787d5ae40e9cbdf945e788a9b6b40
-SHA1: 994f225ee4fb4b38b6f01404cd61bad7346ae65c
-SHA256: 4bd134b99bea1b3ffce0b49ae9b24e0133e52ade1b429e5d67b00b198cb03ba5
-Section: Addons (ControlCenter)
+Filename: debs/com.sudanhuadan.ccvideo_3.2.40_iphoneos-arm64.deb
+Size: 156076
+MD5sum: f5ac64ee0589892cbbf150f07bba9786
+SHA1: 7269359933ba0456b1add2358e0ff3dfad4f838c
+SHA256: 7d8210d8ea6af9a5d22e910ede52d9a71100a985d01280834e2d003633d35dc2
+Section: Tweaks
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频模块
