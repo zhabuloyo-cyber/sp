@@ -1,3 +1,103 @@
+Package: com.binglan.ccmotion
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Binglan
+Installed-Size: 3296
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.binglan.ccbackground
+Replaces: com.binglan.ccbackground
+Filename: debs/com.binglan.ccmotion_1.0.1_iphoneos-arm64.deb
+Size: 1470740
+MD5sum: 22d2c8c20ddbd78fa3db30413cd937c1
+SHA1: c0adc656dd5903eaa15ac731267b5bc2f1c8c0b2
+SHA256: 5d4c0e3886d2ac08662f0703fe2ca0e0bdffc5cd05f6e6c0803ac3583275691c
+Author: Binglan
+Name: CCMotion
+Section: Tweaks
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccmotion.png
+
+Package: com.binglan.ccprimexmodules
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 460
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, com.opa334.ccsupport, com.binglan.kongzhidiy (>= 2.3.18)
+Conflicts: com.binglan.ccprimex1, com.binglan.ccprimex2
+Replaces: com.binglan.ccprimex1, com.binglan.ccprimex2
+Filename: debs/com.binglan.ccprimexmodules_1.1.1_iphoneos-arm64.deb
+Size: 45578
+MD5sum: 6b30fab6986ee1696971446a8244bf5c
+SHA1: d82d92d1badce0e6425b6f6db78227e76074df03
+SHA256: a6ef5cb8ae1cca38ca673f466079a175a0df9234263774cd06cea7c861687a82
+Section: Tweaks
+Author: 冰蓝
+Name: CCPrimeX1 + CCPrimeX2
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccprimexmodules.png
+
+Package: com.binglan.ccvideobg
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 400
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.binglan.ccvideobg_1.0.0_iphoneos-arm64.deb
+Size: 30392
+MD5sum: 639a72aacf27ef05546bcd17ebc002a4
+SHA1: 3cc15b0689399bfd8a36c2e05e5ec36496448f08
+SHA256: 266501817137ed283c4f42ba5ac3aed6bdc7bdfe89b307ce258f273890f9ac99
+Section: Tweaks
+Author: binglan
+Name: CCVideoBG
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.ccvideobg.png
+
+Package: com.binglan.kongzhibg
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 436
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.binglan.kongzhibg_1.0.2_iphoneos-arm64.deb
+Size: 41738
+MD5sum: 05ad3d9bd39b8575076dce77c3efc260
+SHA1: 89faa2bda8d70607b2033b3f580c746ddd7225d0
+SHA256: f4d86037c3c0bf5a7295280b0d33a15ca3b964c421c089e98ee7de1d6ad936fc
+Section: Tweaks
+Author: binglan
+Name: 控制中心视频
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.kongzhibg.png
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 1856
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 440260
+MD5sum: e1f452d3ec8ec51963a44a89a178d94a
+SHA1: ef80cc4c979426bc059bca6e4f3a672307a0052e
+SHA256: dd203fad4eb49c50a8098a17d70fdcc7dbbcdfc14b4f1a42fff65a034cc76ad9
+Section: Tweaks
+Author: binglan
+Name: CCPrimeX
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.kongzhidiy.png
+
+Package: com.binglan.wxkbhookdiy
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Binglan
+Installed-Size: 1932
+Depends: firmware (>= 16.0)
+Filename: debs/com.binglan.wxkbhookdiy_1.0.0_iphoneos-arm64e.deb
+Size: 660304
+MD5sum: 50ea2347c91e1d5e76e52678e5c8277f
+SHA1: 2537efdc88fb5d440ec6d02e422b64ea2fe44f3a
+SHA256: 12ba8022728d7c71b53c89b1af08977d48bfbfcbf6a13cbd8adde33dc9909f41
+Section: Tweaks
+Author: Binglan
+Name: WxKbHookDiy
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.binglan.wxkbhookdiy.png
+
 Package: com.dns.dyins
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -86,6 +186,38 @@ Section: 微信
 Author: 怂皮花蛋
 Name: 源版一二布布
 
+Package: com.liuf.lddbg
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: liuf <1602389262>
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.liuf.lddbg_0.0.3_iphoneos-arm64.deb
+Size: 4560
+MD5sum: 43a7335af23df0994937ab03830f0752
+SHA1: b1c5547ce1be47476caa877cc4e4cb050ad718aa
+SHA256: a9ffbd7d09acb8b28650091362b08891cd8bfb07455f97fb8597ff2b908c168d
+Section: Tweaks
+Author: liuf <1602389262>
+Name: 灵动岛背景
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.liuf.lddbg.png
+
+Package: com.liuf.lddspbg
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: liuf <1602389262>
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.liuf.lddspbg_1.0.0_iphoneos-arm64.deb
+Size: 15280
+MD5sum: ff6dced3be81919299acced9ef5826b9
+SHA1: b8a6510b33b4a73175ac115cf371b9bd0efc80c0
+SHA256: a529969d3f32666168c2df5a58252422a801513dd09acf1b18afc8e77519bc8e
+Section: Tweaks
+Author: liuf <1602389262>
+Name: 灵动岛视频背景
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.liuf.lddspbg.png
+
 Package: com.local.discoverfocus
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -99,6 +231,21 @@ SHA256: 4bd1e73f8537d8f3bfdadccb022cf131be112fbb8e4230404b4861c4bf9bc840
 Section: 微信
 Author: 怂皮花蛋
 Name: 发现焦点
+
+Package: com.local.monkeymagnifier
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.local.monkeymagnifier_1.0_iphoneos-arm64.deb
+Size: 65144
+MD5sum: 2dfaa8c579b18105e7d7704593f3b3e7
+SHA1: 01060d7d9fbb5c8b1dc1c3b1a1c5efd10a389e48
+SHA256: 7374a62beb4629322af3978fc21e36d014e698e312a94c8b76095df75a64e1f3
+Section: 微信
+Author: 怂皮花蛋
+Name: 猴子放大镜
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.local.monkeymagnifier.png
 
 Package: com.local.reachvideo
 Version: 4.14
@@ -126,6 +273,23 @@ SHA256: 7d8210d8ea6af9a5d22e910ede52d9a71100a985d01280834e2d003633d35dc2
 Section: Tweaks
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频模块
+
+Package: com.sudanhuadan.ccweather2
+Version: 2.5.2
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 300
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Filename: debs/com.sudanhuadan.ccweather2_2.5.2_iphoneos-arm64.deb
+Size: 183940
+MD5sum: fe2fab0364faee81a2bf7a9f66f39f89
+SHA1: d2a2008b16e2ffb9dddf6ed63ee49ab2eb2260f5
+SHA256: 601255e8f0b3f8fa74152057949143dc8c8cd8ac040b43741ef50eb7cff14719
+Section: Tweaks
+Author: 怂皮花蛋
+Name: 怂皮花蛋的天气模块
+Respring: false
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.sudanhuadan.ccweather2.png
 
 Package: com.sudanhuadan.crashlogviewer
 Version: 1.1.0
@@ -155,3 +319,66 @@ SHA256: ebfa08e5a30cef978483e4628dd790e0b8ff77ced679ec90e732c426191001d2
 Section: Tweaks
 Author: 怂皮花蛋
 Name: 怂皮花蛋的视频壁纸
+
+Package: com.susu.ccuiplayer
+Version: 9.9.9-ends
+Architecture: iphoneos-arm64
+Maintainer: SuSu
+Installed-Size: 512
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.susu.ccuiplayer_9.9.9-ends_iphoneos-arm64.deb
+Size: 73246
+MD5sum: 08100a3ed5afef9923033e22e2f99361
+SHA1: f4f110af75365824738bb27aebf36f0605646da0
+SHA256: c27c9a88820e05acba6275dfdc2967e37a73e2570ad3a969145a56ef06826b0c
+Section: Tweaks
+Author: SuSu
+Name: CCUIPlayer
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.ccuiplayer.png
+
+Package: com.susu.reachplayer
+Version: 5.0.0
+Architecture: iphoneos-arm64
+Maintainer: 苏苏
+Depends: mobilesubstrate
+Filename: debs/com.susu.reachplayer_5.0.0_iphoneos-arm64.deb
+Size: 1257612
+MD5sum: a86efbdfc8ed89efc113abca77736aaa
+SHA1: 43c987bede9979abc963c62c10a287b1d5bbfe8f
+SHA256: 72e9df6ff24bf62347f21b2bb9f14d8459022fca24a789b13ce6218b072c4a6c
+Section: Tweaks
+Author: 苏苏
+Name: ReachPlayer音乐专辑
+Sileodepiction: https://www.susubaby.top/json/ReachPlayer/js.json
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.reachplayer.png
+
+Package: com.susu.suspendedpets
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: SuSu
+Installed-Size: 37052
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.susu.suspendedpets_1.1_iphoneos-arm64.deb
+Size: 14218220
+MD5sum: df020dd1a736cecc986b122e39a4871a
+SHA1: 33f30e7ed42877e226bb43054f672f786137caff
+SHA256: 897f2c792fcbab79d679b349f0290359d5ccba02220262def39f148f2df573ab
+Section: Tweaks
+Author: SuSu
+Name: SuspendedPets
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.suspendedpets.png
+
+Package: com.susu.suvideoplayercc
+Version: 1.2.2
+Architecture: iphoneos-arm64
+Maintainer: 苏苏
+Installed-Size: 976
+Filename: debs/com.susu.suvideoplayercc_1.2.2_iphoneos-arm64.deb
+Size: 41744
+MD5sum: cd8d7a3c952b5e7cd2869c5595bc6bc4
+SHA1: 53e6f7460b2dedafb0a47be4d7326f7565675292
+SHA256: f55c007642be1d33406fc1f51ce913770e76d5eb204e9963adc0a7ed1358a105
+Section: Tweaks
+Author: 苏苏
+Name: SuVideo控制中心
+Icon: https://zhabuloyo-cyber.github.io/supidan-repo/icons/com.susu.suvideoplayercc.png
