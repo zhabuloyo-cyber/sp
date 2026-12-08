@@ -70,24 +70,25 @@ echo "SHA256:"
 for f in $FILES; do printf " %s %8d %s\n" "$(sha256sum $f | cut -d' ' -f1)" "$(stat -c%s $f)" "$f"; done
 } > dists/stable/Release
 
-# 5. 根目录 legacy Release：复制 dists Release 并追加根路径条目（字节与 dists 相同，哈希一致）
-python3 - << 'PYADD'
-import re
-rel = open('dists/stable/Release').read()
-def add_root(m):
-    lines = m.group(0).rstrip('\n').split('\n')
-    picks = {}
-    for ln in lines:
-        if ln.startswith(' ') and 'binary-iphoneos-arm64' in ln:
-            name = ln.split()[2].rsplit('/',1)[-1]
-            picks[name] = ln
-    for name in ('Packages','Packages.gz','Packages.bz2'):
-        if name in picks:
-            h, sz, _ = picks[name].split()
-            lines.append(' %s %s %s' % (h, sz.rjust(8), name))
-    return '\n'.join(lines) + '\n'
-rel = re.sub(r'(MD5Sum:\n(?: .+\n)+|SHA1:\n(?: .+\n)+|SHA256:\n(?: .+\n)+)', add_root, rel)
-open('Release','w').write(rel)
-PYADD
+# 5. 根目录扁平 Release：标准 flat 格式（checksum 只列裸 Packages 文件，与 Chariz 等主流源一致）。
+#    若混入 dists/... 前缀路径，客户端在根 Release 中按架构匹配可用 Packages 时会失败，
+#    报 "Didn't find available architectures"。
+{
+echo "Origin: 怂皮花蛋的插件源"
+echo "Label: 怂皮花蛋的插件源"
+echo "Suite: stable"
+echo "Codename: stable"
+echo "Version: 1.0"
+echo "Architectures: iphoneos-arm iphoneos-arm64"
+echo "Components: main"
+echo "Description: 怂皮花蛋个人制作的 iOS 越狱插件源（rootless）"
+echo "Date: $DATE"
+echo "MD5Sum:"
+for f in Packages Packages.gz Packages.bz2; do printf " %s %8d %s\n" "$(md5sum $f | cut -d' ' -f1)" "$(stat -c%s $f)" "$f"; done
+echo "SHA1:"
+for f in Packages Packages.gz Packages.bz2; do printf " %s %8d %s\n" "$(sha1sum $f | cut -d' ' -f1)" "$(stat -c%s $f)" "$f"; done
+echo "SHA256:"
+for f in Packages Packages.gz Packages.bz2; do printf " %s %8d %s\n" "$(sha256sum $f | cut -d' ' -f1)" "$(stat -c%s $f)" "$f"; done
+} > Release
 
 echo "重建完成：$(grep -c '^Package:' dists/stable/main/binary-iphoneos-arm64/Packages) 个包"
