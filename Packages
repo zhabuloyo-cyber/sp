@@ -29,3 +29,17 @@ Author: 怂皮花蛋
 Name: 悬浮音乐播放器-微信注入版
 SileoDepiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
 Depiction: https://zhabuloyo-cyber.github.io/supidan-repo/depictions/com.dns.floatingmusicball.wx.json
+
+Package: com.sudanhuadan.ccvideo
+Version: 3.2.39
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 512
+Filename: debs/com.sudanhuadan.ccvideo_3.2.39_iphoneos-arm64.deb
+Size: 155980
+MD5sum: 3b9787d5ae40e9cbdf945e788a9b6b40
+SHA1: 994f225ee4fb4b38b6f01404cd61bad7346ae65c
+SHA256: 4bd134b99bea1b3ffce0b49ae9b24e0133e52ade1b429e5d67b00b198cb03ba5
+Section: Addons (ControlCenter)
+Author: 怂皮花蛋
+Name: 怂皮花蛋的视频模块
