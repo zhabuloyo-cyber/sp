@@ -359,22 +359,6 @@ Author: 怂皮花蛋
 Name: 发现焦点
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.discoverfocus.png
 
-Package: com.local.monkeymagnifier
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: 怂皮花蛋
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.local.monkeymagnifier_1.0_iphoneos-arm64.deb
-Size: 65144
-MD5sum: 2dfaa8c579b18105e7d7704593f3b3e7
-SHA1: 01060d7d9fbb5c8b1dc1c3b1a1c5efd10a389e48
-SHA256: 7374a62beb4629322af3978fc21e36d014e698e312a94c8b76095df75a64e1f3
-Section: 微信
-Description: 微信猴子放大镜插件（注入微信）
-Author: 怂皮花蛋
-Name: 猴子放大镜
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.monkeymagnifier.png
-
 Package: com.local.reachvideo
 Version: 4.14
 Architecture: iphoneos-arm64
