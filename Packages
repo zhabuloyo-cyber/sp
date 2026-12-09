@@ -292,6 +292,40 @@ Author: 怂皮花蛋
 Name: 源版一二布布
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubufresh.png
 
+Package: com.kaku.appletavatarcustom
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 100
+Depends: mobilesubstrate, firmware (>= 13.0)
+Filename: debs/com.kaku.appletavatarcustom_1.0.0_iphoneos-arm64.deb
+Size: 18922560
+MD5sum: ccc4e51a5560fc2fb40c13851208bdd4
+SHA1: 1adbf8b91246b79f21aec883c5a698b124c9d5d8
+SHA256: cecee2c72c2bc2e1c4f8649b47f9ef51ddfaf4473f50ea03a69387d40f76d6b8
+Section: 微信
+Description: 微信小程序头像与资料卡自定义，内置多套统计模板，支持聊天时间、个人页与工具栏区域美化。
+Author: 怂皮花蛋
+Name: 小程序头像自定义
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.appletavatarcustom.png
+
+Package: com.kaku.minishelf
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 100
+Depends: mobilesubstrate, firmware (>= 13.0)
+Filename: debs/com.kaku.minishelf_1.0.3_iphoneos-arm64.deb
+Size: 476844
+MD5sum: 385f657722a5ba5344b16a8d1fb1970e
+SHA1: 0343a343031e0f9006d4f92bf0c643caa1e66c32
+SHA256: 5c3b9fa350b9b72fe7e28df8d2d84753f4dc15b7741f38aeeea2540cdd5c0385
+Section: 微信
+Description: 微信迷你工具架：悬浮球快速呼出常用工具面板，支持拖拽位置、GIF 动图、自定义悬浮内容与消息菜单增强。
+Author: 怂皮花蛋
+Name: Kaku Mini Shelf
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.minishelf.png
+
 Package: com.liuf.lddbg
 Version: 0.0.3
 Architecture: iphoneos-arm64
@@ -624,3 +658,20 @@ Description: 视频/图片播放器控制中心模块
 Author: 苏苏
 Name: SuVideo控制中心
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suvideoplayercc.png
+
+Package: com.xmmm.xmzs
+Version: 1.2.11
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 100
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.xmmm.xmzs_1.2.11_iphoneos-arm64.deb
+Size: 1627710
+MD5sum: 45b192a9662aac93655732f78596bae1
+SHA1: 66903f0f3a98bac63567eca357ec59475d9c5a40
+SHA256: 0f09375e51501adf36ca5d054e0f6acb45b302ff0c937f3f42b7447931f9e613
+Section: 微信
+Description: XMZS 微信增强：头像与输入动作自定义、字体替换、表情与消息缓存、消息去重、通知手势、截图设置、悬浮按钮与增强菜单等功能。
+Author: 怂皮花蛋
+Name: XMZS 微信增强
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.xmmm.xmzs.png
