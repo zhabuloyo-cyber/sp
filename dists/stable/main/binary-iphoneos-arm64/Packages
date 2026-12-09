@@ -189,7 +189,7 @@ SHA1: 84896f65d56d3c240af661b1ee1254a320329034
 SHA256: e9e4ba054ea9236503bd46ba98f120e42e381206668ed2ac0af0e6dad9db98ef
 Section: Tweaks
 Description: 让简单截图，拥有更多可能。
-Name: 全局水印
+Name: 全局水印Pro
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglanqjsy.deb.png
 
 Package: com.dns.floatingmusicball

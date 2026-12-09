@@ -6,16 +6,16 @@ Version: 1.0
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: 怂皮花蛋个人制作的 iOS 越狱插件源（rootless）
-Date: Wed, 09 Dec 2026 11:56:49 +0000
+Date: Wed, 09 Dec 2026 12:32:22 +0000
 MD5Sum:
- 0a2c62e1804a46254cc4049bf4652f45    26336 Packages
- 22cbb627f3363d3add1c5ac31e9c16c0     8932 Packages.gz
- ce800f97dc075811e0e07c818447b2b4     7917 Packages.bz2
+ 61f273ff49258f3123d0bf1dacc26ef5    26339 Packages
+ 422f3d43eb41699e54df70333ffbb830     8935 Packages.gz
+ 0e4b4d1671ba1146951c408a1a3e64a2     7922 Packages.bz2
 SHA1:
- fc7d221a9e31394f93dc6f9ebcf85a9f28ae4037    26336 Packages
- 18da5359436ef455f2fa6443f193de69f77f176d     8932 Packages.gz
- 51e609188372f35d6fd3de94fcc713c6c3df58e5     7917 Packages.bz2
+ b78b33f65d9552e1895b388ab48ce59f482fe367    26339 Packages
+ aebbd5966d953766b74d39d8421730934459e785     8935 Packages.gz
+ 436192f8760b906dd2a34dce51cbf6b49fbfac72     7922 Packages.bz2
 SHA256:
- 47ec2e846994c59f1aa4d0df53575fab402bb7661a14d6e481d3afb38f75697a    26336 Packages
- a55d7e6d9de3cd94a4a873fc2a39ff9db5e0614949d40a49a5908389fe5e3b94     8932 Packages.gz
- 494176663ded3c43986525e0464e0aa3596aa15603e718def2e532d45bdd735a     7917 Packages.bz2
+ 6e29f795e0a5568b68388b5f9deed89b9f6d4e7de2c49089d2b2037a3e6fc7a6    26339 Packages
+ e07f49aa7db7a1401be93cb920fc1451f52aa76699a7f56b0af99a35625f5da1     8935 Packages.gz
+ 02691c7950b6f22bb817aecd487cbcd31c23d6e852e4a52bf719b9582b0f47de     7922 Packages.bz2
