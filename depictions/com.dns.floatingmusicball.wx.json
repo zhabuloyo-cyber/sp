@@ -11,22 +11,22 @@
           "class": "DepictionScreenshotsView",
           "screenshots": [
             {
-              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/fmb-1.jpg",
+              "url": "https://cdn.jsdelivr.net/gh/zhabuloyo-cyber/sp@main/screenshots/fmb-1.jpg?v=2",
               "accessibilityText": "悬浮音乐播放器预览图1",
-              "width": 1249,
-              "height": 1438
+              "width": 780,
+              "height": 898
             },
             {
-              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/fmb-2.jpg",
+              "url": "https://cdn.jsdelivr.net/gh/zhabuloyo-cyber/sp@main/screenshots/fmb-2.jpg?v=2",
               "accessibilityText": "悬浮音乐播放器预览图2",
-              "width": 1246,
-              "height": 1462
+              "width": 780,
+              "height": 915
             },
             {
-              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/fmb-3.jpg",
+              "url": "https://cdn.jsdelivr.net/gh/zhabuloyo-cyber/sp@main/screenshots/fmb-3.jpg?v=2",
               "accessibilityText": "悬浮音乐播放器预览图3",
-              "width": 1230,
-              "height": 1433
+              "width": 780,
+              "height": 909
             }
           ]
         }
