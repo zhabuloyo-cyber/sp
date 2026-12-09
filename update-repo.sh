@@ -19,6 +19,10 @@ NAME_MAP = {
     'com.local.appstorebg': 'App Store 透明',
     'com.mrgcgamer.libgcuniversal': 'LibGcUniversal 通用库',
 }
+# 简介覆盖：只保留功能介绍，去掉技术实现与修复日志（详情页展示用）
+DESC_OVERRIDE = {
+    'com.dns.yierbubu': '一二布布桌宠：让一二和布布住进微信陪你玩。互动——眼睛跟着手指看、拖熊跟跑（拎起来四肢乱蹬）、点熊摸头/连点挠痒（支持自定义台词包）、双指拉开两只熊/捏合抱抱、投喂食物从天而降（今日投喂统计）、两熊靠近拥抱、没人理自己玩、闲置趴下睡觉；装扮——墨镜/围巾/圣诞帽/生日帽；玩法——摇一摇手机、早安晚安问候、节日撒花彩蛋、充电欢呼、耳机插入起舞、切后台挥手拜拜、低电量喊饿、微信切回前台挥手「回来啦」；办公——转椅+键盘场景，打字时熊爪交替敲键盘、键帽点亮（面板可开关）；长按宠物弹卡片式设置面板。',
+}
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
 out = []
@@ -45,6 +49,20 @@ for b in blocks:
         # 补 Name：control 无 Name 时按映射表补友好显示名
         if not any(l.startswith('Name:') for l in lines) and pkg in NAME_MAP:
             lines.append(f'Name: {NAME_MAP[pkg]}')
+        # 覆盖简介：去掉技术实现与修复日志，只留功能介绍（deb 不重打包，哈希不变）
+        if pkg in DESC_OVERRIDE:
+            nl = []
+            skip_cont = False
+            for l in lines:
+                if l.startswith('Description:'):
+                    nl.append('Description: ' + DESC_OVERRIDE[pkg])
+                    skip_cont = True
+                    continue
+                if skip_cont and l.startswith(' '):
+                    continue
+                skip_cont = False
+                nl.append(l)
+            lines = nl
         # 图标：icons/<包名>.png 存在即挂
         if os.path.exists(f'icons/{pkg}.png'):
             lines.append(f'Icon: {BASE}/icons/{pkg}.png')
