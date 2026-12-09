@@ -221,7 +221,7 @@ MD5sum: bccc00a88b2b56daa56f9fa8ae14e1ff
 SHA1: 830c3c844c0602e40808fb60c78d65eaad3733fd
 SHA256: 717a0e4229268e0cacb2ee484d5dcbb13749310a02dfaefc79c47c48c8a7fecc
 Section: 微信
-Description: 悬浮音乐播放器-微信注入版：在微信里用悬浮球控制 QQ 音乐/网易云，播放切歌不用退出微信。悬浮球、播放控制、歌词封面、17 种歌词特效、音源音质切换与 Live2D 桌宠，详见「介绍」。
+Description: 只对微信生效的悬浮音乐播放器（zip 新编译版）
 Author: 怂皮花蛋
 Name: 悬浮音乐播放器-微信注入版
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.floatingmusicball.wx.png
