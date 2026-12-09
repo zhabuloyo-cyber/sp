@@ -255,7 +255,7 @@ MD5sum: 091f7e024ed4f7f6986c06c4d5b0bb4d
 SHA1: 3e52bfed5a501b34d6c5e73b7f857b49b5e63125
 SHA256: 17771db3fdd65d3d80bda8a8ee4a21eb18934a339a9d5d4a31fcc5e3082b1670
 Section: 微信
-Description: 微信库洛桌宠插件
+Description: KuroCat桌宠：12 只猫猫住进微信陪你玩。猫猫——小黑猫/布偶猫/大橘猫/三花猫/奶牛猫/暹罗猫/灰猫/白猫/德文猫/美短猫/狸花猫/大肥鱼，随时换；互动——打字时猫猫跟手敲键盘、猛滑时握鼠标、闲置触发彩蛋；玩法——多猫交接、隐藏猫猫（摇一摇恢复）、锁定位置（拖不动不游走）；隐私——密码防偷窥、仅聊天界面显示；点胶囊弹设置面板（换猫/布局/音效/隐私/缩放）。
 Author: 怂皮花蛋
 Name: KuroCat桌宠
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.kuropet.png
