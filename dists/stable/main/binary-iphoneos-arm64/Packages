@@ -295,7 +295,7 @@ Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubufresh.png
 Package: com.kaku.appletavatarcustom
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Maintainer: 怂皮花蛋
+Maintainer: 强子
 Installed-Size: 100
 Depends: mobilesubstrate, firmware (>= 13.0)
 Filename: debs/com.kaku.appletavatarcustom_1.0.0_iphoneos-arm64.deb
@@ -304,9 +304,9 @@ MD5sum: ccc4e51a5560fc2fb40c13851208bdd4
 SHA1: 1adbf8b91246b79f21aec883c5a698b124c9d5d8
 SHA256: cecee2c72c2bc2e1c4f8649b47f9ef51ddfaf4473f50ea03a69387d40f76d6b8
 Section: 微信
-Description: 微信小程序头像与资料卡自定义，内置多套统计模板，支持聊天时间、个人页与工具栏区域美化。
-Author: 怂皮花蛋
-Name: 小程序头像自定义
+Description: 强子助手：微信小程序头像与资料卡自定义，内置多套统计模板，支持聊天时间、个人页与工具栏区域美化。
+Author: 强子
+Name: 强子助手
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.appletavatarcustom.png
 
 Package: com.kaku.minishelf

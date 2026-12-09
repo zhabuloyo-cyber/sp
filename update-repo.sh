@@ -25,10 +25,12 @@ DESC_OVERRIDE = {
     'com.dns.kuropet': 'KuroCat桌宠：12 只猫猫住进微信陪你玩。猫猫——小黑猫/布偶猫/大橘猫/三花猫/奶牛猫/暹罗猫/灰猫/白猫/德文猫/美短猫/狸花猫/大肥鱼，随时换；互动——打字时猫猫跟手敲键盘、猛滑时握鼠标、闲置触发彩蛋；玩法——多猫交接、隐藏猫猫（摇一摇恢复）、锁定位置（拖不动不游走）；隐私——密码防偷窥、仅聊天界面显示；点胶囊弹设置面板（换猫/布局/音效/隐私/缩放）。',
     'com.dns.yierbubufresh': '源版一二布布：一二和布布住进微信陪你玩。画面——透明悬浮窗、原版 Canvas 手绘，不挡聊天；互动——打字时跟手敲键盘、猛滑时握鼠标；操作——拖动换位置、长按弹菜单（换班/投影/显隐/缩放），随时让两只熊躲起来。',
     'com.xmmm.xmzs': '熊猫助手：头像与输入动作自定义、字体替换、表情与消息缓存、消息去重、通知手势、截图设置、悬浮按钮与增强菜单等功能。',
+    'com.kaku.appletavatarcustom': '强子助手：微信小程序头像与资料卡自定义，内置多套统计模板，支持聊天时间、个人页与工具栏区域美化。',
 }
 # 元数据覆盖：按包名改显示名/作者（deb 不重打包，哈希不变）
 META_OVERRIDE = {
     'com.xmmm.xmzs': {'Name': '熊猫助手', 'Author': '熊猫', 'Maintainer': '熊猫'},
+    'com.kaku.appletavatarcustom': {'Name': '强子助手', 'Author': '强子', 'Maintainer': '强子'},
 }
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
