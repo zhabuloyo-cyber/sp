@@ -5,6 +5,60 @@
   "tabs": [
     {
       "class": "DepictionStackView",
+      "tabname": "介绍",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "悬浮音乐播放器 · 微信注入版"
+        },
+        {
+          "class": "DepictionTextView",
+          "text": "把 QQ 音乐 / 网易云变成微信里的一颗悬浮球，任何界面都能看、能切歌，不用退出微信。"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "悬浮球"
+        },
+        {
+          "class": "DepictionTextView",
+          "text": "播放时球上音符转动、暂停时停住；可任意拖动位置、随时隐藏/显示。"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "播放控制"
+        },
+        {
+          "class": "DepictionTextView",
+          "text": "播放/暂停、上一首/下一首切歌、进度拖动、音量调节、收藏与喜欢。"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "封面与歌词"
+        },
+        {
+          "class": "DepictionTextView",
+          "text": "专辑封面展示；内置 17 种歌词特效（流光扫字、水波律动、时间轴、彩虹渐变、3D 逐字翻转、光带环绕、音符飘出等），可挑喜欢的样式。"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "音源与音质"
+        },
+        {
+          "class": "DepictionTextView",
+          "text": "支持 QQ 音乐 / 网易云双音源；音质可选自动无损优先、320k、省流 128k。"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "更多玩法"
+        },
+        {
+          "class": "DepictionTextView",
+          "text": "Live2D 桌宠、多套主题皮肤、按键音效、定时关闭、单曲/列表循环、随机播放。"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
       "tabname": "预览",
       "views": [
         {
