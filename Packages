@@ -662,7 +662,7 @@ Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suvideoplayercc.png
 Package: com.xmmm.xmzs
 Version: 1.2.11
 Architecture: iphoneos-arm64
-Maintainer: 怂皮花蛋
+Maintainer: 熊猫
 Installed-Size: 100
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.xmmm.xmzs_1.2.11_iphoneos-arm64.deb
@@ -671,7 +671,7 @@ MD5sum: 45b192a9662aac93655732f78596bae1
 SHA1: 66903f0f3a98bac63567eca357ec59475d9c5a40
 SHA256: 0f09375e51501adf36ca5d054e0f6acb45b302ff0c937f3f42b7447931f9e613
 Section: 微信
-Description: XMZS 微信增强：头像与输入动作自定义、字体替换、表情与消息缓存、消息去重、通知手势、截图设置、悬浮按钮与增强菜单等功能。
-Author: 怂皮花蛋
-Name: XMZS 微信增强
+Description: 熊猫助手：头像与输入动作自定义、字体替换、表情与消息缓存、消息去重、通知手势、截图设置、悬浮按钮与增强菜单等功能。
+Author: 熊猫
+Name: 熊猫助手
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.xmmm.xmzs.png
