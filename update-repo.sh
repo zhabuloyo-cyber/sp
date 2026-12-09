@@ -31,6 +31,7 @@ DESC_OVERRIDE = {
 META_OVERRIDE = {
     'com.xmmm.xmzs': {'Name': '熊猫助手', 'Author': '熊猫', 'Maintainer': '熊猫'},
     'com.kaku.appletavatarcustom': {'Name': '强子助手', 'Author': '强子', 'Maintainer': '强子'},
+    'com.kaku.minishelf': {'Author': '强子', 'Maintainer': '强子'},
 }
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')

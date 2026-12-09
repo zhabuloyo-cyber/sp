@@ -312,7 +312,7 @@ Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.appletavatarcustom.png
 Package: com.kaku.minishelf
 Version: 1.0.3
 Architecture: iphoneos-arm64
-Maintainer: 怂皮花蛋
+Maintainer: 强子
 Installed-Size: 100
 Depends: mobilesubstrate, firmware (>= 13.0)
 Filename: debs/com.kaku.minishelf_1.0.3_iphoneos-arm64.deb
@@ -322,7 +322,7 @@ SHA1: 0343a343031e0f9006d4f92bf0c643caa1e66c32
 SHA256: 5c3b9fa350b9b72fe7e28df8d2d84753f4dc15b7741f38aeeea2540cdd5c0385
 Section: 微信
 Description: 微信迷你工具架：悬浮球快速呼出常用工具面板，支持拖拽位置、GIF 动图、自定义悬浮内容与消息菜单增强。
-Author: 怂皮花蛋
+Author: 强子
 Name: Kaku Mini Shelf
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.minishelf.png
 
