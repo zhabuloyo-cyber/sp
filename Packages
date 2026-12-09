@@ -192,22 +192,6 @@ Description: 让简单截图，拥有更多可能。
 Name: 全局水印
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglanqjsy.deb.png
 
-Package: com.dns.dyins
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: 怂皮花蛋
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dns.dyins_1.0_iphoneos-arm64.deb
-Size: 1655656
-MD5sum: 516dc72b3bc8221386b936add6ad82bf
-SHA1: e657d8340259f186259208002bec536350060757
-SHA256: 54b22bcfbdf7df1fc5defde7986f7b275cdbbb554ff083a2c515c67fbc40f244
-Section: 微信
-Description: DYins 微信增强插件
-Author: 怂皮花蛋
-Name: DYins
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.dyins.png
-
 Package: com.dns.floatingmusicball
 Version: 5.43.213
 Architecture: iphoneos-arm64
