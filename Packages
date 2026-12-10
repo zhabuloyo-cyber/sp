@@ -526,15 +526,15 @@ Name: 控制中心模块
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.simon.controlcenterlayout.png
 
 Package: com.sudanhuadan.ccvideo
-Version: 3.2.43
+Version: 3.2.44
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 512
-Filename: debs/com.sudanhuadan.ccvideo_3.2.43_iphoneos-arm64.deb
-Size: 153064
-MD5sum: 9f689adb26bb4edbf3eef735791c2163
-SHA1: dfdd7a42fe4bad4b93894395af60170a5d18eca9
-SHA256: e7dabeb32b175dd0c2adbd2987a3c91c1e1381247ff87a550aad68e50898aba4
+Filename: debs/com.sudanhuadan.ccvideo_3.2.44_iphoneos-arm64.deb
+Size: 141880
+MD5sum: 140b68b5e3ed67e69d6870c0e19d9c73
+SHA1: d44258b689133a25a2d62d9f4071e894b40963b8
+SHA256: b0427081c4d9feb4c28a592d184c167d94344c3338137e583ec902af4a621813
 Section: Tweaks
 Description: 控制中心视频模块（rootless）
 Author: 怂皮花蛋
