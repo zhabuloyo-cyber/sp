@@ -33,6 +33,11 @@ META_OVERRIDE = {
     'com.kaku.appletavatarcustom': {'Name': '强子助手', 'Author': '强子', 'Maintainer': '强子'},
     'com.kaku.minishelf': {'Author': '强子', 'Maintainer': '强子'},
 }
+# 分类覆盖：按包名指定 Section（deb 不重打包，哈希不变）
+SECTION_OVERRIDE = {
+    'com.dns.yierbubu': '微信',
+    'com.dyskin.tweak': '抖音',
+}
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
 out = []
@@ -42,9 +47,9 @@ for b in blocks:
     m = re.search(r'^Package: (.+)$', b, re.M)
     # 保留 Description（包简介，Sileo 包名下方显示）；仅去掉 deb 自带的旧 Icon 外链（统一改挂本地图标）
     lines = [l for l in b.split('\n') if not l.startswith('Icon:')]
-    # 规范 Section：控制中心/中文"插件"统一为 Tweaks，保留"微信"/"汽水音乐"/"Utilities"；缺失则补 Tweaks
+    # 规范 Section：控制中心/中文"插件"统一为 Tweaks，保留"微信"/"抖音"/"汽水音乐"/"Utilities"；缺失则补 Tweaks
     lines = [
-        ('Section: Tweaks' if l.startswith('Section:') and l.split(': ',1)[1] not in ('微信','汽水音乐','Tweaks','Utilities')
+        ('Section: Tweaks' if l.startswith('Section:') and l.split(': ',1)[1] not in ('微信','抖音','汽水音乐','Tweaks','Utilities')
          else l)
         for l in lines
     ]
@@ -52,10 +57,10 @@ for b in blocks:
         lines.append('Section: Tweaks')
     if m:
         pkg = m.group(1)
-        # 微信注入类插件归入「微信」分类（与 com.dns.yierbubufresh 等同属微信桌宠）
-        WEIXIN_PKGS = {'com.dns.yierbubu'}
-        if pkg in WEIXIN_PKGS:
-            lines = [('Section: 微信' if l.startswith('Section:') else l) for l in lines]
+        # 分类覆盖：微信/抖音等按包名指定（Tweaks 默认，特殊分类在这里改）
+        if pkg in SECTION_OVERRIDE:
+            sec = SECTION_OVERRIDE[pkg]
+            lines = [(f'Section: {sec}' if l.startswith('Section:') else l) for l in lines]
         # 补 Name：control 无 Name 时按映射表补友好显示名
         if not any(l.startswith('Name:') for l in lines) and pkg in NAME_MAP:
             lines.append(f'Name: {NAME_MAP[pkg]}')
