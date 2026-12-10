@@ -292,6 +292,23 @@ Author: 怂皮花蛋
 Name: 源版一二布布
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubufresh.png
 
+Package: com.dyskin.tweak
+Version: 1.8.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 2600
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/com.dyskin.tweak_1.8.0_iphoneos-arm64.deb
+Size: 1283936
+MD5sum: 3ef2b6a94e8c65f31c227acb2bdaaf39
+SHA1: 431e3e9e72ce1806ea0a8e5e54a1aeeb1e942281
+SHA256: 09262ea3467f10d11d5a0470dbaba7c77e8e034080efba002bf9d4c685f6fc9b
+Section: Tweaks
+Description: DySkin 抖音美化：个人页与资料卡深度定制——自定义字体与字号、壁纸与文字颜色、好友卡/访客卡/装扮卡、个性签名等外观美化，设置面板可视化调整。
+Author: 怂皮花蛋
+Name: DySkin
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dyskin.tweak.png
+
 Package: com.kaku.appletavatarcustom
 Version: 1.0.0
 Architecture: iphoneos-arm64
