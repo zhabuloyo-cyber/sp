@@ -309,6 +309,41 @@ Author: 怂皮花蛋
 Name: DySkin
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dyskin.tweak.png
 
+Package: com.fusheng.dynamicisland
+Version: 6.6.6
+Architecture: iphoneos-arm64e
+Maintainer: 浮生
+Installed-Size: 2563
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
+Conflicts: com.fusheng.aperturex
+Filename: debs/com.fusheng.dynamicisland_6.6.6_iphoneos-arm64e.deb
+Size: 589284
+MD5sum: 76bd4f73a65ca11827428542f220db16
+SHA1: 0d6c1c60fad516934fa19c667b9e5e9d0cd327ab
+SHA256: 33f81c61a48079bb79ed968d1fb5afee00d004c9a4ae8decb4dcfa6ff0f347e3
+Section: Tweaks
+Description: 每个位置都有自己的节奏与画面
+Author: 浮生
+Name: 浮生小灵动
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.fusheng.dynamicisland.png
+
+Package: com.fusheng.fsfd
+Version: 6.6.6
+Architecture: iphoneos-arm64e
+Maintainer: 浮生
+Installed-Size: 966
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.fusheng.fsfd_6.6.6_iphoneos-arm64e.deb
+Size: 276384
+MD5sum: e4eedee98b3469bb3557cff4c73c3746
+SHA1: e78d7e9c27b6f2d60b61e9c6577253afa5b981ba
+SHA256: fa753620c27524d18ef4abbb4614f3a1671165f7503df71cba39750764bbfd66
+Section: Tweaks
+Description: 指尖即现的液态玻璃放大镜
+Author: 浮生
+Name: 浮生小放大
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.fusheng.fsfd.png
+
 Package: com.kaku.appletavatarcustom
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -692,3 +727,23 @@ Description: 熊猫助手：头像与输入动作自定义、字体替换、表�
 Author: 熊猫
 Name: 熊猫助手
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.xmmm.xmzs.png
+
+Package: fusheng.daynightswitch
+Version: 6.6.6
+Architecture: iphoneos-arm64e
+Maintainer: 浮生
+Installed-Size: 2372
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/fusheng.daynightswitch_6.6.6_iphoneos-arm64e.deb
+Size: 1034192
+MD5sum: 3fe808cbc4de9a6c67f3abe111635aa7
+SHA1: 86805f73e8bc788ab321bd04c31aa2b76b52a14a
+SHA256: 49a0dbbe051a70fe24a54cbe0cf29a4df58897190b23b7888b571713ace5323f
+Section: Tweaks
+Description: 把日夜风景装进一枚小开关,让每一次轻触都有自己的模样。
+Author: 浮生
+Name: 浮生小开关
+Restartaction: respring
+X-Daynightswitch-Build: 6.6.6
+X-Fusheng-Release-Stage: internal-slim-stage5-cold-vm
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/fusheng.daynightswitch.png
