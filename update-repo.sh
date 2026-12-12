@@ -38,10 +38,6 @@ META_OVERRIDE = {
 SECTION_OVERRIDE = {
     'com.dns.yierbubu': '微信',
     'com.dyskin.tweak': '抖音',
-    'com.charlieleung.liquidify': '软件',
-    'com.charlieleung.watchpairingcompat': '软件',
-    'com.charlieleung.wxkeyboardclear': '软件',
-    'com.huhansibuxin.hidelocktime': '软件',
 }
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
@@ -98,6 +94,45 @@ for b in blocks:
             lines.append(f'SileoDepiction: {url}')
             lines.append(f'Depiction: {url}')
     out.append('\n'.join(lines))
+
+# 追加 IPA「软件」条目：files/*.ipa 不经 dpkg-scanpackages，此处手动生成 Packages 条目
+import zipfile, hashlib, glob, plistlib
+def _ipa_entries():
+    ents = []
+    for path in sorted(glob.glob('files/*.ipa')):
+        try:
+            with zipfile.ZipFile(path) as z:
+                plist_name = next(n for n in z.namelist()
+                                  if re.match(r'^Payload/[^/]+\.app/Info\.plist$', n))
+                info = plistlib.loads(z.read(plist_name))
+        except Exception as e:
+            print('跳过 IPA（无法读取元数据）:', path, e)
+            continue
+        bid = info.get('CFBundleIdentifier')
+        if not bid:
+            continue
+        name = info.get('CFBundleDisplayName') or info.get('CFBundleName') or bid
+        ver = info.get('CFBundleShortVersionString') or info.get('CFBundleVersion') or '1.0'
+        raw = open(path, 'rb').read()
+        ent = [
+            'Package: ' + bid,
+            'Name: ' + name,
+            'Version: ' + ver,
+            'Architecture: iphoneos-arm64',
+            'Section: 软件',
+            'Description: ' + name + '（IPA 安装包，需使用 TrollStore 安装）。',
+            'Filename: ' + path,
+            'Size: ' + str(len(raw)),
+            'MD5sum: ' + hashlib.md5(raw).hexdigest(),
+            'SHA1: ' + hashlib.sha1(raw).hexdigest(),
+            'SHA256: ' + hashlib.sha256(raw).hexdigest(),
+        ]
+        icon = 'icons/' + bid + '.png'
+        if os.path.exists(icon):
+            ent.append('Icon: ' + BASE + '/' + icon)
+        ents.append('\n'.join(ent))
+    return ents
+out.extend(_ipa_entries())
 open(src, 'w').write('\n\n'.join(out) + '\n')
 PYPOST
 

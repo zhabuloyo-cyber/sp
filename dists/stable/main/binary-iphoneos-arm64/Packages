@@ -205,7 +205,7 @@ Size: 575822
 MD5sum: e5ca1a62ee080836c6f37d9f5818ab8f
 SHA1: 907f311092b01668e8759b6e29aec4e83a08a6c4
 SHA256: 88c81659797e73b61c2431f707a3d2f86a5df99c1987ed42621319cc446db585
-Section: 软件
+Section: Tweaks
 Description: 为 iOS 界面注入液态玻璃质感。
 Author: Charlie Leung
 Name: Liquidify
@@ -222,7 +222,7 @@ Size: 774624
 MD5sum: 86b4c41052d3c1f9ae3d155e95f59f9d
 SHA1: d0b2a5ca37f0c5b7357a0b75812af3e89960e437
 SHA256: f0695a8c2311963fdfaf8f24e78fa8aebc02973aa2f5a860277889de5a52a108
-Section: 软件
+Section: Tweaks
 Description: 仅在 iOS 17 上测试，并成功与watch OS 26.2、26.7和 27.2.1配对。安装插件后需要重启用户空间！
 Author: Charlie Leung
 Name: Watch Pairing Compat
@@ -238,7 +238,7 @@ Size: 3336
 MD5sum: 66ed68a6f921ac702389eaa41706f682
 SHA1: f853751f130ee5f229456ca754caccd693ac7925
 SHA256: 6ef3bdf8460ff19bcde5ff8f20debfb3d372dd2062e307a1720c8ce0d0866e0f
-Section: 软件
+Section: Tweaks
 Description: 移除微信键盘背景，搭配 Liquidify。
 Author: 兔子坦克
 Name: WXKeyboardClear
@@ -407,7 +407,7 @@ Size: 5116
 MD5sum: 7400e029710a0c9133fcecf27591ce3c
 SHA1: f10948c69597e3ebcc307d00d2d8602dedf9133f
 SHA256: ced27001cb674fd417eff527b1fd2eab87fe7aadb6641136d1bc73d57c550ebb
-Section: 软件
+Section: Tweaks
 Description: 永久隐藏锁屏与通知中心的时间/日期显示（稳定防刷新重现）
 Author: huhansibuxin
 Name: HideLockTime
@@ -833,3 +833,16 @@ Restartaction: respring
 X-Daynightswitch-Build: 6.6.6
 X-Fusheng-Release-Stage: internal-slim-stage5-cold-vm
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/fusheng.daynightswitch.png
+
+Package: com.charlieleung.TrollOpen
+Name: TrollOpen
+Version: 2.8.1
+Architecture: iphoneos-arm64
+Section: 软件
+Description: TrollOpen（IPA 安装包，需使用 TrollStore 安装）。
+Filename: files/TrollOpen281.ipa
+Size: 7871350
+MD5sum: ba412c868f04f5bcd1bc376433794586
+SHA1: 47260acd1a321d5946ec183fe9520eff1e8f8580
+SHA256: c065abe5c0d8ad32bbe699d9088f77156274de99769c332ae03da6b5fc133298
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.TrollOpen.png
