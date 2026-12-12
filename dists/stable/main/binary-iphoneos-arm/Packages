@@ -834,6 +834,19 @@ X-Daynightswitch-Build: 6.6.6
 X-Fusheng-Release-Stage: internal-slim-stage5-cold-vm
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/fusheng.daynightswitch.png
 
+Package: com.charlieleung.TrollAgent
+Name: 巨魔智能体
+Version: 1.9.1
+Architecture: iphoneos-arm64
+Section: 软件
+Description: 巨魔智能体（IPA 安装包，需使用 TrollStore 安装）。
+Filename: files/TrollAgent191.ipa
+Size: 19511527
+MD5sum: 3d2c54618dd3acc6bf1b1dc260bcc75a
+SHA1: cc89b6604cc058a3f79fd31b4096df3de57b4166
+SHA256: 62cea4dd9a3210725caaba819bb9a28b60b68bf9dd922003440b1f3da53bc264
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.TrollAgent.png
+
 Package: com.charlieleung.TrollOpen
 Name: TrollOpen
 Version: 2.8.1
