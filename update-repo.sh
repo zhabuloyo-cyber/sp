@@ -34,9 +34,14 @@ META_OVERRIDE = {
     'com.kaku.minishelf': {'Author': '强子', 'Maintainer': '强子'},
 }
 # 分类覆盖：按包名指定 Section（deb 不重打包，哈希不变）
+# 「软件」分类：应用类/独立功能包统一归到这里，不再混在 Tweaks 里
 SECTION_OVERRIDE = {
     'com.dns.yierbubu': '微信',
     'com.dyskin.tweak': '抖音',
+    'com.charlieleung.liquidify': '软件',
+    'com.charlieleung.watchpairingcompat': '软件',
+    'com.charlieleung.wxkeyboardclear': '软件',
+    'com.huhansibuxin.hidelocktime': '软件',
 }
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
@@ -47,9 +52,9 @@ for b in blocks:
     m = re.search(r'^Package: (.+)$', b, re.M)
     # 保留 Description（包简介，Sileo 包名下方显示）；仅去掉 deb 自带的旧 Icon 外链（统一改挂本地图标）
     lines = [l for l in b.split('\n') if not l.startswith('Icon:')]
-    # 规范 Section：控制中心/中文"插件"统一为 Tweaks，保留"微信"/"抖音"/"汽水音乐"/"Utilities"；缺失则补 Tweaks
+    # 规范 Section：控制中心/中文"插件"统一为 Tweaks，保留"微信"/"抖音"/"汽水音乐"/"软件"/"Utilities"；缺失则补 Tweaks
     lines = [
-        ('Section: Tweaks' if l.startswith('Section:') and l.split(': ',1)[1] not in ('微信','抖音','汽水音乐','Tweaks','Utilities')
+        ('Section: Tweaks' if l.startswith('Section:') and l.split(': ',1)[1] not in ('微信','抖音','汽水音乐','软件','Tweaks','Utilities')
          else l)
         for l in lines
     ]
