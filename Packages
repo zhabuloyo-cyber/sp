@@ -611,7 +611,7 @@ SHA256: 14aa5e6f626e9af8993ab494d459af73f408ef62c83487a4909bb21c0fbf7226
 Section: Tweaks
 Description: N95：为 Apple Music 的专辑封面加上遮罩美化，让播放界面更有质感。
 Name: N95（Apple Music 专辑封面遮罩）
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95.png?v=64b179a9
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95.png?v=23dfb836
 
 Package: com.nahtedetihw.n95themepack
 Version: 1.5
