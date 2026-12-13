@@ -716,16 +716,16 @@ Name: 怂皮花蛋的崩溃日志
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.crashlogviewer.png
 
 Package: com.supidan.dialbeauty
-Version: 1.2.8
+Version: 1.2.9
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 300
 Depends: mobilesubstrate, firmware (>= 16.0)
-Filename: debs/com.supidan.dialbeauty_1.2.8_iphoneos-arm64e.deb
-Size: 136110
-MD5sum: c979b5d39b0d4c57ddd7e00396ec4168
-SHA1: 1b9b5182957fd67676664efa567ca22935b1623b
-SHA256: fccfd9d92cfd3114095bf5b0c9df9e32919c8542fe55cd7fbd39d0cb9533bda3
+Filename: debs/com.supidan.dialbeauty_1.2.9_iphoneos-arm64e.deb
+Size: 136118
+MD5sum: 4d9f118da8763fab92cae59e0b5d117d
+SHA1: 28038faef5fc695a88d445ed3d81eaa440091d4d
+SHA256: 6558dbe1ecb204ecfb27c2a1eadbedd838c5bd74afe55664c557c5ea5188b6d6
 Section: Tweaks
 Description: 电话拨号盘美化（支持图片与视频背景）
 Author: 怂皮花蛋
