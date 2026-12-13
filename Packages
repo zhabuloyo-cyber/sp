@@ -515,16 +515,16 @@ Name: 发现焦点
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.discoverfocus.png
 
 Package: com.local.dockbg
-Version: 0.14.8
+Version: 0.15.1
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: debs/com.local.dockbg_0.14.8_iphoneos-arm64.deb
-Size: 107770
-MD5sum: cb547d77a3e0e85787c2429832988c5d
-SHA1: b0d6c227b5117f5756148c60bdb2b06b15b7fe3b
-SHA256: c9fb56612a8f1b81845510c134bc4c7e95fc45993f0871eed747402f11aa4a10
+Filename: debs/com.local.dockbg_0.15.1_iphoneos-arm64.deb
+Size: 106894
+MD5sum: 7d8ae8e2d41c42b96e611ffb77e92586
+SHA1: 267d1614769fa156840c5207974fd2e3484895a2
+SHA256: 1157c700e055743f62fc7772a2d7a5124ff525ff4250dfebe0575b6c3c7301ac
 Section: Tweaks
 Description: 桌面 Dock 栏自定义图片/视频背景与素材目录（系统原样布局）
 Author: 怂皮花蛋
