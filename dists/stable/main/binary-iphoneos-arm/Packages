@@ -578,6 +578,8 @@ Description: 在 iOS 便捷访问（单手模式）下拉后的空白区域循�
 Author: 怂皮花蛋
 Name: 怂皮花蛋的便携访问
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.reachvideo.png
+SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.reachvideo.json
+Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.reachvideo.json
 
 Package: com.luna.enhance
 Version: 1.0

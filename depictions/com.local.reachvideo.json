@@ -1,0 +1,31 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#4E54C8",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "screenshots": [
+            {
+              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/reachvideo-1.jpg?v=1",
+              "accessibilityText": "便携访问设置面板预览",
+              "width": 1290,
+              "height": 2796
+            }
+          ],
+          "itemSize": "{340, 737}",
+          "itemCornerRadius": 12
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "怂皮花蛋的便携访问：在 iOS 便捷访问下拉后的空白区域循环播放视频背景，支持背景声音、窗口高度调节、素材选择与自动轮播。",
+          "useRawFormat": false
+        }
+      ]
+    }
+  ]
+}
