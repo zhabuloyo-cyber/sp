@@ -244,42 +244,6 @@ Author: 兔子坦克
 Name: WXKeyboardClear
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.wxkeyboardclear.png
 
-Package: com.dns.floatingmusicball
-Version: 5.43.213
-Architecture: iphoneos-arm64
-Maintainer: 怂皮花蛋
-Depends: mobilesubstrate
-Filename: debs/com.dns.floatingmusicball_5.43.213_iphoneos-arm64.deb
-Size: 9019398
-MD5sum: 9cd9db13900d414c53245724c08d222c
-SHA1: f6516d1d601a1717492fd0ecd0566c6020562e88
-SHA256: 4a6f46e4baecdbb5d6f053958bd78f7627e5665b2e570d29c80ffa32604fda80
-Section: Tweaks
-Description: 桌面播放器（安装版 · 仅注入 SpringBoard）
-Author: 怂皮花蛋
-Name: 悬浮播放器
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.floatingmusicball.png
-SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.json
-Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.json
-
-Package: com.dns.floatingmusicball.wx
-Version: 5.43.223
-Architecture: iphoneos-arm64
-Maintainer: 怂皮花蛋
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dns.floatingmusicball.wx_5.43.223_iphoneos-arm64.deb
-Size: 2434984
-MD5sum: bccc00a88b2b56daa56f9fa8ae14e1ff
-SHA1: 830c3c844c0602e40808fb60c78d65eaad3733fd
-SHA256: 717a0e4229268e0cacb2ee484d5dcbb13749310a02dfaefc79c47c48c8a7fecc
-Section: 微信
-Description: 只对微信生效的悬浮音乐播放器（zip 新编译版）
-Author: 怂皮花蛋
-Name: 悬浮音乐播放器-微信注入版
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.floatingmusicball.wx.png
-SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.wx.json
-Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.wx.json
-
 Package: com.dns.kuropet
 Version: 1.0
 Architecture: iphoneos-arm64
