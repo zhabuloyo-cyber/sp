@@ -1,0 +1,19 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://zhabuloyo-cyber.github.io/sp/banners/com.local.notifbg.banner.jpg?v=1",
+  "tintColor": "#4E54C8",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "简介",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "为通知卡片、锁屏播放器与自定义图片/视频背景",
+          "useRawFormat": false
+        }
+      ]
+    }
+  ]
+}

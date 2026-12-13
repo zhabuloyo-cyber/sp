@@ -561,6 +561,8 @@ Description: 为通知卡片、锁屏播放器与自定义图片/视频背景
 Author: 怂皮花蛋
 Name: 怂皮花蛋的通知背景
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.notifbg.png
+SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.notifbg.json
+Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.notifbg.json
 
 Package: com.local.reachvideo
 Version: 4.14
