@@ -596,6 +596,50 @@ Description: 开发通用库，部分插件需要此依赖，转换支持roothid
 Name: LibGcUniversal 通用库
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.mrgcgamer.libgcuniversal.png
 
+Package: com.nahtedetihw.n95
+Version: 4.4
+Architecture: iphoneos-arm64e
+Maintainer: Ethan Whited
+Installed-Size: 15096
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.nahtedetihw.n95_4.4_iphoneos-arm64e.deb
+Size: 14427532
+MD5sum: a4244839e507e06b8ce3941cafea61a3
+SHA1: 3d5b7264b97242d412657e71b94edd96a9da6968
+SHA256: 14aa5e6f626e9af8993ab494d459af73f408ef62c83487a4909bb21c0fbf7226
+Section: Tweaks
+Description: N95：为 Apple Music 的专辑封面加上遮罩美化，让播放界面更有质感。
+Name: N95（Apple Music 专辑封面遮罩）
+
+Package: com.nahtedetihw.n95themepack
+Version: 1.5
+Architecture: iphoneos-arm64e
+Maintainer: nahtedetihw <ethanwhited2208@gmail.com>
+Pre-Depends: rootless-compat (>= 0.9)
+Filename: debs/com.nahtedetihw.n95themepack_1.5_iphoneos-arm64e.deb
+Size: 16101260
+MD5sum: 7db0fa6dc0cb550df46a6d442a27902f
+SHA1: c63ef4c572bfce3e0571db7b8aaf032ee355818f
+SHA256: d1dd6df2eb07db4978762d075d90b6c9f35d7bac5313d1c94cd104e6f8ff2bff
+Section: Tweaks
+Description: N95 官方主题包：搭配 N95 使用的主题素材合集。
+Name: N95 主题包
+
+Package: com.nahtedetihw.n95themepackv2
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: ETHN <ethanwhited2208@gmail.com>
+Pre-Depends: rootless-compat (>= 0.9)
+Filename: debs/com.nahtedetihw.n95themepackv2_1.1_iphoneos-arm64e.deb
+Size: 5509478
+MD5sum: aa1dc8a913ec715459956ab0e01e4e18
+SHA1: 1a018e4a4e319ad27a0d9e7cb5b6d2468bf4da43
+SHA256: e009a2c72d05ba712c62f28695e4c0444d25cadb427445a9a75f2a28c32121c1
+Section: Tweaks
+Description: N95 官方主题包 V2：N95 的第二代主题素材合集。
+Name: N95 主题包 V2
+
 Package: com.simon.ccglow
 Version: 2.0.3
 Architecture: iphoneos-arm64
