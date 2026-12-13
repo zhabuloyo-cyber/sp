@@ -8,8 +8,15 @@ dpkg-scanpackages -m debs /dev/null > dists/stable/main/binary-iphoneos-arm64/Pa
 
 # 2. 后处理：保留简介（Description）；规范 Section；挂图标 Icon 与 SileoDepiction/Depiction
 python3 - << 'PYPOST'
-import os, re
+import os, re, hashlib
 BASE = 'https://zhabuloyo-cyber.github.io/sp'
+# 图标 URL 带内容 md5 版本号：图标文件一变 URL 就变，强制 Sileo/浏览器破缓存刷新
+def icon_url(pkg):
+    p = f'icons/{pkg}.png'
+    if not os.path.exists(p):
+        return None
+    v = hashlib.md5(open(p, 'rb').read()).hexdigest()[:8]
+    return f'{BASE}/icons/{pkg}.png?v={v}'
 # 缺 Name 字段的包（repack deb control 未带 Name），按包名补友好显示名
 NAME_MAP = {
     'com.binglan.ccperspective': '控制中心放大镜',
@@ -92,9 +99,10 @@ for b in blocks:
                     lines = [(f'{key}: {val}' if l.startswith(key + ':') else l) for l in lines]
                 else:
                     lines.append(f'{key}: {val}')
-        # 图标：icons/<包名>.png 存在即挂
-        if os.path.exists(f'icons/{pkg}.png'):
-            lines.append(f'Icon: {BASE}/icons/{pkg}.png')
+        # 图标：icons/<包名>.png 存在即挂（带内容 md5 破缓存）
+        _iu = icon_url(pkg)
+        if _iu:
+            lines.append(f'Icon: {_iu}')
         if os.path.exists(f'depictions/{pkg}.json'):
             url = f'{BASE}/depictions/{pkg}.json'
             lines.append(f'SileoDepiction: {url}')
@@ -133,9 +141,9 @@ def _ipa_entries():
             'SHA1: ' + hashlib.sha1(raw).hexdigest(),
             'SHA256: ' + hashlib.sha256(raw).hexdigest(),
         ]
-        icon = 'icons/' + bid + '.png'
-        if os.path.exists(icon):
-            ent.append('Icon: ' + BASE + '/' + icon)
+        _iu = icon_url(bid)
+        if _iu:
+            ent.append('Icon: ' + _iu)
         ents.append('\n'.join(ent))
     return ents
 out.extend(_ipa_entries())
