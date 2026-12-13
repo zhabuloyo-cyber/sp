@@ -1,16 +1,28 @@
 {
   "minVersion": "0.4",
   "class": "DepictionTabView",
-  "headerImage": "https://zhabuloyo-cyber.github.io/sp/banners/com.local.notifbg.banner.jpg?v=1",
   "tintColor": "#4E54C8",
   "tabs": [
     {
       "class": "DepictionStackView",
-      "tabname": "简介",
+      "tabname": "详情",
       "views": [
         {
+          "class": "DepictionScreenshotsView",
+          "screenshots": [
+            {
+              "url": "https://zhabuloyo-cyber.github.io/sp/screenshots/notifbg-1.jpg?v=1",
+              "accessibilityText": "通知背景设置面板预览",
+              "width": 1290,
+              "height": 2796
+            }
+          ],
+          "itemSize": "{340, 737}",
+          "itemCornerRadius": 12
+        },
+        {
           "class": "DepictionMarkdownView",
-          "markdown": "为通知卡片、锁屏播放器与自定义图片/视频背景",
+          "markdown": "怂皮花蛋的通知背景：为通知卡片、锁屏播放器与自定义图片/视频背景，互不干扰。",
           "useRawFormat": false
         }
       ]
