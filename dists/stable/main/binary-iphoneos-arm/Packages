@@ -611,6 +611,7 @@ SHA256: 14aa5e6f626e9af8993ab494d459af73f408ef62c83487a4909bb21c0fbf7226
 Section: Tweaks
 Description: N95：为 Apple Music 的专辑封面加上遮罩美化，让播放界面更有质感。
 Name: N95（Apple Music 专辑封面遮罩）
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95.png
 
 Package: com.nahtedetihw.n95themepack
 Version: 1.5
@@ -625,6 +626,7 @@ SHA256: d1dd6df2eb07db4978762d075d90b6c9f35d7bac5313d1c94cd104e6f8ff2bff
 Section: Tweaks
 Description: N95 官方主题包：搭配 N95 使用的主题素材合集。
 Name: N95 主题包
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95themepack.png
 
 Package: com.nahtedetihw.n95themepackv2
 Version: 1.1
@@ -639,6 +641,7 @@ SHA256: e009a2c72d05ba712c62f28695e4c0444d25cadb427445a9a75f2a28c32121c1
 Section: Tweaks
 Description: N95 官方主题包 V2：N95 的第二代主题素材合集。
 Name: N95 主题包 V2
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95themepackv2.png
 
 Package: com.simon.ccglow
 Version: 2.0.3
