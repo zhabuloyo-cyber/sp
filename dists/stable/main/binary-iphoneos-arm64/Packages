@@ -756,7 +756,7 @@ MD5sum: 5c99e004d1c750a211299fc057d6d3a6
 SHA1: 9aeb475387ff44dbc52f3b233b12d2359b6610f1
 SHA256: 3c182ec603ce0b426e20058074401a3453299012087c40b178b2036ab7b25c42
 Section: Tweaks
-Description: 控制中心整屏视频壁纸，支持视频、透明度、声音与循环设置；控制中心模块单击开关、长按预览素材。
+Description: 把视频或图片设为控制中心整屏背景，随控制中心展开/收起自动显示。设置页可开启开关、选择背景素材、调节视频透明度与声音、设置循环播放；长按控制中心模块可展开素材预览，左上角开关背景、右上角开关声音，点选素材即时切换。
 Author: 怂皮花蛋
 Name: 怂皮花蛋的控制壁纸
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.ccvideowallpaper.png?v=a02cf87f
