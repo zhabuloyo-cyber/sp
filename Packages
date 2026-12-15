@@ -192,25 +192,6 @@ Description: 让简单截图，拥有更多可能。
 Name: 全局水印Pro
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglanqjsy.deb.png?v=30e802ef
 
-Package: com.charlieleung.liquidify
-Version: 1.4.0
-Architecture: iphoneos-arm64e
-Maintainer: Charlie Leung
-Installed-Size: 2904
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.charlie.lockstretch26, com.charlieleung.liquidglasscontrolcenter, com.charlie.liquidglasscontrolcenter
-Replaces: com.charlie.lockstretch26, com.charlieleung.liquidglasscontrolcenter, com.charlie.liquidglasscontrolcenter
-Filename: debs/com.charlieleung.liquidify_1.4.0_iphoneos-arm64e.deb
-Size: 575822
-MD5sum: e5ca1a62ee080836c6f37d9f5818ab8f
-SHA1: 907f311092b01668e8759b6e29aec4e83a08a6c4
-SHA256: 88c81659797e73b61c2431f707a3d2f86a5df99c1987ed42621319cc446db585
-Section: Tweaks
-Description: 为 iOS 界面注入液态玻璃质感。
-Author: Charlie Leung
-Name: Liquidify
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.liquidify.png?v=8d6b0a57
-
 Package: com.charlieleung.watchpairingcompat
 Version: 0.1.0
 Architecture: iphoneos-arm64e
@@ -343,41 +324,6 @@ Author: 怂皮花蛋
 Name: DySkin
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dyskin.tweak.png?v=3b724651
 
-Package: com.fusheng.dynamicisland
-Version: 6.6.6
-Architecture: iphoneos-arm64e
-Maintainer: 浮生
-Installed-Size: 2635
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
-Conflicts: com.fusheng.aperturex
-Filename: debs/com.fusheng.dynamicisland_6.6.6_iphoneos-arm64e.deb
-Size: 617252
-MD5sum: 5e0cd8b46514adb8c3ef119ab7d8be8b
-SHA1: 3e4eb1da362beb14c749b2da36d955a97b017f0c
-SHA256: 8191f2e32b95a703d5ae60e68e9d3a69340b014bd9865e6fb12c787ba883ec23
-Section: Tweaks
-Description: 每个位置都有自己的节奏与画面
-Author: 浮生
-Name: 浮生小灵动
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.fusheng.dynamicisland.png?v=e06efacd
-
-Package: com.fusheng.fsfd
-Version: 6.6.6
-Architecture: iphoneos-arm64e
-Maintainer: 浮生
-Installed-Size: 966
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.fusheng.fsfd_6.6.6_iphoneos-arm64e.deb
-Size: 276384
-MD5sum: e4eedee98b3469bb3557cff4c73c3746
-SHA1: e78d7e9c27b6f2d60b61e9c6577253afa5b981ba
-SHA256: fa753620c27524d18ef4abbb4614f3a1671165f7503df71cba39750764bbfd66
-Section: Tweaks
-Description: 指尖即现的液态玻璃放大镜
-Author: 浮生
-Name: 浮生小放大
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.fusheng.fsfd.png?v=be0fe214
-
 Package: com.huhansibuxin.hidelocktime
 Version: 1.0.7-1+debug
 Architecture: iphoneos-arm64
@@ -394,41 +340,6 @@ Description: 永久隐藏锁屏与通知中心的时间/日期显示（稳定防
 Author: huhansibuxin
 Name: HideLockTime
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.huhansibuxin.hidelocktime.png?v=a2e2d02a
-
-Package: com.kaku.appletavatarcustom
-Version: 3.0.244
-Architecture: iphoneos-arm64
-Maintainer: KAKU
-Installed-Size: 19124
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
-Filename: debs/com.kaku.appletavatarcustom_3.0.244_iphoneos-arm64.deb
-Size: 7785908
-MD5sum: d3380268176c4d4754a24ae53128eed5
-SHA1: 31df22738a78a2bcc3a54f27b665038797236e80
-SHA256: 21e708b245957a8f5d5cc18ae6e33cf44433ab825b7bdb2262a1695d4b342fd6
-Section: 微信
-Description: 强子助手：微信小程序头像与资料卡自定义，内置多套统计模板，支持聊天时间、个人页与工具栏区域美化。
-Author: KAKU
-Name: Kaku微信管理
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.appletavatarcustom.png?v=4712d73c
-
-
-Package: com.kaku.minishelf
-Version: 1.0.3
-Architecture: iphoneos-arm64
-Maintainer: 强子
-Installed-Size: 100
-Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: debs/com.kaku.minishelf_1.0.3_iphoneos-arm64.deb
-Size: 476844
-MD5sum: 385f657722a5ba5344b16a8d1fb1970e
-SHA1: 0343a343031e0f9006d4f92bf0c643caa1e66c32
-SHA256: 5c3b9fa350b9b72fe7e28df8d2d84753f4dc15b7741f38aeeea2540cdd5c0385
-Section: 微信
-Description: 微信迷你工具架：悬浮球快速呼出常用工具面板，支持拖拽位置、GIF 动图、自定义悬浮内容与消息菜单增强。
-Author: 强子
-Name: Kaku Mini Shelf
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.minishelf.png?v=1350530e
 
 Package: com.liuf.lddbg
 Version: 0.0.3
@@ -879,26 +790,6 @@ Description: 熊猫助手：头像与输入动作自定义、字体替换、表�
 Author: 熊猫
 Name: 熊猫助手
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.xmmm.xmzs.png?v=4e51d9c9
-
-Package: fusheng.daynightswitch
-Version: 6.6.6
-Architecture: iphoneos-arm64e
-Maintainer: 浮生
-Installed-Size: 2372
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/fusheng.daynightswitch_6.6.6_iphoneos-arm64e.deb
-Size: 1034192
-MD5sum: 3fe808cbc4de9a6c67f3abe111635aa7
-SHA1: 86805f73e8bc788ab321bd04c31aa2b76b52a14a
-SHA256: 49a0dbbe051a70fe24a54cbe0cf29a4df58897190b23b7888b571713ace5323f
-Section: Tweaks
-Description: 把日夜风景装进一枚小开关,让每一次轻触都有自己的模样。
-Author: 浮生
-Name: 浮生小开关
-Restartaction: respring
-X-Daynightswitch-Build: 6.6.6
-X-Fusheng-Release-Stage: internal-slim-stage5-cold-vm
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/fusheng.daynightswitch.png?v=02e1e6eb
 
 Package: org.coolstar.sileo
 Version: 2.5.1-17
