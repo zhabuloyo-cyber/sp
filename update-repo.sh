@@ -47,7 +47,6 @@ META_OVERRIDE = {
 # 「软件」分类：应用类/独立功能包统一归到这里，不再混在 Tweaks 里
 SECTION_OVERRIDE = {
     'com.dns.yierbubu': '微信',
-    'com.dyskin.tweak': '抖音',
 }
 src = 'dists/stable/main/binary-iphoneos-arm64/Packages'
 blocks = open(src).read().split('\n\n')
