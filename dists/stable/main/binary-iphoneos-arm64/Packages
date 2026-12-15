@@ -747,22 +747,21 @@ Name: 怂皮花蛋的崩溃日志
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.crashlogviewer.png?v=4c24beab
 
 Package: com.supidan.ccvideowallpaper
-Version: 3.6.8
+Version: 3.7.2
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 260
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit, com.opa334.ccsupport
-Filename: debs/com.supidan.ccvideowallpaper_3.6.8_iphoneos-arm64.deb
-Size: 348746
-MD5sum: 35c3badd647462e80c450f0c03173b32
-SHA1: e389aaf8e5fb3d6bb499ce20a16fdc787afe3556
-SHA256: 32a6240b5da4f7494feebb24d1a7dbe25c5d75e63e75c6f045622197dbfac88f
+Filename: debs/com.supidan.ccvideowallpaper_3.7.2_iphoneos-arm64.deb
+Size: 352646
+MD5sum: 8b01d45d070fc473ecaa437cb9607987
+SHA1: 9f974f929e24c49d1abf9c1df3d6b6611a727513
+SHA256: dbf1befbe3718c94a549ea92411fabaf1178abec6f28bbcb0184311fedb481c9
 Section: Tweaks
 Description: 把视频或图片设为控制中心整屏背景，随控制中心展开/收起自动显示。设置页可开启开关、选择背景素材、调节视频透明度与声音、设置循环播放；长按控制中心模块可展开素材预览，左上角开关背景、右上角开关声音，点选素材即时切换。
 Author: 怂皮花蛋
 Name: 怂皮花蛋的控制壁纸
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.ccvideowallpaper.png?v=a02cf87f
-
 
 Package: com.supidan.dialbeauty
 Version: 1.3.2
