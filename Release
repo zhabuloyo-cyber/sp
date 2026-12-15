@@ -6,31 +6,31 @@ Version: 1.0
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: 怂皮花蛋个人制作的 iOS 越狱插件源（rootless）
-Date: Tue, 15 Dec 2026 12:56:15 GMT
+Date: Tue, 15 Dec 2026 13:11:42 GMT
 MD5Sum:
- 9a7483d7a705b505e25b5bd69bd8ea36    37909 Packages
- fa0c4d4cf26c395075cccc799c839d23    12947 Packages.gz
- dfad8fa999584a911ca51739822cb8f7    11257 Packages.bz2
- 9a7483d7a705b505e25b5bd69bd8ea36    37909 dists/stable/main/binary-iphoneos-arm/Packages
- fa0c4d4cf26c395075cccc799c839d23    12947 dists/stable/main/binary-iphoneos-arm/Packages.gz
- 9a7483d7a705b505e25b5bd69bd8ea36    37909 dists/stable/main/binary-iphoneos-arm64/Packages
- fa0c4d4cf26c395075cccc799c839d23    12947 dists/stable/main/binary-iphoneos-arm64/Packages.gz
- dfad8fa999584a911ca51739822cb8f7    11257 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
+ ce732535c863044e9adb8ccf04e527ac    38576 Packages
+ db8b0c98dc35e75c7af23f2b4c6c10a1    13120 Packages.gz
+ 8823df3403227aeaf1e316d618ba2682    11403 Packages.bz2
+ ce732535c863044e9adb8ccf04e527ac    38576 dists/stable/main/binary-iphoneos-arm/Packages
+ db8b0c98dc35e75c7af23f2b4c6c10a1    13120 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ ce732535c863044e9adb8ccf04e527ac    38576 dists/stable/main/binary-iphoneos-arm64/Packages
+ db8b0c98dc35e75c7af23f2b4c6c10a1    13120 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 8823df3403227aeaf1e316d618ba2682    11403 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
 SHA1:
- 71782b1ad1d0cf00e28545e81c09d7775214921c    37909 Packages
- 30298c273b2c22b3b1d90b24cb13db023ff7cc4d    12947 Packages.gz
- aa0777db048c98f398263b1ff551b1c3b3356c88    11257 Packages.bz2
- 71782b1ad1d0cf00e28545e81c09d7775214921c    37909 dists/stable/main/binary-iphoneos-arm/Packages
- 30298c273b2c22b3b1d90b24cb13db023ff7cc4d    12947 dists/stable/main/binary-iphoneos-arm/Packages.gz
- 71782b1ad1d0cf00e28545e81c09d7775214921c    37909 dists/stable/main/binary-iphoneos-arm64/Packages
- 30298c273b2c22b3b1d90b24cb13db023ff7cc4d    12947 dists/stable/main/binary-iphoneos-arm64/Packages.gz
- aa0777db048c98f398263b1ff551b1c3b3356c88    11257 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
+ ee07cd1550acc55b351d1ce72c609b742192a473    38576 Packages
+ f7caca9c06fc0ef1153f0770dd61fe42fac037fd    13120 Packages.gz
+ 55be4ae4b225a9b786476ea026ca2a5d492d20d0    11403 Packages.bz2
+ ee07cd1550acc55b351d1ce72c609b742192a473    38576 dists/stable/main/binary-iphoneos-arm/Packages
+ f7caca9c06fc0ef1153f0770dd61fe42fac037fd    13120 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ ee07cd1550acc55b351d1ce72c609b742192a473    38576 dists/stable/main/binary-iphoneos-arm64/Packages
+ f7caca9c06fc0ef1153f0770dd61fe42fac037fd    13120 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 55be4ae4b225a9b786476ea026ca2a5d492d20d0    11403 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
 SHA256:
- bea36ad7984ed5df45cd543569c995e4087ff6cdb21839771b1bfc8d05318ac8    37909 Packages
- 078edd1aa33fedd298bd7a2fb16b81d1885caa51c245e633366441777157728d    12947 Packages.gz
- af8e38deb6dc99fdb7c698ef14a4b37818df04054bd28f1cc6b104835d873074    11257 Packages.bz2
- bea36ad7984ed5df45cd543569c995e4087ff6cdb21839771b1bfc8d05318ac8    37909 dists/stable/main/binary-iphoneos-arm/Packages
- 078edd1aa33fedd298bd7a2fb16b81d1885caa51c245e633366441777157728d    12947 dists/stable/main/binary-iphoneos-arm/Packages.gz
- bea36ad7984ed5df45cd543569c995e4087ff6cdb21839771b1bfc8d05318ac8    37909 dists/stable/main/binary-iphoneos-arm64/Packages
- 078edd1aa33fedd298bd7a2fb16b81d1885caa51c245e633366441777157728d    12947 dists/stable/main/binary-iphoneos-arm64/Packages.gz
- af8e38deb6dc99fdb7c698ef14a4b37818df04054bd28f1cc6b104835d873074    11257 dists/stable/main/binary-iphoneos-arm64/Packages.bz2
+ 1b9657c5a0e19404c90e869bc9b1022eb3ebfc408b41eae09f5ebc47b6396259    38576 Packages
+ 0640ea1cbb4d813c427b1cb54001c426d9b105dc7b26c5fe89b86c088cdcebdf    13120 Packages.gz
+ 3e663c9d1d33ad8e1fda67f337014addede83d44e37407b4d4d9474ec83992fb    11403 Packages.bz2
+ 1b9657c5a0e19404c90e869bc9b1022eb3ebfc408b41eae09f5ebc47b6396259    38576 dists/stable/main/binary-iphoneos-arm/Packages
+ 0640ea1cbb4d813c427b1cb54001c426d9b105dc7b26c5fe89b86c088cdcebdf    13120 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 1b9657c5a0e19404c90e869bc9b1022eb3ebfc408b41eae09f5ebc47b6396259    38576 dists/stable/main/binary-iphoneos-arm64/Packages
+ 0640ea1cbb4d813c427b1cb54001c426d9b105dc7b26c5fe89b86c088cdcebdf    13120 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 3e663c9d1d33ad8e1fda67f337014addede83d44e37407b4d4d9474ec83992fb    11403 dists/stable/main/binary-iphoneos-arm64/Packages.bz2

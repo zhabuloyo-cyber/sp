@@ -343,6 +343,24 @@ Author: 怂皮花蛋
 Name: DySkin
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dyskin.tweak.png?v=3b724651
 
+Package: com.fusheng.dynamicisland
+Version: 6.6.6
+Architecture: iphoneos-arm64e
+Maintainer: 浮生
+Installed-Size: 2635
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
+Conflicts: com.fusheng.aperturex
+Filename: debs/com.fusheng.dynamicisland_6.6.6_iphoneos-arm64e.deb
+Size: 617252
+MD5sum: 5e0cd8b46514adb8c3ef119ab7d8be8b
+SHA1: 3e4eb1da362beb14c749b2da36d955a97b017f0c
+SHA256: 8191f2e32b95a703d5ae60e68e9d3a69340b014bd9865e6fb12c787ba883ec23
+Section: Tweaks
+Description: 每个位置都有自己的节奏与画面
+Author: 浮生
+Name: 浮生小灵动
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.fusheng.dynamicisland.png?v=e06efacd
+
 Package: com.fusheng.fsfd
 Version: 6.6.6
 Architecture: iphoneos-arm64e
