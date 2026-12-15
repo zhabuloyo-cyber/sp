@@ -378,21 +378,22 @@ Name: HideLockTime
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.huhansibuxin.hidelocktime.png?v=a2e2d02a
 
 Package: com.kaku.appletavatarcustom
-Version: 1.0.0
+Version: 3.0.244
 Architecture: iphoneos-arm64
-Maintainer: 强子
-Installed-Size: 100
-Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: debs/com.kaku.appletavatarcustom_1.0.0_iphoneos-arm64.deb
-Size: 18922560
-MD5sum: ccc4e51a5560fc2fb40c13851208bdd4
-SHA1: 1adbf8b91246b79f21aec883c5a698b124c9d5d8
-SHA256: cecee2c72c2bc2e1c4f8649b47f9ef51ddfaf4473f50ea03a69387d40f76d6b8
+Maintainer: KAKU
+Installed-Size: 19124
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Filename: debs/com.kaku.appletavatarcustom_3.0.244_iphoneos-arm64.deb
+Size: 7785908
+MD5sum: d3380268176c4d4754a24ae53128eed5
+SHA1: 31df22738a78a2bcc3a54f27b665038797236e80
+SHA256: 21e708b245957a8f5d5cc18ae6e33cf44433ab825b7bdb2262a1695d4b342fd6
 Section: 微信
 Description: 强子助手：微信小程序头像与资料卡自定义，内置多套统计模板，支持聊天时间、个人页与工具栏区域美化。
-Author: 强子
-Name: 强子助手
+Author: KAKU
+Name: Kaku微信管理
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.kaku.appletavatarcustom.png?v=4712d73c
+
 
 Package: com.kaku.minishelf
 Version: 1.0.3
