@@ -644,25 +644,6 @@ Description: N95 官方主题包 V2：N95 的第二代主题素材合集。
 Name: N95 主题包 V2
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95themepackv2.png?v=23dfb836
 
-Package: com.ojbkclub.themecore
-Version: 2.8
-Architecture: iphoneos-arm64
-Maintainer: wkk老狗
-Installed-Size: 4216
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Conflicts: com.susudear.themecore
-Replaces: com.susudear.themecore
-Filename: debs/com.ojbkclub.themecore_2.8_iphoneos-arm64.deb
-Size: 734792
-MD5sum: df1af8379c7209062efb93b2d8c4e63f
-SHA1: 3c9486a3cfe355f248aadc26e97c68e2f9931398
-SHA256: 803ca6a7dc6933f755f08a3ac908b966bf6a1aa8b4254c06c8778ebb854ed965
-Section: Tweaks
-Description: 独立管理应用图标、替换角标、替换遮罩、替换开关、挂载系统字体、注销动画、SF Symbols、资源替换与图标抓取。
-Author: wkk老狗
-Name: ThemeCore (OJBKClub)
-Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.ojbkclub.themecore.png?v=c2b20343
-
 Package: com.simon.ccglow
 Version: 2.0.3
 Architecture: iphoneos-arm64
