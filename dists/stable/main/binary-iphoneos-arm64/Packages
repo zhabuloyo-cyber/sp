@@ -590,15 +590,15 @@ Name: 控制中心模块
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.simon.controlcenterlayout.png?v=9d44c30a
 
 Package: com.sudanhuadan.ccvideo
-Version: 3.2.44
+Version: 3.2.47
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 512
-Filename: debs/com.sudanhuadan.ccvideo_3.2.44_iphoneos-arm64.deb
-Size: 141880
-MD5sum: 140b68b5e3ed67e69d6870c0e19d9c73
-SHA1: d44258b689133a25a2d62d9f4071e894b40963b8
-SHA256: b0427081c4d9feb4c28a592d184c167d94344c3338137e583ec902af4a621813
+Filename: debs/com.sudanhuadan.ccvideo_3.2.47_iphoneos-arm64.deb
+Size: 142144
+MD5sum: 9e2e71a94e669525db2edb553c18bc11
+SHA1: 0074b46160f0c5c62392b4e6130d81edea1546e3
+SHA256: e3086a13ea9aa4fb24b8762dfa909e55f313130c39d7ca93e03817040dd8243e
 Section: Tweaks
 Description: 控制中心视频模块（rootless）
 Author: 怂皮花蛋
@@ -674,16 +674,16 @@ Name: 怂皮花蛋的拨号美化
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.dialbeauty.png?v=2c210baf
 
 Package: com.supidan.eneko
-Version: 2.3.12
+Version: 2.4.0
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 300
 Depends: mobilesubstrate, firmware (>= 16.0)
-Filename: debs/com.supidan.eneko_2.3.12_iphoneos-arm64.deb
-Size: 180474
-MD5sum: af828b6eac3fd887c2206aada9b8ff99
-SHA1: 93ee8f837df544a43a0ac45b68bcd9a375325a8d
-SHA256: de5fd0baa697a4c80b94803381bf76a604631184c3c69bb6f687d9d4da5a58a5
+Filename: debs/com.supidan.eneko_2.4.0_iphoneos-arm64.deb
+Size: 179182
+MD5sum: f78a28adf7ab8dc01001e609b54a11b9
+SHA1: a3633753e20ef3e44f10ee1b8db7a564bfa6c196
+SHA256: 55299fdad1b38c3e98c88292a141dcc544f22553ff91ca2b022a15ce45785c98
 Section: Tweaks
 Description: 视频壁纸
 Author: 怂皮花蛋
