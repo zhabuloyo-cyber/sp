@@ -674,16 +674,16 @@ Name: 怂皮花蛋的拨号美化
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.dialbeauty.png?v=2c210baf
 
 Package: com.supidan.eneko
-Version: 2.3.9
+Version: 2.3.12
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 300
 Depends: mobilesubstrate, firmware (>= 16.0)
-Filename: debs/com.supidan.eneko_2.3.9_iphoneos-arm64.deb
-Size: 178596
-MD5sum: 681cf4776ccbab5bf2f33049ebe50d22
-SHA1: 78eca29e73ae6a839852e74b93e3cce4e7019957
-SHA256: ebfa08e5a30cef978483e4628dd790e0b8ff77ced679ec90e732c426191001d2
+Filename: debs/com.supidan.eneko_2.3.12_iphoneos-arm64.deb
+Size: 180474
+MD5sum: af828b6eac3fd887c2206aada9b8ff99
+SHA1: 93ee8f837df544a43a0ac45b68bcd9a375325a8d
+SHA256: de5fd0baa697a4c80b94803381bf76a604631184c3c69bb6f687d9d4da5a58a5
 Section: Tweaks
 Description: 视频壁纸
 Author: 怂皮花蛋
