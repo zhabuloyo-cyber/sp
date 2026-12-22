@@ -5,7 +5,7 @@ Maintainer: be-huge
 Installed-Size: 3360
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
 Size: 1771730
 MD5sum: cba48e5bea1e58f68bdb28b3b73e4c23
 SHA1: 0036b0f68922138498230c48df959572383a651a
@@ -24,7 +24,7 @@ Installed-Size: 3296
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.binglan.ccbackground
 Replaces: com.binglan.ccbackground
-Filename: debs/com.binglan.ccmotion_1.0.1_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccmotion_1.0.1_iphoneos-arm64.deb
 Size: 1470740
 MD5sum: 22d2c8c20ddbd78fa3db30413cd937c1
 SHA1: c0adc656dd5903eaa15ac731267b5bc2f1c8c0b2
@@ -42,7 +42,7 @@ Maintainer: Binglan
 Installed-Size: 348
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0)
-Filename: debs/com.binglan.ccperspective_1.0.1_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccperspective_1.0.1_iphoneos-arm64e.deb
 Size: 146180
 MD5sum: 1038e7648461999601f7af97b59aa5cc
 SHA1: 98f24d2ef0b82839554f25afcd5b4ab18e26e0fc
@@ -60,7 +60,7 @@ Installed-Size: 460
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, com.opa334.ccsupport, com.binglan.kongzhidiy (>= 2.3.18)
 Conflicts: com.binglan.ccprimex1, com.binglan.ccprimex2
 Replaces: com.binglan.ccprimex1, com.binglan.ccprimex2
-Filename: debs/com.binglan.ccprimexmodules_1.1.1_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccprimexmodules_1.1.1_iphoneos-arm64.deb
 Size: 45578
 MD5sum: 6b30fab6986ee1696971446a8244bf5c
 SHA1: d82d92d1badce0e6425b6f6db78227e76074df03
@@ -77,7 +77,7 @@ Architecture: iphoneos-arm64
 Maintainer: binglan
 Installed-Size: 400
 Depends: firmware (>= 16.0), mobilesubstrate
-Filename: debs/com.binglan.ccvideobg_1.0.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccvideobg_1.0.0_iphoneos-arm64.deb
 Size: 30392
 MD5sum: 639a72aacf27ef05546bcd17ebc002a4
 SHA1: 3cc15b0689399bfd8a36c2e05e5ec36496448f08
@@ -95,7 +95,7 @@ Maintainer: 冰蓝
 Installed-Size: 2776
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
-Filename: debs/com.binglan.filmphotos_1.0.7-1_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.filmphotos_1.0.7-1_iphoneos-arm64e.deb
 Size: 2717804
 MD5sum: 87858d13c9a3f634f75c02c753fd6f3b
 SHA1: 455a666978a875278ec92b5641c75aad9dfce051
@@ -114,7 +114,7 @@ Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: com.binglan.music
 Replaces: com.binglan.music
-Filename: debs/com.binglan.flexmusic_1.1.6_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.flexmusic_1.1.6_iphoneos-arm64e.deb
 Size: 4595046
 MD5sum: 7d428d2c23ec771590bd9e471c55af36
 SHA1: 32d00b867ca23e4f6adc57b5b148f59cd54f59d8
@@ -130,7 +130,7 @@ Architecture: iphoneos-arm64
 Maintainer: binglan
 Installed-Size: 436
 Depends: firmware (>= 16.0), mobilesubstrate
-Filename: debs/com.binglan.kongzhibg_1.0.2_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.kongzhibg_1.0.2_iphoneos-arm64.deb
 Size: 41738
 MD5sum: 05ad3d9bd39b8575076dce77c3efc260
 SHA1: 89faa2bda8d70607b2033b3f580c746ddd7225d0
@@ -147,7 +147,7 @@ Architecture: iphoneos-arm64
 Maintainer: binglan
 Installed-Size: 1856
 Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
 Size: 440260
 MD5sum: e1f452d3ec8ec51963a44a89a178d94a
 SHA1: ef80cc4c979426bc059bca6e4f3a672307a0052e
@@ -164,7 +164,7 @@ Architecture: iphoneos-arm64e
 Maintainer: Binglan
 Installed-Size: 1932
 Depends: firmware (>= 16.0)
-Filename: debs/com.binglan.wxkbhookdiy_1.0.0_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.wxkbhookdiy_1.0.0_iphoneos-arm64e.deb
 Size: 660304
 MD5sum: 50ea2347c91e1d5e76e52678e5c8277f
 SHA1: 2537efdc88fb5d440ec6d02e422b64ea2fe44f3a
@@ -182,7 +182,7 @@ Maintainer: 冰蓝
 Installed-Size: 2576
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.binglanqjsy.deb_4.1.7-end_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglanqjsy.deb_4.1.7-end_iphoneos-arm64e.deb
 Size: 1072140
 MD5sum: 1b75ecd0961a31687a3a4af6f66f26b7
 SHA1: 84896f65d56d3c240af661b1ee1254a320329034
@@ -198,7 +198,7 @@ Architecture: iphoneos-arm64e
 Maintainer: Charlie Leung
 Installed-Size: 3976
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.charlieleung.watchpairingcompat_0.1.0_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.charlieleung.watchpairingcompat_0.1.0_iphoneos-arm64e.deb
 Size: 774624
 MD5sum: 86b4c41052d3c1f9ae3d155e95f59f9d
 SHA1: d0b2a5ca37f0c5b7357a0b75812af3e89960e437
@@ -214,7 +214,7 @@ Version: 1.0.1
 Architecture: iphoneos-arm64e
 Maintainer: 兔子坦克
 Installed-Size: 72
-Filename: debs/com.charlieleung.wxkeyboardclear_1.0.1_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.charlieleung.wxkeyboardclear_1.0.1_iphoneos-arm64e.deb
 Size: 3336
 MD5sum: 66ed68a6f921ac702389eaa41706f682
 SHA1: f853751f130ee5f229456ca754caccd693ac7925
@@ -230,7 +230,7 @@ Version: 5.43.223
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dns.floatingmusicball.wx_5.43.223_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.floatingmusicball.wx_5.43.223_iphoneos-arm64.deb
 Size: 2434984
 MD5sum: bccc00a88b2b56daa56f9fa8ae14e1ff
 SHA1: 830c3c844c0602e40808fb60c78d65eaad3733fd
@@ -248,7 +248,7 @@ Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dns.kuropet_1.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.kuropet_1.0_iphoneos-arm64.deb
 Size: 939012
 MD5sum: 091f7e024ed4f7f6986c06c4d5b0bb4d
 SHA1: 3e52bfed5a501b34d6c5e73b7f857b49b5e63125
@@ -264,7 +264,7 @@ Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dns.videoshow_1.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.videoshow_1.0_iphoneos-arm64.deb
 Size: 104020
 MD5sum: 2547a764b21e4f5151b5ef4725efad96
 SHA1: 77249cf6c251cbe2ae73af945582168b805f50c1
@@ -280,7 +280,7 @@ Version: 1.7.5
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate
-Filename: debs/com.dns.yierbubu_1.7.5_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.yierbubu_1.7.5_iphoneos-arm64.deb
 Size: 234934
 MD5sum: f0df914cd7be5a5d2ff71716fedc7167
 SHA1: 58913e1653b176df827d6f55f0cbf003053e3c28
@@ -296,7 +296,7 @@ Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dns.yierbubufresh_1.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.yierbubufresh_1.0_iphoneos-arm64.deb
 Size: 1342968
 MD5sum: 6bd4e01af3262d4408f35433dbf809c7
 SHA1: e0337e49568363d34960d89c5a68ea325b2270e9
@@ -313,7 +313,7 @@ Architecture: iphoneos-arm64
 Maintainer: huhansibuxin
 Installed-Size: 76
 Depends: ellekit
-Filename: debs/com.huhansibuxin.hidelocktime_1.0.7-1+debug_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.huhansibuxin.hidelocktime_1.0.7-1+debug_iphoneos-arm64.deb
 Size: 5116
 MD5sum: 7400e029710a0c9133fcecf27591ce3c
 SHA1: f10948c69597e3ebcc307d00d2d8602dedf9133f
@@ -330,7 +330,7 @@ Architecture: iphoneos-arm64
 Maintainer: liuf <1602389262>
 Installed-Size: 168
 Depends: mobilesubstrate
-Filename: debs/com.liuf.lddbg_0.0.3_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.liuf.lddbg_0.0.3_iphoneos-arm64.deb
 Size: 4560
 MD5sum: 43a7335af23df0994937ab03830f0752
 SHA1: b1c5547ce1be47476caa877cc4e4cb050ad718aa
@@ -347,7 +347,7 @@ Architecture: iphoneos-arm64
 Maintainer: liuf <1602389262>
 Installed-Size: 356
 Depends: mobilesubstrate
-Filename: debs/com.liuf.lddspbg_1.0.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.liuf.lddspbg_1.0.0_iphoneos-arm64.deb
 Size: 15280
 MD5sum: ff6dced3be81919299acced9ef5826b9
 SHA1: b8a6510b33b4a73175ac115cf371b9bd0efc80c0
@@ -365,7 +365,7 @@ Maintainer: 怂皮花蛋
 Installed-Size: 220
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: debs/com.local.appstorebg_2.4.1_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.appstorebg_2.4.1_iphoneos-arm64e.deb
 Size: 178682
 MD5sum: 7566520316f337383d6a327048abfaf6
 SHA1: 793d8986461a23caf7d0e5f7c2a567471fc68f0d
@@ -380,7 +380,7 @@ Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.local.discoverfocus_1.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.discoverfocus_1.0_iphoneos-arm64.deb
 Size: 57324
 MD5sum: 6c66fa2884bd4710c2ddc38f10ca7077
 SHA1: 61bb700241c94370fb7d89373d272fa8d5b77f16
@@ -397,7 +397,7 @@ Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: debs/com.local.dockbg_0.15.1_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.dockbg_0.15.1_iphoneos-arm64.deb
 Size: 106894
 MD5sum: 7d8ae8e2d41c42b96e611ffb77e92586
 SHA1: 267d1614769fa156840c5207974fd2e3484895a2
@@ -413,7 +413,7 @@ Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.local.monsterdeleterwx_1.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.monsterdeleterwx_1.0_iphoneos-arm64.deb
 Size: 21105780
 MD5sum: 805ab438897c7faa0b66a8f0298b12a1
 SHA1: d712e9dde730562cd8779ec0a6d309be8657816c
@@ -428,7 +428,7 @@ Package: com.local.notifbg
 Version: 3.4.8
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
-Filename: debs/com.local.notifbg_3.4.8_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.notifbg_3.4.8_iphoneos-arm64.deb
 Size: 104012
 MD5sum: 647086305f1d4e32d9b0f5b6da0c9c59
 SHA1: f1ad163d8f20717b7982f649132c97bccedacd71
@@ -445,7 +445,7 @@ Package: com.local.reachvideo
 Version: 4.14
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
-Filename: debs/com.local.reachvideo_4.14_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.reachvideo_4.14_iphoneos-arm64.deb
 Size: 100432
 MD5sum: ad14824d4a1531da1313ffaf698c0c38
 SHA1: e4bcb702bd8280d8f461b9a60cf43566cc2fc664
@@ -463,7 +463,7 @@ Version: 1.0
 Architecture: iphoneos-arm64e
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.luna.enhance_1.0_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.luna.enhance_1.0_iphoneos-arm64e.deb
 Size: 571316
 MD5sum: 23b89e92edf5aa9d340f6bbb000593fe
 SHA1: 6b11e78789e9e96d98785145828ad34616077131
@@ -481,7 +481,7 @@ Maintainer: MrGcGamer
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
 Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
-Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
 Size: 166990
 MD5sum: 0b2767552471e82e647968cbf253eac4
 SHA1: 0af7622001a3f924ac2d47798570f8701e115667
@@ -498,7 +498,7 @@ Maintainer: Ethan Whited
 Installed-Size: 15096
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate
-Filename: debs/com.nahtedetihw.n95_4.4_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.nahtedetihw.n95_4.4_iphoneos-arm64e.deb
 Size: 14427532
 MD5sum: a4244839e507e06b8ce3941cafea61a3
 SHA1: 3d5b7264b97242d412657e71b94edd96a9da6968
@@ -513,7 +513,7 @@ Version: 1.5
 Architecture: iphoneos-arm64e
 Maintainer: nahtedetihw <ethanwhited2208@gmail.com>
 Pre-Depends: rootless-compat (>= 0.9)
-Filename: debs/com.nahtedetihw.n95themepack_1.5_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.nahtedetihw.n95themepack_1.5_iphoneos-arm64e.deb
 Size: 16101260
 MD5sum: 7db0fa6dc0cb550df46a6d442a27902f
 SHA1: c63ef4c572bfce3e0571db7b8aaf032ee355818f
@@ -528,7 +528,7 @@ Version: 1.1
 Architecture: iphoneos-arm64e
 Maintainer: ETHN <ethanwhited2208@gmail.com>
 Pre-Depends: rootless-compat (>= 0.9)
-Filename: debs/com.nahtedetihw.n95themepackv2_1.1_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.nahtedetihw.n95themepackv2_1.1_iphoneos-arm64e.deb
 Size: 5509478
 MD5sum: aa1dc8a913ec715459956ab0e01e4e18
 SHA1: 1a018e4a4e319ad27a0d9e7cb5b6d2468bf4da43
@@ -544,7 +544,7 @@ Architecture: iphoneos-arm64
 Maintainer: Simon
 Installed-Size: 536
 Depends: mobilesubstrate
-Filename: debs/com.simon.ccglow_2.0.3_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.simon.ccglow_2.0.3_iphoneos-arm64.deb
 Size: 78732
 MD5sum: 718ca3eed4df8aa7abdf01d7696464a7
 SHA1: 0fac3b22ceb84c07d43c022022d5350679665d57
@@ -561,7 +561,7 @@ Architecture: iphoneos-arm64
 Maintainer: Simon
 Installed-Size: 620
 Depends: mobilesubstrate
-Filename: debs/com.simon.controlcenterlayout_2.1_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.simon.controlcenterlayout_2.1_iphoneos-arm64.deb
 Size: 90492
 MD5sum: 4c5f78f0a61036f6d679f64f45184325
 SHA1: 532d36f6ef62cc61da4c34fd9a282f7a49a3038e
@@ -578,7 +578,7 @@ Architecture: iphoneos-arm64e
 Maintainer: Simon
 Installed-Size: 620
 Depends: mobilesubstrate
-Filename: debs/com.simon.controlcenterlayout_2.1_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.simon.controlcenterlayout_2.1_iphoneos-arm64e.deb
 Size: 90384
 MD5sum: b9ba5aacd18114dfdee61e89f4c41904
 SHA1: dae6bdd5dd9dbb2e4e08addc759dc417d132f3a7
@@ -594,7 +594,7 @@ Version: 3.2.50
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 512
-Filename: debs/com.sudanhuadan.ccvideo_3.2.50_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.sudanhuadan.ccvideo_3.2.50_iphoneos-arm64.deb
 Size: 142784
 MD5sum: be834b3fc9a7c0ca1c76adb028d95d85
 SHA1: addba654fe84ef2db863db686213d28c4bbffff4
@@ -611,7 +611,7 @@ Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 300
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
-Filename: debs/com.sudanhuadan.ccweather2_2.5.2_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.sudanhuadan.ccweather2_2.5.2_iphoneos-arm64.deb
 Size: 183940
 MD5sum: fe2fab0364faee81a2bf7a9f66f39f89
 SHA1: d2a2008b16e2ffb9dddf6ed63ee49ab2eb2260f5
@@ -628,7 +628,7 @@ Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: firmware (>= 15.0)
-Filename: debs/com.sudanhuadan.crashlogviewer_1.1.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.sudanhuadan.crashlogviewer_1.1.0_iphoneos-arm64.deb
 Size: 21772
 MD5sum: 42a6f3060c1d4fae183b1f06c1e8638c
 SHA1: a4719a57448597c0043a1acd7db2bfe9a8a009b8
@@ -645,7 +645,7 @@ Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 260
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit, com.opa334.ccsupport
-Filename: debs/com.supidan.ccvideowallpaper_3.7.2_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.supidan.ccvideowallpaper_3.7.2_iphoneos-arm64.deb
 Size: 352646
 MD5sum: 8b01d45d070fc473ecaa437cb9607987
 SHA1: 9f974f929e24c49d1abf9c1df3d6b6611a727513
@@ -662,7 +662,7 @@ Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 300
 Depends: mobilesubstrate, firmware (>= 16.0)
-Filename: debs/com.supidan.dialbeauty_1.3.2_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.supidan.dialbeauty_1.3.2_iphoneos-arm64e.deb
 Size: 140568
 MD5sum: fc116b43c29475e61a52bf860639b7e8
 SHA1: a59600e8eb6d8a173b46d35172c6afb8bf929dd4
@@ -679,7 +679,7 @@ Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Installed-Size: 300
 Depends: mobilesubstrate, firmware (>= 16.0)
-Filename: debs/com.supidan.eneko_2.4.2_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.supidan.eneko_2.4.2_iphoneos-arm64.deb
 Size: 181096
 MD5sum: dd2aaa66f5f5b1a56f214e5cc04a8f3d
 SHA1: b3f736d33789bf4abbeab1b4b5c9682dcca82871
@@ -696,7 +696,7 @@ Architecture: iphoneos-arm64
 Maintainer: SuSu
 Installed-Size: 512
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.susu.ccuiplayer_9.9.9-ends_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.ccuiplayer_9.9.9-ends_iphoneos-arm64.deb
 Size: 73246
 MD5sum: 08100a3ed5afef9923033e22e2f99361
 SHA1: f4f110af75365824738bb27aebf36f0605646da0
@@ -712,7 +712,7 @@ Version: 5.0.0
 Architecture: iphoneos-arm64
 Maintainer: 苏苏
 Depends: mobilesubstrate
-Filename: debs/com.susu.reachplayer_5.0.0_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.reachplayer_5.0.0_iphoneos-arm64.deb
 Size: 1257612
 MD5sum: a86efbdfc8ed89efc113abca77736aaa
 SHA1: 43c987bede9979abc963c62c10a287b1d5bbfe8f
@@ -730,7 +730,7 @@ Architecture: iphoneos-arm64
 Maintainer: SuSu
 Installed-Size: 37052
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.susu.suspendedpets_1.1_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.suspendedpets_1.1_iphoneos-arm64.deb
 Size: 14218220
 MD5sum: df020dd1a736cecc986b122e39a4871a
 SHA1: 33f30e7ed42877e226bb43054f672f786137caff
@@ -746,7 +746,7 @@ Version: 1.2.2
 Architecture: iphoneos-arm64
 Maintainer: 苏苏
 Installed-Size: 976
-Filename: debs/com.susu.suvideoplayercc_1.2.2_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.suvideoplayercc_1.2.2_iphoneos-arm64.deb
 Size: 41744
 MD5sum: cd8d7a3c952b5e7cd2869c5595bc6bc4
 SHA1: 53e6f7460b2dedafb0a47be4d7326f7565675292
@@ -763,7 +763,7 @@ Architecture: iphoneos-arm64
 Maintainer: 熊猫
 Installed-Size: 100
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.xmmm.xmzs_1.2.11_iphoneos-arm64.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.xmmm.xmzs_1.2.11_iphoneos-arm64.deb
 Size: 1627710
 MD5sum: 45b192a9662aac93655732f78596bae1
 SHA1: 66903f0f3a98bac63567eca357ec59475d9c5a40
@@ -779,7 +779,7 @@ Version: 2.5.1-17
 Architecture: iphoneos-arm64e
 Maintainer: wwg151 <wwg151@users.noreply.github.com>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Filename: debs/org.coolstar.sileo_2.5.1-17_iphoneos-arm64e.deb
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/org.coolstar.sileo_2.5.1-17_iphoneos-arm64e.deb
 Size: 3344936
 MD5sum: 5057882f3a767aa42143e0ccb104320f
 SHA1: 8430ce3c74729fc016b3f77e3b5a21ab3111a91c
@@ -797,7 +797,7 @@ Version: 1.9.1
 Architecture: iphoneos-arm64
 Section: 软件
 Description: 巨魔智能体（IPA 安装包，需使用 TrollStore 安装）。
-Filename: files/TrollAgent191.ipa
+Filename: https://zhabuloyo-cyber.github.io/sp/files/TrollAgent191.ipa
 Size: 19511527
 MD5sum: 3d2c54618dd3acc6bf1b1dc260bcc75a
 SHA1: cc89b6604cc058a3f79fd31b4096df3de57b4166
@@ -810,9 +810,39 @@ Version: 2.8.1
 Architecture: iphoneos-arm64
 Section: 软件
 Description: TrollOpen（IPA 安装包，需使用 TrollStore 安装）。
-Filename: files/TrollOpen281.ipa
+Filename: https://zhabuloyo-cyber.github.io/sp/files/TrollOpen281.ipa
 Size: 7871350
 MD5sum: ba412c868f04f5bcd1bc376433794586
 SHA1: 47260acd1a321d5946ec183fe9520eff1e8f8580
 SHA256: c065abe5c0d8ad32bbe699d9088f77156274de99769c332ae03da6b5fc133298
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.TrollOpen.png?v=9287e0fb
+
+Package: com.xuegao.xxuegao
+Name: 小雪糕
+Version: 1.7-3
+Architecture: iphoneos-arm64
+Maintainer: xuegao
+Author: xuegao
+Section: 微信
+Depends: mobilesubstrate (>= 0.9.5000)
+Description: 全局隐藏底部标签栏，朋友圈双击点赞等实用功能
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.xuegao.xxuegao_1.7-3_iphoneos-arm64.deb
+Size: 8417936
+MD5sum: fd67354c8852859e806d6ced05a5dc20
+SHA1: f91a6f5011f99d89af7200dd5f297530512bdf24
+SHA256: 36c48ae86745314089c8de21f6582aa72932fa60e347cf71109a7daed3462c06
+
+Package: com.xuegao.snowvoice
+Name: 语音变声
+Version: 1.0-8
+Architecture: iphoneos-arm64
+Maintainer: SnowVoice
+Author: SnowVoice
+Section: 微信
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: Independent local AI voice conversion, microphone enhancement and audio diagnostics for WeChat. Requires iOS 15+.
+Filename: https://zhabuloyo-cyber.github.io/s/debs/com.xuegao.snowvoice_1.0-8_iphoneos-arm64.deb
+Size: 63841618
+MD5sum: 1d8f46b41f2406d3af4004c53daeb657
+SHA1: cdf663613b2e87c16baefc5672a98c6060e26083
+SHA256: 4c6f153165e3bf995399c93ac8906fe2dec3ca42ca8a381d21ede39364147bcb
