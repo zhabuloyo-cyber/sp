@@ -817,3 +817,32 @@ SHA1: 47260acd1a321d5946ec183fe9520eff1e8f8580
 SHA256: c065abe5c0d8ad32bbe699d9088f77156274de99769c332ae03da6b5fc133298
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.TrollOpen.png?v=9287e0fb
 
+Package: com.xuegao.xxuegao
+Name: 小雪糕
+Version: 1.7-3
+Architecture: iphoneos-arm64
+Maintainer: xuegao
+Author: xuegao
+Section: 微信
+Depends: mobilesubstrate (>= 0.9.5000)
+Description: 全局隐藏底部标签栏，朋友圈双击点赞等实用功能
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.xuegao.xxuegao_1.7-3_iphoneos-arm64.deb
+Size: 8417936
+MD5sum: fd67354c8852859e806d6ced05a5dc20
+SHA1: f91a6f5011f99d89af7200dd5f297530512bdf24
+SHA256: 36c48ae86745314089c8de21f6582aa72932fa60e347cf71109a7daed3462c06
+
+Package: com.xuegao.snowvoice
+Name: 语音变声
+Version: 1.0-8
+Architecture: iphoneos-arm64
+Maintainer: SnowVoice
+Author: SnowVoice
+Section: 微信
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: Independent local AI voice conversion, microphone enhancement and audio diagnostics for WeChat. Requires iOS 15+.
+Filename: https://zhabuloyo-cyber.github.io/s/debs/com.xuegao.snowvoice_1.0-8_iphoneos-arm64.deb
+Size: 63841618
+MD5sum: 1d8f46b41f2406d3af4004c53daeb657
+SHA1: cdf663613b2e87c16baefc5672a98c6060e26083
+SHA256: 4c6f153165e3bf995399c93ac8906fe2dec3ca42ca8a381d21ede39364147bcb
