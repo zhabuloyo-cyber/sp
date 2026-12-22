@@ -3,22 +3,16 @@ Label: 怂皮花蛋的插件源
 Suite: stable
 Codename: stable
 Version: 1.0
-Architectures: iphoneos-arm iphoneos-arm64
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 怂皮花蛋个人制作的 iOS 越狱插件源（rootless）
-Date: Tue, 22 Dec 2026 11:24:50 +0000
+Date: Tue, 22 Dec 2026 11:33:10 +0000
 MD5Sum:
- 01e5f7a2d88f295d4e5a4235b259edfb    32753 dists/stable/main/binary-iphoneos-arm/Packages
- cad927c1969664ae78792ae7ffc47757    11159 dists/stable/main/binary-iphoneos-arm/Packages.gz
- 01e5f7a2d88f295d4e5a4235b259edfb    32753 dists/stable/main/binary-iphoneos-arm64/Packages
- cad927c1969664ae78792ae7ffc47757    11159 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 01e5f7a2d88f295d4e5a4235b259edfb 32753 Packages
+ cad927c1969664ae78792ae7ffc47757 11159 Packages.gz
 SHA1:
- 360293a476b0d7f58047bb5fc1ae698104c9911e    32753 dists/stable/main/binary-iphoneos-arm/Packages
- e5305a387133013cbe9cf086cca6b8051d37d19f    11159 dists/stable/main/binary-iphoneos-arm/Packages.gz
- 360293a476b0d7f58047bb5fc1ae698104c9911e    32753 dists/stable/main/binary-iphoneos-arm64/Packages
- e5305a387133013cbe9cf086cca6b8051d37d19f    11159 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 360293a476b0d7f58047bb5fc1ae698104c9911e 32753 Packages
+ e5305a387133013cbe9cf086cca6b8051d37d19f 11159 Packages.gz
 SHA256:
- b781ea5fb70fd75013fa9ac5f200c12a024aa6770ea328ca1839dbf5b0a374df    32753 dists/stable/main/binary-iphoneos-arm/Packages
- 3f62686d6931698116e642ff3db0a59e2ca204115b174ded8649ab1a1f9a0840    11159 dists/stable/main/binary-iphoneos-arm/Packages.gz
- b781ea5fb70fd75013fa9ac5f200c12a024aa6770ea328ca1839dbf5b0a374df    32753 dists/stable/main/binary-iphoneos-arm64/Packages
- 3f62686d6931698116e642ff3db0a59e2ca204115b174ded8649ab1a1f9a0840    11159 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ b781ea5fb70fd75013fa9ac5f200c12a024aa6770ea328ca1839dbf5b0a374df 32753 Packages
+ 3f62686d6931698116e642ff3db0a59e2ca204115b174ded8649ab1a1f9a0840 11159 Packages.gz
