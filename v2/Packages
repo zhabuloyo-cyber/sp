@@ -1,0 +1,819 @@
+Package: com.be-huge.floating-view
+Version: 1.6.0-6
+Architecture: iphoneos-arm64e
+Maintainer: be-huge
+Installed-Size: 3360
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Size: 1771730
+MD5sum: cba48e5bea1e58f68bdb28b3b73e4c23
+SHA1: 0036b0f68922138498230c48df959572383a651a
+SHA256: 7ebdbc67e7d398d824996928358c051d29eb5085e61865b96d23b52dde23fab4
+Section: Tweaks
+Description: 分屏，不必太复杂，一切从简即可。
+Author: be-huge
+Name: floatingView
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.be-huge.floating-view.png?v=07b668af
+
+Package: com.binglan.ccmotion
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Binglan
+Installed-Size: 3296
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.binglan.ccbackground
+Replaces: com.binglan.ccbackground
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccmotion_1.0.1_iphoneos-arm64.deb
+Size: 1470740
+MD5sum: 22d2c8c20ddbd78fa3db30413cd937c1
+SHA1: c0adc656dd5903eaa15ac731267b5bc2f1c8c0b2
+SHA256: 5d4c0e3886d2ac08662f0703fe2ca0e0bdffc5cd05f6e6c0803ac3583275691c
+Description: 该插件为怂皮花蛋定制版
+Author: Binglan
+Name: CCMotion
+Section: Tweaks
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccmotion.png?v=d6e4ec34
+
+Package: com.binglan.ccperspective
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Binglan
+Installed-Size: 348
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccperspective_1.0.1_iphoneos-arm64e.deb
+Size: 146180
+MD5sum: 1038e7648461999601f7af97b59aa5cc
+SHA1: 98f24d2ef0b82839554f25afcd5b4ab18e26e0fc
+SHA256: 3f5a6e0b0900488379d0a244d5c3ac0bb2a8ec821032b512c21784635834ec18
+Section: Tweaks
+Description: 控制中心放大镜模块，禁止用来看批。
+Name: 控制中心放大镜
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccperspective.png?v=347f593a
+
+Package: com.binglan.ccprimexmodules
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 460
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, com.opa334.ccsupport, com.binglan.kongzhidiy (>= 2.3.18)
+Conflicts: com.binglan.ccprimex1, com.binglan.ccprimex2
+Replaces: com.binglan.ccprimex1, com.binglan.ccprimex2
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccprimexmodules_1.1.1_iphoneos-arm64.deb
+Size: 45578
+MD5sum: 6b30fab6986ee1696971446a8244bf5c
+SHA1: d82d92d1badce0e6425b6f6db78227e76074df03
+SHA256: a6ef5cb8ae1cca38ca673f466079a175a0df9234263774cd06cea7c861687a82
+Section: Tweaks
+Description: 此版本为怂皮花蛋定制版
+Author: 冰蓝
+Name: CCPrimeX1 + CCPrimeX2
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccprimexmodules.png?v=45053146
+
+Package: com.binglan.ccvideobg
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 400
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.ccvideobg_1.0.0_iphoneos-arm64.deb
+Size: 30392
+MD5sum: 639a72aacf27ef05546bcd17ebc002a4
+SHA1: 3cc15b0689399bfd8a36c2e05e5ec36496448f08
+SHA256: 266501817137ed283c4f42ba5ac3aed6bdc7bdfe89b307ce258f273890f9ac99
+Section: Tweaks
+Description: 为系统设置增加视频背景
+Author: binglan
+Name: CCVideoBG
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.ccvideobg.png?v=e058343b
+
+Package: com.binglan.filmphotos
+Version: 1.0.7-1
+Architecture: iphoneos-arm64e
+Maintainer: 冰蓝
+Installed-Size: 2776
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.filmphotos_1.0.7-1_iphoneos-arm64e.deb
+Size: 2717804
+MD5sum: 87858d13c9a3f634f75c02c753fd6f3b
+SHA1: 455a666978a875278ec92b5641c75aad9dfce051
+SHA256: e50c01c56b7b4704cb7127128afdc13997a292dc31bd14fc0fbc440aadb3565e
+Section: Tweaks
+Description: 为系统照片编辑增加富士、拍立得等 lut 预设，以及一些个性化小功能。（无根 rootless 版，安装到 /var/jb）
+Name: 照片滤镜增强
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.filmphotos.png?v=e7ba26ea
+
+Package: com.binglan.flexmusic
+Version: 1.1.6
+Architecture: iphoneos-arm64e
+Maintainer: Binglan
+Installed-Size: 5484
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.binglan.music
+Replaces: com.binglan.music
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.flexmusic_1.1.6_iphoneos-arm64e.deb
+Size: 4595046
+MD5sum: 7d428d2c23ec771590bd9e471c55af36
+SHA1: 32d00b867ca23e4f6adc57b5b148f59cd54f59d8
+SHA256: 9443f7cc6f488a795b6e2652ffdc0c171b918899c4526755631de591f41eab3c
+Description: 打破沉闷，唤醒界面的灵动 — by Binglan
+Section: Tweaks
+Name: FlexMusic
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.flexmusic.png?v=a5be250f
+
+Package: com.binglan.kongzhibg
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 436
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.kongzhibg_1.0.2_iphoneos-arm64.deb
+Size: 41738
+MD5sum: 05ad3d9bd39b8575076dce77c3efc260
+SHA1: 89faa2bda8d70607b2033b3f580c746ddd7225d0
+SHA256: f4d86037c3c0bf5a7295280b0d33a15ca3b964c421c089e98ee7de1d6ad936fc
+Section: Tweaks
+Description: 为控制中心增加视频背景
+Author: binglan
+Name: 控制中心视频
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.kongzhibg.png?v=914c28d7
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 1856
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 440260
+MD5sum: e1f452d3ec8ec51963a44a89a178d94a
+SHA1: ef80cc4c979426bc059bca6e4f3a672307a0052e
+SHA256: dd203fad4eb49c50a8098a17d70fdcc7dbbcdfc14b4f1a42fff65a034cc76ad9
+Section: Tweaks
+Description: 此版本为怂皮花蛋定制版
+Author: binglan
+Name: CCPrimeX
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.kongzhidiy.png?v=662b07a6
+
+Package: com.binglan.wxkbhookdiy
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Binglan
+Installed-Size: 1932
+Depends: firmware (>= 16.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglan.wxkbhookdiy_1.0.0_iphoneos-arm64e.deb
+Size: 660304
+MD5sum: 50ea2347c91e1d5e76e52678e5c8277f
+SHA1: 2537efdc88fb5d440ec6d02e422b64ea2fe44f3a
+SHA256: 12ba8022728d7c71b53c89b1af08977d48bfbfcbf6a13cbd8adde33dc9909f41
+Section: Tweaks
+Description: 微信输入法优化
+Author: Binglan
+Name: WxKbHookDiy
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglan.wxkbhookdiy.png?v=2c7bb4ed
+
+Package: com.binglanqjsy.deb
+Version: 4.1.7-end
+Architecture: iphoneos-arm64e
+Maintainer: 冰蓝
+Installed-Size: 2576
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.binglanqjsy.deb_4.1.7-end_iphoneos-arm64e.deb
+Size: 1072140
+MD5sum: 1b75ecd0961a31687a3a4af6f66f26b7
+SHA1: 84896f65d56d3c240af661b1ee1254a320329034
+SHA256: e9e4ba054ea9236503bd46ba98f120e42e381206668ed2ac0af0e6dad9db98ef
+Section: Tweaks
+Description: 让简单截图，拥有更多可能。
+Name: 全局水印Pro
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.binglanqjsy.deb.png?v=30e802ef
+
+Package: com.charlieleung.watchpairingcompat
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: Charlie Leung
+Installed-Size: 3976
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.charlieleung.watchpairingcompat_0.1.0_iphoneos-arm64e.deb
+Size: 774624
+MD5sum: 86b4c41052d3c1f9ae3d155e95f59f9d
+SHA1: d0b2a5ca37f0c5b7357a0b75812af3e89960e437
+SHA256: f0695a8c2311963fdfaf8f24e78fa8aebc02973aa2f5a860277889de5a52a108
+Section: Tweaks
+Description: 仅在 iOS 17 上测试，并成功与watch OS 26.2、26.7和 27.2.1配对。安装插件后需要重启用户空间！
+Author: Charlie Leung
+Name: Watch Pairing Compat
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.watchpairingcompat.png?v=98d84298
+
+Package: com.charlieleung.wxkeyboardclear
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: 兔子坦克
+Installed-Size: 72
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.charlieleung.wxkeyboardclear_1.0.1_iphoneos-arm64e.deb
+Size: 3336
+MD5sum: 66ed68a6f921ac702389eaa41706f682
+SHA1: f853751f130ee5f229456ca754caccd693ac7925
+SHA256: 6ef3bdf8460ff19bcde5ff8f20debfb3d372dd2062e307a1720c8ce0d0866e0f
+Section: Tweaks
+Description: 移除微信键盘背景，搭配 Liquidify。
+Author: 兔子坦克
+Name: WXKeyboardClear
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.wxkeyboardclear.png?v=29046b6e
+
+Package: com.dns.floatingmusicball.wx
+Version: 5.43.223
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.floatingmusicball.wx_5.43.223_iphoneos-arm64.deb
+Size: 2434984
+MD5sum: bccc00a88b2b56daa56f9fa8ae14e1ff
+SHA1: 830c3c844c0602e40808fb60c78d65eaad3733fd
+SHA256: 717a0e4229268e0cacb2ee484d5dcbb13749310a02dfaefc79c47c48c8a7fecc
+Section: 微信
+Description: 只对微信生效的悬浮音乐播放器（zip 新编译版）
+Author: 怂皮花蛋
+Name: 悬浮音乐播放器-微信注入版
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.floatingmusicball.wx.png?v=e7ba26ea
+SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.wx.json
+Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.dns.floatingmusicball.wx.json
+
+Package: com.dns.kuropet
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.kuropet_1.0_iphoneos-arm64.deb
+Size: 939012
+MD5sum: 091f7e024ed4f7f6986c06c4d5b0bb4d
+SHA1: 3e52bfed5a501b34d6c5e73b7f857b49b5e63125
+SHA256: 17771db3fdd65d3d80bda8a8ee4a21eb18934a339a9d5d4a31fcc5e3082b1670
+Section: 微信
+Description: KuroCat桌宠：12 只猫猫住进微信陪你玩。猫猫——小黑猫/布偶猫/大橘猫/三花猫/奶牛猫/暹罗猫/灰猫/白猫/德文猫/美短猫/狸花猫/大肥鱼，随时换；互动——打字时猫猫跟手敲键盘、猛滑时握鼠标、闲置触发彩蛋；玩法——多猫交接、隐藏猫猫（摇一摇恢复）、锁定位置（拖不动不游走）；隐私——密码防偷窥、仅聊天界面显示；点胶囊弹设置面板（换猫/布局/音效/隐私/缩放）。
+Author: 怂皮花蛋
+Name: KuroCat桌宠
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.kuropet.png?v=e7ba26ea
+
+Package: com.dns.videoshow
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.videoshow_1.0_iphoneos-arm64.deb
+Size: 104020
+MD5sum: 2547a764b21e4f5151b5ef4725efad96
+SHA1: 77249cf6c251cbe2ae73af945582168b805f50c1
+SHA256: 20967beb8890c542f40e24433941eacb1844b99cccc60ddc0c2e76be5d081d28
+Section: 微信
+Description: 微信悬浮视频展示插件
+Author: 怂皮花蛋
+Name: 悬浮视频展示
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.videoshow.png?v=e7ba26ea
+
+Package: com.dns.yierbubu
+Version: 1.7.5
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.yierbubu_1.7.5_iphoneos-arm64.deb
+Size: 234934
+MD5sum: f0df914cd7be5a5d2ff71716fedc7167
+SHA1: 58913e1653b176df827d6f55f0cbf003053e3c28
+SHA256: 39fb6c76ac6e6045c9528f3f0101fe3c0da0d2f0e3d9f5bb52cc8ebc31eeba20
+Section: 微信
+Description: 一二布布桌宠：让一二和布布住进微信陪你玩。互动——眼睛跟着手指看、拖熊跟跑（拎起来四肢乱蹬）、点熊摸头/连点挠痒（支持自定义台词包）、双指拉开两只熊/捏合抱抱、投喂食物从天而降（今日投喂统计）、两熊靠近拥抱、没人理自己玩、闲置趴下睡觉；装扮——墨镜/围巾/圣诞帽/生日帽；玩法——摇一摇手机、早安晚安问候、节日撒花彩蛋、充电欢呼、耳机插入起舞、切后台挥手拜拜、低电量喊饿、微信切回前台挥手「回来啦」；办公——转椅+键盘场景，打字时熊爪交替敲键盘、键帽点亮（面板可开关）；长按宠物弹卡片式设置面板。
+Author: 怂皮花蛋（前端：黄小B / noSugarK）
+Name: 一二布布桌宠
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubu.png?v=f7ba1236
+
+Package: com.dns.yierbubufresh
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.dns.yierbubufresh_1.0_iphoneos-arm64.deb
+Size: 1342968
+MD5sum: 6bd4e01af3262d4408f35433dbf809c7
+SHA1: e0337e49568363d34960d89c5a68ea325b2270e9
+SHA256: 84ce546e0e6358e5583669362a4386bd874df7febb1dcbea865104e234f7891d
+Section: 微信
+Description: 源版一二布布：一二和布布住进微信陪你玩。画面——透明悬浮窗、原版 Canvas 手绘，不挡聊天；互动——打字时跟手敲键盘、猛滑时握鼠标；操作——拖动换位置、长按弹菜单（换班/投影/显隐/缩放），随时让两只熊躲起来。
+Author: 怂皮花蛋
+Name: 源版一二布布
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.dns.yierbubufresh.png?v=e7ba26ea
+
+Package: com.huhansibuxin.hidelocktime
+Version: 1.0.7-1+debug
+Architecture: iphoneos-arm64
+Maintainer: huhansibuxin
+Installed-Size: 76
+Depends: ellekit
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.huhansibuxin.hidelocktime_1.0.7-1+debug_iphoneos-arm64.deb
+Size: 5116
+MD5sum: 7400e029710a0c9133fcecf27591ce3c
+SHA1: f10948c69597e3ebcc307d00d2d8602dedf9133f
+SHA256: ced27001cb674fd417eff527b1fd2eab87fe7aadb6641136d1bc73d57c550ebb
+Section: Tweaks
+Description: 永久隐藏锁屏与通知中心的时间/日期显示（稳定防刷新重现）
+Author: huhansibuxin
+Name: HideLockTime
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.huhansibuxin.hidelocktime.png?v=a2e2d02a
+
+Package: com.liuf.lddbg
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: liuf <1602389262>
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.liuf.lddbg_0.0.3_iphoneos-arm64.deb
+Size: 4560
+MD5sum: 43a7335af23df0994937ab03830f0752
+SHA1: b1c5547ce1be47476caa877cc4e4cb050ad718aa
+SHA256: a9ffbd7d09acb8b28650091362b08891cd8bfb07455f97fb8597ff2b908c168d
+Section: Tweaks
+Description: 给灵动岛添加炫彩背景效果 i!
+Author: liuf <1602389262>
+Name: 灵动岛背景
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.liuf.lddbg.png?v=e7ba26ea
+
+Package: com.liuf.lddspbg
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: liuf <1602389262>
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.liuf.lddspbg_1.0.0_iphoneos-arm64.deb
+Size: 15280
+MD5sum: ff6dced3be81919299acced9ef5826b9
+SHA1: b8a6510b33b4a73175ac115cf371b9bd0efc80c0
+SHA256: a529969d3f32666168c2df5a58252422a801513dd09acf1b18afc8e77519bc8e
+Section: Tweaks
+Description: 灵动岛视频背景 i!
+Author: liuf <1602389262>
+Name: 灵动岛视频背景
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.liuf.lddspbg.png?v=c60b9765
+
+Package: com.local.appstorebg
+Version: 2.4.1
+Architecture: iphoneos-arm64e
+Maintainer: 怂皮花蛋
+Installed-Size: 220
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.appstorebg_2.4.1_iphoneos-arm64e.deb
+Size: 178682
+MD5sum: 7566520316f337383d6a327048abfaf6
+SHA1: 793d8986461a23caf7d0e5f7c2a567471fc68f0d
+SHA256: b3e2d7fd81084a7130dc52010bdb1c96590febbeafe048d0fca8b1c1b5c09b5e
+Section: Tweaks
+Description: App Store 顶栏底栏透明
+Name: App Store 透明
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.appstorebg.png?v=f9c88ff2
+
+Package: com.local.discoverfocus
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.discoverfocus_1.0_iphoneos-arm64.deb
+Size: 57324
+MD5sum: 6c66fa2884bd4710c2ddc38f10ca7077
+SHA1: 61bb700241c94370fb7d89373d272fa8d5b77f16
+SHA256: 4bd1e73f8537d8f3bfdadccb022cf131be112fbb8e4230404b4861c4bf9bc840
+Section: 微信
+Description: 微信发现页焦点增强插件
+Author: 怂皮花蛋
+Name: 发现焦点
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.discoverfocus.png?v=e7ba26ea
+
+Package: com.local.dockbg
+Version: 0.15.1
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.dockbg_0.15.1_iphoneos-arm64.deb
+Size: 106894
+MD5sum: 7d8ae8e2d41c42b96e611ffb77e92586
+SHA1: 267d1614769fa156840c5207974fd2e3484895a2
+SHA256: 1157c700e055743f62fc7772a2d7a5124ff525ff4250dfebe0575b6c3c7301ac
+Section: Tweaks
+Description: 桌面 Dock 栏自定义图片/视频背景与素材目录（系统原样布局）
+Author: 怂皮花蛋
+Name: 怂皮花蛋的dock栏
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.dockbg.png?v=11efb9d4
+
+Package: com.local.monsterdeleterwx
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.monsterdeleterwx_1.0_iphoneos-arm64.deb
+Size: 21105780
+MD5sum: 805ab438897c7faa0b66a8f0298b12a1
+SHA1: d712e9dde730562cd8779ec0a6d309be8657816c
+SHA256: a47a4169c9065b5f95746c0fe3ad278fc678bcc176f89adf8d4f4076df288164
+Section: 微信
+Description: 微信打怪兽小游戏插件（注入微信）
+Author: 怂皮花蛋
+Name: 怪兽删除器 (微信)
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.monsterdeleterwx.png?v=c48bad8a
+
+Package: com.local.notifbg
+Version: 3.4.8
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.notifbg_3.4.8_iphoneos-arm64.deb
+Size: 104012
+MD5sum: 647086305f1d4e32d9b0f5b6da0c9c59
+SHA1: f1ad163d8f20717b7982f649132c97bccedacd71
+SHA256: 4c6ab0b208187a90d0df1a9c403655bc3606828bf911d5d806ad004387dff934
+Section: Tweaks
+Description: 为通知卡片、锁屏播放器与自定义图片/视频背景
+Author: 怂皮花蛋
+Name: 怂皮花蛋的通知背景
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.notifbg.png?v=de071737
+SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.notifbg.json
+Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.notifbg.json
+
+Package: com.local.reachvideo
+Version: 4.14
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.local.reachvideo_4.14_iphoneos-arm64.deb
+Size: 100432
+MD5sum: ad14824d4a1531da1313ffaf698c0c38
+SHA1: e4bcb702bd8280d8f461b9a60cf43566cc2fc664
+SHA256: 44ff6f69f54199fb3e9dcf52f15d4f555852eaf4407d2a2e26498b5bf7fda120
+Section: Tweaks
+Description: 在 iOS 便捷访问（单手模式）下拉后的空白区域循环播放视频背景。支持背景声音、窗口高度调节、素材选择与自动轮播。（rootless）
+Author: 怂皮花蛋
+Name: 怂皮花蛋的便携访问
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.reachvideo.png?v=d5b1c28a
+SileoDepiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.reachvideo.json
+Depiction: https://zhabuloyo-cyber.github.io/sp/depictions/com.local.reachvideo.json
+
+Package: com.luna.enhance
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.luna.enhance_1.0_iphoneos-arm64e.deb
+Size: 571316
+MD5sum: 23b89e92edf5aa9d340f6bbb000593fe
+SHA1: 6b11e78789e9e96d98785145828ad34616077131
+SHA256: 2eaf17122597b260f33afbaed516e396fa929bcfbfa0edf8c69176d382716cfd
+Section: 汽水音乐
+Description: 汽水音乐增强插件，注入汽水音乐 App（Luna）
+Author: 怂皮花蛋
+Name: 汽水音乐增强 (Luna)
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.luna.enhance.png?v=53c0bfbe
+
+Package: com.mrgcgamer.libgcuniversal
+Version: 1.7.0
+Architecture: iphoneos-arm64e
+Maintainer: MrGcGamer
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Size: 166990
+MD5sum: 0b2767552471e82e647968cbf253eac4
+SHA1: 0af7622001a3f924ac2d47798570f8701e115667
+SHA256: 7c0a86440cec7567617e427d2cdf01dbb70cfefa10cd3461a7aaf016ede499b0
+Section: Tweaks
+Description: 开发通用库，部分插件需要此依赖，转换支持roothide。
+Name: LibGcUniversal 通用库
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.mrgcgamer.libgcuniversal.png?v=e7ba26ea
+
+Package: com.nahtedetihw.n95
+Version: 4.4
+Architecture: iphoneos-arm64e
+Maintainer: Ethan Whited
+Installed-Size: 15096
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.nahtedetihw.n95_4.4_iphoneos-arm64e.deb
+Size: 14427532
+MD5sum: a4244839e507e06b8ce3941cafea61a3
+SHA1: 3d5b7264b97242d412657e71b94edd96a9da6968
+SHA256: 14aa5e6f626e9af8993ab494d459af73f408ef62c83487a4909bb21c0fbf7226
+Section: Tweaks
+Description: N95：为 Apple Music 的专辑封面加上遮罩美化，让播放界面更有质感。
+Name: N95（Apple Music 专辑封面遮罩）
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95.png?v=23dfb836
+
+Package: com.nahtedetihw.n95themepack
+Version: 1.5
+Architecture: iphoneos-arm64e
+Maintainer: nahtedetihw <ethanwhited2208@gmail.com>
+Pre-Depends: rootless-compat (>= 0.9)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.nahtedetihw.n95themepack_1.5_iphoneos-arm64e.deb
+Size: 16101260
+MD5sum: 7db0fa6dc0cb550df46a6d442a27902f
+SHA1: c63ef4c572bfce3e0571db7b8aaf032ee355818f
+SHA256: d1dd6df2eb07db4978762d075d90b6c9f35d7bac5313d1c94cd104e6f8ff2bff
+Section: Tweaks
+Description: N95 官方主题包：搭配 N95 使用的主题素材合集。
+Name: N95 主题包
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95themepack.png?v=23dfb836
+
+Package: com.nahtedetihw.n95themepackv2
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: ETHN <ethanwhited2208@gmail.com>
+Pre-Depends: rootless-compat (>= 0.9)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.nahtedetihw.n95themepackv2_1.1_iphoneos-arm64e.deb
+Size: 5509478
+MD5sum: aa1dc8a913ec715459956ab0e01e4e18
+SHA1: 1a018e4a4e319ad27a0d9e7cb5b6d2468bf4da43
+SHA256: e009a2c72d05ba712c62f28695e4c0444d25cadb427445a9a75f2a28c32121c1
+Section: Tweaks
+Description: N95 官方主题包 V2：N95 的第二代主题素材合集。
+Name: N95 主题包 V2
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.nahtedetihw.n95themepackv2.png?v=23dfb836
+
+Package: com.simon.ccglow
+Version: 2.0.3
+Architecture: iphoneos-arm64
+Maintainer: Simon
+Installed-Size: 536
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.simon.ccglow_2.0.3_iphoneos-arm64.deb
+Size: 78732
+MD5sum: 718ca3eed4df8aa7abdf01d7696464a7
+SHA1: 0fac3b22ceb84c07d43c022022d5350679665d57
+SHA256: 84fde04ad1038ee2306cb67f2fa352d2a098f484c6aadca677fb039cc13c6c27
+Section: Tweaks
+Description: 控制中心发光
+Author: Simon
+Name: 控制中心发光
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.simon.ccglow.png?v=5cd182e6
+
+Package: com.simon.controlcenterlayout
+Version: 2.1
+Architecture: iphoneos-arm64
+Maintainer: Simon
+Installed-Size: 620
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.simon.controlcenterlayout_2.1_iphoneos-arm64.deb
+Size: 90492
+MD5sum: 4c5f78f0a61036f6d679f64f45184325
+SHA1: 532d36f6ef62cc61da4c34fd9a282f7a49a3038e
+SHA256: 22e4510063bf62db09c41587442c316701d95d35b191e97aa53db6c6dbedbdf7
+Section: Tweaks
+Description: 用于部分自用控制中心模块2x1布局以及素材替换，半越狱不再卑微。
+Author: Simon
+Name: 控制中心模块
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.simon.controlcenterlayout.png?v=9d44c30a
+
+Package: com.simon.controlcenterlayout
+Version: 2.1
+Architecture: iphoneos-arm64e
+Maintainer: Simon
+Installed-Size: 620
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.simon.controlcenterlayout_2.1_iphoneos-arm64e.deb
+Size: 90384
+MD5sum: b9ba5aacd18114dfdee61e89f4c41904
+SHA1: dae6bdd5dd9dbb2e4e08addc759dc417d132f3a7
+SHA256: 0ef4618f6236b66e46ed374d8bdf85ea827efbd539a63c28954b50c9a2d87f4d
+Section: Tweaks
+Description: 用于部分自用控制中心模块2x1布局以及素材替换，半越狱不再卑微。
+Author: Simon
+Name: 控制中心模块
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.simon.controlcenterlayout.png?v=9d44c30a
+
+Package: com.sudanhuadan.ccvideo
+Version: 3.2.50
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 512
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.sudanhuadan.ccvideo_3.2.50_iphoneos-arm64.deb
+Size: 142784
+MD5sum: be834b3fc9a7c0ca1c76adb028d95d85
+SHA1: addba654fe84ef2db863db686213d28c4bbffff4
+SHA256: 8a45fdbe10b566ab8bd1c569f16d5853ea788297059582c988e846a17de5bc28
+Section: Tweaks
+Description: 控制中心视频模块（rootless）
+Author: 怂皮花蛋
+Name: 怂皮花蛋的视频模块
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.ccvideo.png?v=c26a3542
+
+Package: com.sudanhuadan.ccweather2
+Version: 2.5.2
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 300
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.sudanhuadan.ccweather2_2.5.2_iphoneos-arm64.deb
+Size: 183940
+MD5sum: fe2fab0364faee81a2bf7a9f66f39f89
+SHA1: d2a2008b16e2ffb9dddf6ed63ee49ab2eb2260f5
+SHA256: 601255e8f0b3f8fa74152057949143dc8c8cd8ac040b43741ef50eb7cff14719
+Section: Tweaks
+Description: 控制中心天气模块（fat 双切片 + CCSupport）。显示地址/天气/温度，支持图片/视频背景，含设置面板（尺寸 4x2/4x1、背景、开关）
+Author: 怂皮花蛋
+Name: 怂皮花蛋的天气模块
+Respring: false
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.ccweather2.png?v=007f6ff0
+
+Package: com.sudanhuadan.crashlogviewer
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.sudanhuadan.crashlogviewer_1.1.0_iphoneos-arm64.deb
+Size: 21772
+MD5sum: 42a6f3060c1d4fae183b1f06c1e8638c
+SHA1: a4719a57448597c0043a1acd7db2bfe9a8a009b8
+SHA256: 48f0ca0ababa9bd375ef5365535147cefbf444925ee852bb15dc975d3dda622b
+Section: Tweaks
+Description: 在设置里查看手机的崩溃日志
+Author: 怂皮花蛋
+Name: 怂皮花蛋的崩溃日志
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.sudanhuadan.crashlogviewer.png?v=4c24beab
+
+Package: com.supidan.ccvideowallpaper
+Version: 3.7.2
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 260
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, com.opa334.ccsupport
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.supidan.ccvideowallpaper_3.7.2_iphoneos-arm64.deb
+Size: 352646
+MD5sum: 8b01d45d070fc473ecaa437cb9607987
+SHA1: 9f974f929e24c49d1abf9c1df3d6b6611a727513
+SHA256: dbf1befbe3718c94a549ea92411fabaf1178abec6f28bbcb0184311fedb481c9
+Section: Tweaks
+Description: 把视频或图片设为控制中心整屏背景，随控制中心展开/收起自动显示。设置页可开启开关、选择背景素材、调节视频透明度与声音、设置循环播放；长按控制中心模块可展开素材预览，左上角开关背景、右上角开关声音，点选素材即时切换。
+Author: 怂皮花蛋
+Name: 怂皮花蛋的控制壁纸
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.ccvideowallpaper.png?v=a02cf87f
+
+Package: com.supidan.dialbeauty
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.supidan.dialbeauty_1.3.2_iphoneos-arm64e.deb
+Size: 140568
+MD5sum: fc116b43c29475e61a52bf860639b7e8
+SHA1: a59600e8eb6d8a173b46d35172c6afb8bf929dd4
+SHA256: f2ca94cdf46fd946ebda00a42e0e3c580730849d0be877b92c5c4900dcecea40
+Section: Tweaks
+Description: 电话拨号盘美化（支持图片与视频背景）
+Author: 怂皮花蛋
+Name: 怂皮花蛋的拨号美化
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.dialbeauty.png?v=2c210baf
+
+Package: com.supidan.eneko
+Version: 2.4.2
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.supidan.eneko_2.4.2_iphoneos-arm64.deb
+Size: 181096
+MD5sum: dd2aaa66f5f5b1a56f214e5cc04a8f3d
+SHA1: b3f736d33789bf4abbeab1b4b5c9682dcca82871
+SHA256: 4ee1c7c8ca69a4f0b1a884f14c755d8ea847ddc08e5119b8d6723cd1eccffd7f
+Section: Tweaks
+Description: 视频壁纸
+Author: 怂皮花蛋
+Name: 怂皮花蛋的视频壁纸
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.supidan.eneko.png?v=0257ffe0
+
+Package: com.susu.ccuiplayer
+Version: 9.9.9-ends
+Architecture: iphoneos-arm64
+Maintainer: SuSu
+Installed-Size: 512
+Depends: mobilesubstrate, preferenceloader
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.ccuiplayer_9.9.9-ends_iphoneos-arm64.deb
+Size: 73246
+MD5sum: 08100a3ed5afef9923033e22e2f99361
+SHA1: f4f110af75365824738bb27aebf36f0605646da0
+SHA256: c27c9a88820e05acba6275dfdc2967e37a73e2570ad3a969145a56ef06826b0c
+Section: Tweaks
+Description: 控制中心音频窗口背景插件
+Author: SuSu
+Name: CCUIPlayer
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.ccuiplayer.png?v=8f53a2b3
+
+Package: com.susu.reachplayer
+Version: 5.0.0
+Architecture: iphoneos-arm64
+Maintainer: 苏苏
+Depends: mobilesubstrate
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.reachplayer_5.0.0_iphoneos-arm64.deb
+Size: 1257612
+MD5sum: a86efbdfc8ed89efc113abca77736aaa
+SHA1: 43c987bede9979abc963c62c10a287b1d5bbfe8f
+SHA256: 72e9df6ff24bf62347f21b2bb9f14d8459022fca24a789b13ce6218b072c4a6c
+Section: Tweaks
+Description: ReachPlayer便捷访问音乐专辑
+Author: 苏苏
+Name: ReachPlayer音乐专辑
+Sileodepiction: https://www.susubaby.top/json/ReachPlayer/js.json
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.reachplayer.png?v=c8a07ec4
+
+Package: com.susu.suspendedpets
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: SuSu
+Installed-Size: 37052
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.suspendedpets_1.1_iphoneos-arm64.deb
+Size: 14218220
+MD5sum: df020dd1a736cecc986b122e39a4871a
+SHA1: 33f30e7ed42877e226bb43054f672f786137caff
+SHA256: 897f2c792fcbab79d679b349f0290359d5ccba02220262def39f148f2df573ab
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: SuSu
+Name: SuspendedPets
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suspendedpets.png?v=e7ba26ea
+
+Package: com.susu.suvideoplayercc
+Version: 1.2.2
+Architecture: iphoneos-arm64
+Maintainer: 苏苏
+Installed-Size: 976
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.susu.suvideoplayercc_1.2.2_iphoneos-arm64.deb
+Size: 41744
+MD5sum: cd8d7a3c952b5e7cd2869c5595bc6bc4
+SHA1: 53e6f7460b2dedafb0a47be4d7326f7565675292
+SHA256: f55c007642be1d33406fc1f51ce913770e76d5eb204e9963adc0a7ed1358a105
+Section: Tweaks
+Description: 视频/图片播放器控制中心模块
+Author: 苏苏
+Name: SuVideo控制中心
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.susu.suvideoplayercc.png?v=3896b06a
+
+Package: com.xmmm.xmzs
+Version: 1.2.11
+Architecture: iphoneos-arm64
+Maintainer: 熊猫
+Installed-Size: 100
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/com.xmmm.xmzs_1.2.11_iphoneos-arm64.deb
+Size: 1627710
+MD5sum: 45b192a9662aac93655732f78596bae1
+SHA1: 66903f0f3a98bac63567eca357ec59475d9c5a40
+SHA256: 0f09375e51501adf36ca5d054e0f6acb45b302ff0c937f3f42b7447931f9e613
+Section: 微信
+Description: 熊猫助手：头像与输入动作自定义、字体替换、表情与消息缓存、消息去重、通知手势、截图设置、悬浮按钮与增强菜单等功能。
+Author: 熊猫
+Name: 熊猫助手
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.xmmm.xmzs.png?v=4e51d9c9
+
+Package: org.coolstar.sileo
+Version: 2.5.1-17
+Architecture: iphoneos-arm64e
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: https://zhabuloyo-cyber.github.io/sp/debs/org.coolstar.sileo_2.5.1-17_iphoneos-arm64e.deb
+Size: 3344936
+MD5sum: 5057882f3a767aa42143e0ccb104320f
+SHA1: 8430ce3c74729fc016b3f77e3b5a21ab3111a91c
+SHA256: fa58f547f50e8e0bf5b83ca3092f39d437a6565be5901f4aa6b36c634a15ac24
+Section: Tweaks
+Description: A modern APT package manager frontend
+Author: wwg151 <wwg151@users.noreply.github.com>
+Name: Sileo
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/org.coolstar.sileo.png?v=b0955480
+
+Package: com.charlieleung.TrollAgent
+Name: 巨魔智能体
+Version: 1.9.1
+Architecture: iphoneos-arm64
+Section: 软件
+Description: 巨魔智能体（IPA 安装包，需使用 TrollStore 安装）。
+Filename: https://zhabuloyo-cyber.github.io/sp/files/TrollAgent191.ipa
+Size: 19511527
+MD5sum: 3d2c54618dd3acc6bf1b1dc260bcc75a
+SHA1: cc89b6604cc058a3f79fd31b4096df3de57b4166
+SHA256: 62cea4dd9a3210725caaba819bb9a28b60b68bf9dd922003440b1f3da53bc264
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.TrollAgent.png?v=9f0e6dcc
+
+Package: com.charlieleung.TrollOpen
+Name: TrollOpen
+Version: 2.8.1
+Architecture: iphoneos-arm64
+Section: 软件
+Description: TrollOpen（IPA 安装包，需使用 TrollStore 安装）。
+Filename: https://zhabuloyo-cyber.github.io/sp/files/TrollOpen281.ipa
+Size: 7871350
+MD5sum: ba412c868f04f5bcd1bc376433794586
+SHA1: 47260acd1a321d5946ec183fe9520eff1e8f8580
+SHA256: c065abe5c0d8ad32bbe699d9088f77156274de99769c332ae03da6b5fc133298
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.charlieleung.TrollOpen.png?v=9287e0fb
+
